@@ -1,0 +1,424 @@
+{
+ "date": "2026-11-29",
+ "kind": "weekly",
+ "heat": 0.85,
+ "oneThing": "Europe enters next week navigating acute geopolitical friction as deep budget divisions in Brussels and shifting national elections test continental unity.",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "L'enquête pénale contre le géant américain de la technologie Huawei",
+   "change": "Après la condamnation pénale du groupe chinois par un jury américain pour vol de secrets industriels, l'affaire est entrée dans une phase de recours judiciaires et les développements publics se sont temporairement mis en veille."
+  },
+  {
+   "n": "02",
+   "thread": "L'extradition de Clarissa La Porta dans l'affaire du détournement Caritas",
+   "change": "La suspension de l'extradition décidée par la justice italienne a gelé la procédure cette semaine, laissant l'enquête luxembourgeoise en attente des prochains arbitrages judiciaires à Rome."
+  },
+  {
+   "n": "03",
+   "thread": "La régulation internationale des armes autonomes et des robots tueurs",
+   "change": "Après l'échec des discussions multilatérales de Genève à établir un traité contraignant, le dossier a quitté l'agenda diplomatique immédiat sans calendrier de reprise."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "International",
+   "source": "AP News",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5",
+   "headline": "Pakistan will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+   "headlineEn": "Le Pakistan va envoyer des troupes en Arabie saoudite pour renforcer les défenses face aux attaques des Houthis",
+   "contested": "",
+   "why": "L'escalade militaire au Moyen-Orient implique désormais des puissances régionales supplémentaires, menaçant de transformer le conflit en une confrontation internationale généralisée.",
+   "stat": "1000s",
+   "statLabel": "Troops involved in regional defense commitments",
+   "chart": null,
+   "paras": [
+    "The crisis in the Middle East reached a dangerous turning point earlier this week as maritime blockades and cross-border skirmishes intensified. What began as targeted enforcement actions along critical shipping lanes swiftly broadened into direct military confrontations affecting the entire Gulf region. Commercial vessels faced unprecedented risks in strategic waterways like the Strait of Hormuz, prompting international warnings and pushing energy markets into severe turmoil. The initial skirmishes served as a stark harbinger of a wider conflict, illustrating how localized security breakdown can immediately threaten global commerce and stability.",
+    "As the days progressed, the scope of hostilities expanded rapidly across multiple fronts. Strategic infrastructure became primary targets, with energy installations suffering direct impacts that disrupted regional power supplies and forced emergency shutdowns. The United States intensified its naval blockade efforts, attempting to intercept non-compliant cargo vessels while regional militias launched retaliatory strikes against strategic ports. This rapid escalation triggered alarm among neighboring Gulf nations, which found themselves caught in the line of fire. Diplomatic channels struggled to keep pace with military developments as retaliatory cycles gained momentum across the region.",
+    "The situation further deteriorated when non-state actors intensified their offensive operations toward key administrative hubs. Advances toward coastal cities threatened to cut off vital humanitarian lifelines and disrupt essential supply distribution networks. At the same time, regional powers began mobilizing additional resources to protect strategic assets. Coalition forces launched targeted countermeasures to neutralize launch sites, but these measures failed to deter subsequent attacks. The conflict increasingly transformed from a localized insurgency into a full-scale multi-front war, drawing in external military actors seeking to preserve regional equilibrium.",
+    "A major shift occurred over the weekend when Pakistan officially announced the deployment of troops to Saudi Arabia. This significant decision was taken to reinforce the kingdom's defensive capabilities against persistent missile and drone strikes. With coalition forces mounting an active military response, threat levels across Red Sea ports remained exceptionally high. The entry of ground forces from external allies marks a formal internationalization of the defense posture. Saudi Arabia's defensive perimeter is now directly supported by foreign military contingents aimed at safeguarding critical maritime and territorial infrastructure.",
+    "Currently, the regional security environment stands at a delicate and precarious precipice. Oil production quotas under the OPEC+ framework remain frozen as member nations navigate intense geopolitical frictions and war-related logistics disruptions. International shipping operators have begun rerouting vessels around alternative maritime pathways, incurring massive operational expenses and severe delays. Meanwhile, civilian populations face compounding hardships as essential supply chains experience prolonged interruptions. Military forces throughout the Arabian Peninsula remain on high alert, anticipating potential retaliatory strikes against critical transport hubs and industrial facilities.",
+    "Diplomatic efforts to negotiate an immediate cessation of hostilities have so far yielded minimal tangible results. While international mediators continue to push for dialogue, the conflicting parties remain locked in rigid strategic positions. The Saudi-led coalition insists that operations can cease quickly if opposing forces agree to negotiate terms, yet operational actions on the ground contradict these diplomatic overtures. The absence of a clear political framework for de-escalation means that military posturing continues to dictate events, leaving little room for constructive diplomatic engagement in the immediate future.",
+    "Looking ahead, the critical determinant of this crisis will be whether external military deployments successfully deter further attacks on economic assets. The performance of newly integrated defensive contingents will be tested as opposing forces test these updated defensive lines. Furthermore, energy markets will closely monitor whether production facilities can operate securely without incurring further operational damages. If maritime routes remain vulnerable, additional international intervention may become necessary to secure global supply chains, potentially drawing even more nations into active maritime defense operations.",
+    "The next crucial milestone will involve upcoming international security discussions and potential emergency summits among regional partners. Observers will watch closely to see if third-party mediators can establish formal de-escalation protocols or temporary ceasefires. Any further expansion of hostilities toward commercial ports could force global shipping alliances to halt operations entirely through regional transit zones. The coming days will reveal whether defensive reinforcements can stabilize the perimeter or if the conflict will broaden into an uncontrollable continental military engagement."
+   ]
+  },
+  {
+   "desk": "Europe & politiques de l'UE",
+   "source": "DW",
+   "lang": "DE",
+   "paywalled": false,
+   "url": "https://www.dw.com/de/spaniens-parlamentswahlen-und-die-auswirkungen-auf-europa/a-80075322?maca=de-rss-de-all-1119-rdf",
+   "headline": "Spaniens Parlamentswahlen und die Auswirkungen auf Europa",
+   "headlineEn": "Spain's general election and its impact on Europe",
+   "contested": "",
+   "why": "L'issue des élections espagnoles pourrait faire basculer la quatrième économie de la zone euro vers la droite et modifier l'équilibre politique au sein de l'Union européenne.",
+   "stat": "39M",
+   "statLabel": "Wähler in Spanien zur Abstimmung aufgerufen",
+   "chart": null,
+   "paras": [
+    "Die politische Woche in Europa begann mit wachsender Aufregung über den bevorstehenden Urnengang in Spanien. Nach Jahren politischer Auszehrung und mühsam gebildeter Koalitionen stand die Minderheitsregierung vor einer Zerreißprobe. Von Beginn der Woche an zeichnete sich ab, dass der anstehende Wahlkampf nicht nur nationale Themen wie bezahlbaren Wohnraum berühren würde, sondern auch grundlegende europäische Zukunftsfragen. Die politischen Debatten in Madrid spiegelten die tiefe Spaltung der Gesellschaft wider, während Analysten im gesamten Kontinent aufmerksam beobachteten, ob eine erneute politische Trendwende in einer der wichtigsten EU-Nationen bevorstehen könnte.",
+    "Im Laufe der Woche verschärfte sich der Ton zwischen den führenden Lagerentscheidungen zusehends. Die konservative Opposition warf der amtierenden Führung mangelnde Handlungsfähigkeit und verfehlte Wirtschaftspolitik vor, während die regierenden Kräfte vor den Risiken eines radikalen Kurswechsels warnten. Hitzige Auseinandersetzungen über Reformgesetze und regionale Autonomien prägten die Berichterstattung. Zusätzlich sorgten kontroverse Äußerungen führender Politiker während der abschließenden Fernsehdebatten für internationale Schlagzeilen. Die Polarisierung erreichte ihren Höhepunkt, als die Umfragewerte ein äußerst knappes Rennen ankündigten und das Wählerpotenzial an den Rändern des politischen Spektrums spürbar anstieg.",
+    "Parallel zu den innenpolitischen Turbulenzen rückten die europaweiten Auswirkungen der spanischen Entscheidung immer stärker in den Mittelpunkt der Debatten. Diplomatische Beobachter in Brüssel betonten, dass ein Regierungswechsel die Ausrichtung der europäischen Migrations- und Verteidigungspolitik maßgeblich beeinflussen könnte. Die Frage, wie sich eine neugestaltete Führung in Madrid zu gemeinsamen europäischen Initiativen positionieren würde, sorgte in mehreren EU-Hauptstädten für spürbare Unruhe. Spanien, das traditionell eine pro-europäische Haltung vertrat, schien plötzlich an einem Wendepunkt zu stehen, der die mühsam ausgehandelten Kompromisse innerhalb des Europäischen Rates ins Wanken bringen könnte.",
+    "Am Wochenende schließlich öffneten die Wahllokale im ganzen Land für knapp 39 Millionen wahlberechtigte Bürgerinnen und Bürger. Erste Rückmeldungen zeigten eine vergleichsweise hohe Wahlbeteiligung, was das enorme Interesse der Bevölkerung an dieser Richtungsentscheidung unterstrich. Die Wahllokale wurden unter verstärkten Sicherheitsvorkehrungen betrieben, während die Parteien ihre Wähler bis zur letzten Minute mobilisierten. Das Ringen um jede einzelne Stimme spiegelte die historische Bedeutung dieser Abstimmung wider, deren Ergebnis richtungsweisend für die künftige politische Statik Südeuropas und das Kräfteverhältnis im Europäischen Parlament sein wird.",
+    "Derzeit wartet Europa gespannt auf die Auszählung der Stimmen und die ersten verlässlichen Hochrechnungen. Die Stimmung in den Parteizentralen schwankt zwischen verhaltenem Optimismus und großer Nervosität. Unabhängig vom genauen Ausgang steht fest, dass die Regierungsbildung kompliziert werden dürfte, da keine einzelnen Kräfte eine absolute Mehrheit auf sich vereinen können. Das Land steht somit vor langwierigen Sondierungsgesprächen, bei denen kleinere Bündnispartner eine entscheidende Rolle spielen werden. Die politischen Akteure müssen nun beweisen, ob sie trotz der tiefen Gräben fähig sind, eine stabile Führung zu formen.",
+    "Eine zentrale Erkenntnis dieser Wahlwoche ist die anhaltende Fragmentierung der Parteienlandschaft in europäischen Demokratien. Traditionelle Großparteien schaffen es kaum noch, eigenständig mehrheitsfähige Bündnisse zu schmieden, was den Einfluss von Protestbewegungen und rechten Kräften kontinuierlich vergrößert. Diese Entwicklung zwingt das politische Zentrum zu neuen strategischen Überlegungen. In ganz Europa wird aufmerksam analysiert, wie etablierte Parteien auf den Druck von außen reagieren und welche Zugeständnisse sie einzugehen bereit sind, um an der Macht zu bleiben oder tragfähige Koalitionen aufzubauen.",
+    "Was die künftige Entwicklung betrifft, wird entscheidend sein, wie schnell eine handlungsfähige Regierung vereidigt werden kann. Sollte es zu monatelangem Stillstand kommen, könnte dies wichtige europäische Gesetzgebungsprozesse verzögern. Darüber hinaus wird beobachtet werden, wie sich die neue Führung zu drängenden wirtschaftlichen Herausforderungen wie der Inflation und den steigenden Lebenshaltungskosten positioniert. Die Akzeptanz strenger Haushaltsvorgaben aus Brüssel dürfte zu einem ersten Härtetest für das künftige Kabinett werden, da die Bevölkerung schnelle wirtschaftliche Entlastungen fordert.",
+    "Der nächste entscheidende Schritt erfolgt mit dem Zusammentritt des neu gewählten Parlaments und den offiziellen Konsultationen zur Regierungsbildung. Sollte sich eine rechtsgerichtete Koalition durchsetzen, erwarten Experten rasche Initiativen zur Verschärfung der Migrationsgesetze und eine distanziertere Haltung zu EU-Klimaschutzzielen. Andernfalls müsste ein fortgeführtes Zweckbündnis mühsame Kompromisse zwischen widersprüchlichen Strömungen eingehen. Die kommenden Wochen werden zeigen, ob Spanien rasch zu politischer Stabilität zurückfindet oder ob dem Land eine Phase politischer Unsicherheit bevorsteht, die weit über seine Landesgrenzen hinausstrahlt."
+   ]
+  },
+  {
+   "desk": "Monde / géopolitique",
+   "source": "France 24",
+   "lang": "FR",
+   "paywalled": false,
+   "url": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-nouveaux-pourparlers-entre-eisenkot-et-netanyahu-en-vue-d-une-coalition",
+   "headline": "Israël : Eisenkot met fin aux discussions avec Netanyahu, faute d’accord sur la formation d’un gouvernement",
+   "headlineEn": "Israel: Eisenkot ends talks with Netanyahu after failing to reach coalition agreement",
+   "contested": "Les médias français font état d'une rupture brutale des négociations par Gadi Eisenkot, tandis que des sources britanniques et américaines soulignent que les discussions se poursuivent autour d'une proposition d'alternance formulée par Benyamin Nétanyahou.",
+   "why": "L'incapacité à former un gouvernement d'union nationale prolonge la paralysie politique israélienne au milieu d'une crise sécuritaire majeure.",
+   "stat": "2",
+   "statLabel": "Principaux blocs politiques en compétition sans majorité nette",
+   "chart": null,
+   "paras": [
+    "La crise politique israélienne s'est ouverte cette semaine dans un climat d'incertitude extrême, au lendemain d'élections législatives n'ayant dégagé aucune majorité claire. Dès les premiers jours, l'urgence de former un gouvernement d'union nationale s'est imposée face aux défis sécuritaires grandissants à la frontière. Les consultations initiales ont révélé des fractures profondes entre les principaux blocs politiques, hésitant entre la reconduction des figures traditionnelles et l'émergence de nouvelles coalitions. Cette impasse constitutionnelle a d'emblée paralysé l'action exécutive, contraignant le Premier ministre sortant à multiplier les propositions d'ouverture pour éviter un retour immédiat aux urnes.",
+    "Au milieu de la semaine, les négociations semblaient pourtant s'engager sur une voie plus constructive sous la pression de l'opinion publique et des responsables militaires. Des rencontres bilatérales ont été organisées pour explorer des formules de partage du pouvoir inédites, notamment des mécanismes de rotation à la tête du gouvernement. La perspective de surmonter les querelles partisanes a suscité un bref espoir de stabilisation. Toutefois, les divergences fondamentales sur la conduite des opérations militaires et la composition du futur cabinet ont rapidement resurgi, fragilisant les compromis naissants et ravivant les mefiances personnelles entre les principaux protagonistes du dialogue.",
+    "Les tensions se sont encore intensifiées lorsque des conditions préalables jugées inacceptables ont été posées par les différentes factions en présence. La question du contrôle des ministères régaliens et de la direction des négociations stratégiques est devenue le point d'achoppement central des discussions. Alors que certains réclamaient une rupture nette avec la gestion passée, d'autres exigeaient des garanties judiciaires et politiques strictes pour maintenir leur influence. Cette guerre d'usure politique a fini par épuiser les médiateurs, exposant publiquement l'incapacité des dirigeants à faire prévaloir l'intérêt national sur leurs ambitions personnelles respectives.",
+    "Le week-end a marqué la rupture définitive du processus de concertation avec l'annonce officielle du retrait de Gadi Eisenkot des négociations directes avec Benyamin Nétanyahou. Malgré la proposition tardive formulée par le Premier ministre sortant d'accorder à son rival le premier tour de présidence dans un gouvernement de rotation, les discussions se sont brutalement effondrées. Cet échec cuisant laisse le paysage politique totalement fragmenté et sans issue évidente. La décision d'Eisenkot d'interrompre les parlementaires de coalition confirme la profondeur du fossé qui sépare désormais les deux grands camps.",
+    "Actuellement, Israël se retrouve dans une impasse institutionnelle majeure et sans gouvernement de plein exercice alors que les crises sécuritaires régionales s'accumulent. La gestion des affaires courantes par un cabinet intérimaire limite considérablement la capacité de réaction stratégique de l'État. Sur le plan politique, l'opposition cherche à consolider une majorité alternative, mais les divisions internes rendent cette option particulièrement complexe. L'opinion publique exprime une frustration croissante face à ce blocage répété, craignant qu'une paralysie prolongée ne fragilise davantage la position diplomatique et militaire du pays sur la scène internationale.",
+    "Cette séquence politique illustre de manière frappante l'usure des mécanismes de coalition et la polarisation extrême du système parlementaire israélien. L'incapacité à sceller un accord d'union, même en période de menaces sécuritaires directes, témoigne d'une perte de confiance irréparable entre les chefs de parti. Les appareils politiques semblent désormais incapables d'opérer les synthèses nécessaires à la gouvernance. Cette rigidité institutionnelle risque de condamner le pays à une instabilité chronique, où les calculs électoraux à court terme l'emportent systématiquement sur l'élaboration de stratégies nationales durables.",
+    "Pour la suite des événements, la question centrale réside dans la capacité du président de l'État à intervenir pour imposer une médiation de la dernière chance ou confier le mandat à une autre personnalité politique. Si aucune majorité ne parvient à se dégager dans les délais constitutionnels impartis, le pays sera inévitablement contraint d'organiser de nouvelles élections législatives. Un tel scénario prolongerait l'incertitude pendant plusieurs mois, exposant l'économie et la sécurité nationale à des risques majeurs tout en accentuant la lassitude des électeurs face à la classe politique.",
+    "Les prochains jours seront décisifs pour déterminer si des négociations informelles peuvent reprendre en coulisses ou si la dissolution du parlement deviendra inéluctable. Les observateurs surveilleront avec attention les mouvements au sein de l'opposition et les réactions des partenaires internationaux d'Israël. Sans sursaut politique rapide, le pays s'enfoncera dans une crise de gouvernance prolongée, compliquant les prises de décision stratégiques dans un environnement régional particulièrement volatile. La résolution de cette crise dépendra de la volonté des acteurs clés de concéder d'ultimes compromis réalistes."
+   ]
+  },
+  {
+   "desk": "Europe & politiques de l'UE",
+   "source": "DW",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://www.dw.com/en/divisions-deepen-between-eu-member-states-after-tense-budget-summit/a-80078599?maca=en-rss-en-world-4025-rdf",
+   "headline": "Divisions deepen between EU member states after tense budget summit",
+   "headlineEn": "Les divisions s'approfondissent entre les États membres de l'UE après un sommet budgétaire tendu",
+   "contested": "",
+   "why": "L'absence d'accord sur le budget pluriannuel menace l'assistance financière européenne à l'Ukraine et paralyse les projets d'investissement d'avenir.",
+   "stat": "3%",
+   "statLabel": "Proposed tax on US tech companies in EU budget plan",
+   "chart": null,
+   "paras": [
+    "Negotiations over the European Union's long-term budget opened earlier this week in an atmosphere of pronounced friction and geopolitical tension. Member states assembled in Brussels with starkly divergent priorities regarding expenditure limits, economic recovery obligations, and collective defense funding. From the onset, the European Commission's draft proposals faced immediate resistance from several capitals, which criticized the planned allocations as fundamentally insufficient or unbalanced. This initial stalemate highlighted the enduring structural divisions between frugal Northern nations and Southern states, setting the stage for one of the most contentious budgetary confrontations in recent European history.",
+    "As the summit progressed, discussions turned increasingly bitter over proposed new revenue mechanisms designed to fund joint initiatives. A central point of contention emerged around a planned three percent tax targeting major American technology corporations, intended to generate independent EU resources. While several member states strongly endorsed the digital tax to ensure fiscal fairness, others expressed deep concern over potential trade retaliation from Washington. Concurrently, debates over extending financial assistance packages to Ukraine added further strain, as certain delegations refused to commit additional domestic resources without strict oversight mechanisms and matching national budget cuts.",
+    "Midweek proceedings saw diplomatic efforts stall completely as national leaders refused to compromise on their core financial positions. Italian leadership explicitly threatened to veto the entire agreement, refusing to sign any proposal that failed to accommodate national fiscal realities and regional investment priorities. Meanwhile, French representatives characterized the latest compromise drafts as deeply disappointing, arguing that proposed spending caps undermined European strategic autonomy. The failure to reconcile national economic demands with collective European ambitions exposed a profound lack of consensus, paralyzing decision-making processes across multiple policy areas dependent on long-term funding guarantees.",
+    "By the end of the week, the tense summit concluded prematurely without reaching any formal agreement among the twenty-seven member states. Leaders departed Brussels leaving critical financial frameworks in total limbo, including vital loan packages earmarked for Ukrainian state support. The dramatic breakdown highlighted the deepening political fractures dividing the bloc on fiscal policy, defense spending, and international financial commitments. European Council leadership was forced to acknowledge the total absence of consensus, admitting that several additional rounds of intense diplomatic bargaining would be necessary to bridge the wide chasm.",
+    "Currently, the European Union finds itself facing a severe budgetary impasse that threatens to disrupt several major policy initiatives. The postponement of the multiannual financial framework creates acute uncertainty for regional development programs and cross-border infrastructure investments across all member countries. Furthermore, the inability to finalize the financial assistance package for Kyiv sends a concerning political signal to international allies and financial markets. EU officials are now frantically working behind the scenes to draft alternative compromise packages, attempting to avert a prolonged institutional crisis ahead of the upcoming fiscal deadline.",
+    "This week's failure exposes the systemic vulnerability of the EU's unanimity requirement in complex financial negotiations. When member states prioritize domestic political considerations over collective European stability, the entire legislative apparatus risks paralysis. The persistent inability to establish shared fiscal priorities severely diminishes the bloc's capacity to project unity and strength on the global stage. Without a functional long-term budget, the European Union's ambitions of achieving strategic independence in key technological and military sectors remain severely constrained by national political divisions.",
+    "Moving forward, the key factor will be whether European leaders can devise innovative financial compromises during upcoming emergency sessions. Discussions may shift toward delaying debt repayments from pandemic-era recovery programs to free up immediate budgetary space without raising national contributions. However, overcoming ideological resistance to global tech taxation and joint defense spending will require significant political concessions from key member states. The willingness of major capitals to show flexibility will determine whether a functional budget can be established before current funding mechanisms expire.",
+    "The next critical step will occur when European negotiators convene for emergency budget talks in the coming weeks. Observers will closely monitor whether modified proposals can satisfy both fiscal conservatives demanding spending discipline and Southern nations seeking investment support. Failure to reach a compromise could force the implementation of emergency annual budgets, severely limiting long-term planning capabilities. The resolution of this fiscal dispute will ultimately test the cohesion of the Union at a time of heightened global economic instability and strategic vulnerability."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcTNuNDRTSUl1Vjl0MVZEMlc1TkJwVmlfdmwyQzdHOS1GQ19wQWlPMUpRRkZvT2Z6MjlPQThlaGl4V2JRRXd3c0Zuc0hzOEc1dm5fcE8zMVZncFg0UjMxSGxfMVpjWG95bjNJV0lMUXZjTUlUeGRaSHNpX2YxQXRGRnNqN0RNcnhqNzBTc29QWlhCSENhTmtuWC02dmk?oc=5",
+     "headline": "Crèches au Luxembourg: Ce qui va changer pour les parents dès avril 2027",
+     "headlineEn": "Daycare centers in Luxembourg: What will change for parents from April 2027",
+     "summary": "Le gouvernement luxembourgeois a officialisé les futures orientations de la prise en charge de la petite enfance qui entreront en vigueur au printemps 2027. Ces réformes prévoient une révision des chèques-service accueil ainsi qu'un renforcement des critères de qualité pédagogique et d'encadrement au sein des établissements publics et privés. Les autorités souhaitent ainsi concilier un soutien financier ciblé pour les ménages résidents et frontaliers avec une harmonisation des normes sur l'ensemble du territoire. Les fédérations du secteur saluent la prévisibilité du calendrier, tout en soulignant les défis d'attractivité des métiers de la petite enfance. Cette annonce s'inscrit dans un effort budgétaire plus large visant à préserver le pouvoir d'achat des familles.",
+     "why": "L'évolution de l'accueil de la petite enfance impacte directement le pouvoir d'achat des familles et l'organisation du travail au Grand-Duché.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTUtRTjRvZ1lFVXhQc3RUMms4MUVTWE9RZ09WVlFOWVFuWVZ0MEk0V0RTTTM2Q3AtNkJITHlaUnJLRzE5QVVRMENhVVJvQWkxZnFRWWVCZDlkQVdNQTlEdDFaaHF2bC15N1Nyemx0ZmVMWmNWTGZWLW9nQzBJdG44RkxwRkh0dmVyVXk4VQ?oc=5",
+     "headline": "POST testet Paketzustellung am Sonntag",
+     "headlineEn": "POST tests Sunday parcel delivery",
+     "summary": "Die luxemburgische POST hat ein Pilotprojekt gestartet, um die Zustellung von Paketen an Sonntagen zu testen. Mit diesem Schritt reagiert das Staatsunternehmen auf das anhaltende Wachstum des Online-Handels und das veränderte Konsumverhalten der Bevölkerung. Während der Testphase werden ausgewählte Regionen im Land sonntags beliefert, um logistische Abläufe und die Akzeptanz bei den Empfängern zu prüfen. Gewerkschaften beobachten die Entwicklung aufmerksam hinsichtlich der Arbeitsbedingungen und der Sonntagsarbeit im Dienstleistungssektor. Das Unternehmen betont, dass der Versuch wertvolle Erkenntnisse für die künftige Ausrichtung des Zustelldienstes liefern soll.",
+     "why": "L'adaptation des services postaux du weekend reflète les mutations du commerce en ligne et des habitudes de consommation résidentielles.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSjVWSG9mcnVZejBUZjV1M2RBLVpGeUZnV0tDbzBtMWRhNmJLYUIzeXVvZHREV3NCMU12WjFUMF83ZHFwUV82WXJZUVlkNi1MQ0dBOHRlSUROSUcxQm84akNPdld0MHdNUjJyZV9TMU1OVkRmM3hpR3pqNXJHbkgxNFF2MFA3enZ4X0hlMFNVcmJSVjg?oc=5",
+     "headline": "Shopping pour la bonne cause: Le bazar de la Croix-Rouge fête ses 80 ans",
+     "headlineEn": "Shopping for a good cause: The Red Cross Bazaar celebrates its 80th anniversary",
+     "summary": "La 80e édition du traditionnel Bazar de la Croix-Rouge luxembourgeoise s'est ouverte ce week-end à Luxembourg-Ville en présence de membres de la Famille grand-ducale. L'événement rassemble de nombreux bénévoles, artisans et visiteurs venus soutenir les actions caritatives de l'organisation en faveur des personnes démunies et vulnérables. Les fonds récoltés lors de cette vente solidaire serviront à financer des projets d'aide sociale locale ainsi que des interventions humanitaires internationales. Cette célébration anniversaire témoigne de l'ancrage profond de l'institution au sein de la communauté nationale et de l'engagement continu de la société civile en faveur de la solidarité.",
+     "why": "Cet événement caritatif traditionnel mobilise la société civile et soutient les actions sociales auprès des populations vulnérables.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/info-en-continu/20261129-suisse-r%C3%A9f%C3%A9rendum-d%C3%A9cisif-pour-l-avenir-des-exportations-d-armes",
+     "headline": "Les Suisses prêts à alléger les règles encadrant les exportations d'armes (projection)",
+     "headlineEn": "Swiss ready to ease arms export rules (projection)",
+     "summary": "Selon les premières projections publiées à l'issue du scrutin référendaire, les électeurs suisses se sont prononcés en faveur d'un assouplissement des règles régissant l'exportation d'équipements militaires. Initiée par le gouvernement et les milieux industriels de défense, cette réforme vise à préserver la compétitivité du secteur face à la concurrence internationale. Les partis de gauche et les organisations pacifistes avaient vivement contesté ce texte, dénonçant une atteinte aux principes fondamentaux de la neutralité helvétique. Malgré cette décision favorable, les livraisons directes d'armes vers les zones de conflit ouvert demeureront strictement réglementées et soumises à l'approbation du Conseil fédéral.",
+     "why": "Le vote suisse redéfinit les contours de la neutralité helvétique et les capacités de son industrie de défense dans un contexte sécuritaire européen tendu.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/zehntausende-demonstrieren-in-georgien-f%C3%BCr-eu-beitritt/a-80089839?maca=de-rss-de-all-1119-rdf",
+     "headline": "Zehntausende demonstrieren in Georgien für EU-Beitritt",
+     "headlineEn": "Tens of thousands protest in Georgia for EU accession",
+     "summary": "In der georgischen Hauptstadt Tiflis sind erneut zehntausende Menschen auf die Straße gegangen, um für eine Annäherung ihres Landes an die Europäische Union zu demonstrieren. Die Bürgerproteste richten sich gegen den Kurs der regierenden Partei, der Kritiker eine schleichende Abkehr von demokratischen Standards und eine Annäherung an Moskau vorwerfen. Oppositionelle Gruppen und zivilgesellschaftliche Organisationen fordern eine klare Zusage der Regierung zum europäischen Integrationsprozess. Sicherheitskräfte überwachten die Kundgebungen aufmerksam, während die politische Führung im Land weiterhin betont, an ihren außenpolitischen Zielen festzuhalten, ohne jedoch die Spannungen im Inneren abbauen zu können.",
+     "why": "La contestation pro-européenne massive en Géorgie illustre la fracture géopolitique croissante entre l'aspiration populaire occidentale et les autorités pro-russes.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEN2eWpEYnUtZ2NrX1RpUU8xRGc1ckpRQzBhdElncEpiLTNZeGFLeVlwUS10Y2p4eEdKYW5IWXFsQ0c4cHlkckxVM09qVW1tcURfRW9xYmg5b3U4dkpkRmEzZU5KMDVld29ycjM3Rms2aTFqcnVFUDJXM3JsZ0ZxNW5VcXJfQUhPT05mQm13SDNFcWFsdjZZLXFlUkFudEJxN0NScjdmbWxHUFE1bGpOcA?oc=5",
+     "headline": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones",
+     "headlineEn": "Au moins 10 morts rapportés en Ukraine alors que la Russie abat un nombre quasi-record de drones",
+     "summary": "A wave of Russian missile and drone strikes targeting strategic assets across Ukraine has left at least ten civilians dead and dozens wounded over the weekend. Ukrainian local authorities reported severe damage to regional energy networks and residential buildings. Simultaneously, Russian defense officials claimed to have intercepted a near-record volume of Ukrainian uncrewed aerial vehicles operating over border territories and deep inside Russian airspace. The surge in aerial warfare underscores the continued escalation along the frontline, even as diplomatic channels discuss potential parameters for future ceasefire talks and defensive security guarantees.",
+     "why": "L'intensification des attaques de drones de part et d'autre accentue la pression militaire pendant que s'esquissent des propositions de gel du front.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
+     "headline": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China",
+     "headlineEn": "L'opposition taïwanaise conserve le contrôle de Taipei lors d'élections locales suivies de près par la Chine",
+     "summary": "Taiwan’s main opposition Kuomintang party successfully defended its mayoral seat in Taipei following local elections across the island nation. The vote was closely monitored by regional observers and Beijing due to the party’s historical stance favoring dialogue with mainland China. Meanwhile, the ruling Democratic Progressive Party retained several key municipal strongholds in southern regions. Analysts note that while local issues dominated campaign debates, the outcome reflects a balanced political landscape as Taiwanese voters navigate economic challenges alongside ongoing cross-strait security concerns.",
+     "why": "Le maintien du KMT à Taipei reflète la complexité de l'échiquier politique taïwanais face aux tensions stratégiques récurrentes avec Pékin.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+     "headline": "Dozens killed in Myanmar military strikes on wedding venue and school",
+     "headlineEn": "Des dizaines de morts dans des frappes militaires en Birmanie sur un mariage et une école",
+     "summary": "Military air strikes conducted by Myanmar’s ruling junta have struck a wedding reception and a civilian school, killing dozens of non-combatants and injuring scores more. Human rights organizations reported severe casualties among women and children in opposition-controlled regions. The military government defended its operational actions by claiming the locations housed active anti-junta insurgents. The escalation of aerial bombardments highlights the deepening humanitarian catastrophe and civilian toll within the war-torn Southeast Asian nation.",
+     "why": "L'escalade des frappes aériennes de la junte militaire birmane aggrave le bilan humain et l'instabilité dans toute la région.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "en",
+     "url": "https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571?maca=en-rss-en-world-4025-rdf",
+     "headline": "Canada: Supreme Court largely upholds Quebec secularism bill",
+     "headlineEn": "Canada : la Cour suprême confirme en grande partie la loi sur la laïcité du Québec",
+     "summary": "Canada’s Supreme Court has largely upheld Quebec’s controversial secularism legislation, known as Bill 21, which prohibits public servants in positions of authority from wearing visible religious symbols on duty. The ruling affirms the provincial government's constitutional authority to invoke statutory override provisions to protect secular state principles. Civil liberties groups and religious minority representatives expressed deep disappointment, arguing the decision institutionalizes discrimination. The provincial leadership welcomed the landmark court decision as a crucial affirmation of Quebec's distinct legal culture.",
+     "why": "Cette décision valide les restrictions sur les symboles religieux dans la fonction publique québécoise tout en alimentant les débats sur les libertés fondamentales.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+     "headline": "Argentina's bid to stop Falklands oil drilling rejected",
+     "headlineEn": "Le recours de l'Argentine contre le forage pétrolier aux Malouines rejeté",
+     "summary": "An international tribunal has rejected an emergency legal challenge filed by Argentina to block offshore oil exploration near the Falkland Islands by UK-supported commercial ventures. Buenos Aires sought an immediate injunction citing environmental concerns and asserting its historical sovereignty claim over the South Atlantic archipelago. The ruling clears the path for energy companies to proceed with planned exploratory activities under British administrative licenses. The legal outcome is expected to strain diplomatic relations between Argentina and the United Kingdom.",
+     "why": "Le rejet du recours judiciaire argentin ouvre la voie à l'exploration énergétique britannique tout en ravivant la querelle de souveraineté insulaire.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "DW",
+     "lang": "en",
+     "url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-world-4025-rdf",
+     "headline": "Ukraine's expertise comes in handy for international drone alliances",
+     "headlineEn": "L'expertise de l'Ukraine s'avère utile pour les alliances internationales de drones",
+     "summary": "European defense firms and military planners are expanding joint manufacturing and technology partnerships with Ukrainian counter-drone specialists. By combining European industrial capacity with Ukraine’s rapid battlefield adaptation, European defense initiatives aim to accelerate uncrewed systems production. Defense ministers across several EU member states emphasized that integrating frontline operational feedback is transforming European defense doctrines. The collaborative industrial agreements represent a broader effort within the EU to build autonomous defense capabilities and secure strategic supply chains.",
+     "why": "Le partenariat industriel militaire entre l'Ukraine et plusieurs pays européens façonne l'avenir de la défense et de la production de drones au sein de l'UE.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/france/20261129-irak-sept-nouveaux-jihadistes-fran%C3%A7ais-condamn%C3%A9s-%C3%A0-la-perp%C3%A9tuit%C3%A9-dont-quentin-le-brun",
+     "headline": "Irak : sept nouveaux jihadistes français condamnés à la perpétuité, dont Quentin Le Brun",
+     "headlineEn": "Iraq: Seven more French jihadists sentenced to life imprisonment, including Quentin Le Brun",
+     "summary": "Un tribunal de Bagdad a condamné sept ressortissants français à la réclusion criminelle à perpétuité pour leur affiliation à l'organisation État islamique. Parmi les prévenus figure Quentin Le Brun, une figure connue de la mouvance djihadiste ayant rejoint la Syrie en 2014. Ce jugement s'inscrit dans le cadre des procès engagés par les autorités irakiennes contre des dizaines d'étrangers transférés depuis les camps de détention syriens. Paris maintient sa position d'opposer le retour des combattants adultes, privilégiant leur jugement sur le lieu des crimes commis.",
+     "why": "Ces jugements à l'étranger soulignent les défis juridiques et sécuritaires persistants pour les pays européens quant au traitement de leurs ressortissants partis rejoindre l'État islamique.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/citro%C3%ABn-fabrik-wird-zum-kunstmuseum-in-br%C3%BCssel-er%C3%B6ffnet-das-mit-spannung-erwartete-kanal-centre-pompidou/a-80075866?maca=de-rss-de-all-1119-rdf",
+     "headline": "Citroën-Fabrik wird zum Kunstmuseum: In Brüssel eröffnet das mit Spannung erwartete \"Kanal-Centre Pompidou\"",
+     "headlineEn": "Citroën factory becomes art museum: Tensely awaited \"Kanal-Centre Pompidou\" opens in Brussels",
+     "summary": "In Brüssel hat das neue Kunst- und Kulturzentrum \"Kanal-Centre Pompidou\" auf dem Gelände einer ehemaligen Citroën-Automobilfabrik seine Pforten geöffnet. Das ehrgeizige Architekturprojekt verbindet industrielle Geschichte mit zeitgenössischer Kunst und soll als neuer Begegnungsort im Herzen der europäischen Hauptstadt dienen. Das Museum entstand in enger Zusammenarbeit zwischen belgischen Behörden und der Pariser Kulturinstitution. Die Eröffnung wird als wichtiger Impuls für die Stadtentwicklung und die kulturelle Strahlkraft der Europaregion gewertet.",
+     "why": "La transformation du site industriel bruxellois renforce l'offre culturelle de la capitale européenne et s'inscrit dans un ambitieux projet de revitalisation urbaine.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+     "headline": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+     "headlineEn": "L'OPEP+ s'apprête à maintenir sa production inchangée face à la guerre en Iran et aux divisions internes",
+     "summary": "Delegates from the OPEC+ alliance indicated that member nations are prepared to maintain existing crude production quotas through the upcoming quarter. The decision reflects ongoing market volatility driven by regional conflict in the Middle East and diverging views among producers regarding spare capacity targets. Global energy analysts had anticipated a cautious stance as slowing demand in major importing economies balances supply disruption risks. Financial markets reacted to the policy signal with stable benchmark oil prices ahead of formal ministerial ratifications.",
+     "why": "La décision de l'OPEP+ reflète la prudence des producteurs pétroliers face à l'instabilité géopolitique et à l'évolution de la demande énergétique mondiale.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/deutschlands-rentensystem-am-limit-warum-die-reform-dr%C3%A4ngt/a-80072457?maca=de-rss-de-all-1119-rdf",
+     "headline": "Deutschlands Rentensystem am Limit: Warum die Reform drängt",
+     "headlineEn": "Germany's pension system at its limit: Why reform is urgent",
+     "summary": "Das deutsche Rentensystem steht angesichts des bevorstehenden Renteneintritts der geburtenstarken Jahrgänge vor beispiellosen finanziellen Herausforderungen. Ökonomen und Sozialexperten warnen, dass ohne strukturelle Anpassungen die Lohnnebenkosten stark steigen oder das Rentenniveau sinken könnte. In Berlin verschärft sich die politische Debatte zwischen den Koalitionspartnern über die künftige Finanzierung und das gesetzliche Renteneintrittsalter. Der Reformdruck erhöht die Dringlichkeit tragfähiger Kompromisse zur Sicherung der sozialen Systeme.",
+     "why": "Le vieillissement démographique remet en cause la viabilité du modèle social de la première économie européenne, alimentant les tensions politiques à Berlin.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261129-iran-le-rial-atteint-un-niveau-historiquement-bas-les-prix-s-envolent",
+     "headline": "Iran : le rial atteint un niveau historiquement bas, les prix s'envolent",
+     "headlineEn": "Iran: Rial reaches historic low as prices soar",
+     "summary": "La monnaie nationale iranienne, le rial, a franchi un nouveau seuil historique à la baisse face au dollar américain sur le marché libre. Cette dépréciation accélérée provoque une vive flambée de l'inflation domestique, touchant particulièrement les denrées alimentaires et les produits de première nécessité. Les sanctions financières renforcées imposées par Washington et le climat d'incertitude géopolitique au Moyen-Orient pèsent lourdement sur l'économie du pays. Les ménages iraniens font face à une érosion critique de leur pouvoir d'achat.",
+     "why": "L'effondrement de la monnaie iranienne accentue la crise de subsistance intérieure et reflète l'impact renforcé des sanctions financières américaines.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+     "headline": "Google halts 'illegal construction' of Belgian AI data centre",
+     "headlineEn": "Google suspend la construction jugée illégale d'un centre de données d'IA en Belgique",
+     "summary": "Google has suspended construction work on a planned artificial intelligence data center in Belgium following legal interventions by local regulatory authorities and environmental groups. Local officials cited compliance failures regarding environmental impact assessments and zoning permits required for the heavy energy infrastructure. The court action underscores growing public backlash across Europe over the environmental footprint and water consumption of large computing facilities. Tech executives stated they are working with regional authorities to address compliance requirements.",
+     "why": "La suspension du chantier belge illustre les oppositions environnementales et juridiques grandissantes face au déploiement massif des infrastructures d'IA en Europe.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "en",
+     "url": "https://www.dw.com/en/ai-data-centers-in-space-millions-of-satellites-and-so-many-unknowns/a-80080166?maca=en-rss-en-world-4025-rdf",
+     "headline": "AI data centers in space: Millions of satellites and so many unknowns",
+     "headlineEn": "Centres de données d'IA dans l'espace : des millions de satellites et de nombreuses inconnues",
+     "summary": "Commercial space operators are filing regulatory requests to deploy satellite constellations designed to function as orbital data centers for artificial intelligence processing. Proponents argue space-based infrastructure can leverage solar power and reduce terrestrial energy consumption. However, aerospace experts and regulatory bodies raise concerns regarding orbital debris management, spectrum congestion, and legal sovereignty over space infrastructure. The rapid push to orbital computing highlights unresolved governance questions in international space law.",
+     "why": "Les projets d'implantation spatiale pour l'IA soulèvent d'immenses défis de gouvernance orbitale, d'encombrement et d'impact environnemental.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
+     "headline": "Did Iran use Musk’s Starlink in attacks against US forces?",
+     "headlineEn": "L'Iran a-t-il utilisé le réseau Starlink d'Elon Musk lors d'attaques contre les forces américaines ?",
+     "summary": "Reports published by US media indicate that Iranian military operators may have utilized commercial Starlink satellite internet terminals during recent regional operations targeting American positions. The allegations sparked intense scrutiny in Washington regarding dual-use civilian technology enforcement and export controls. SpaceX executives and US defense officials are evaluating mechanisms to block unauthorized terminal access in conflict zones while maintaining global commercial services.",
+     "why": "La détournement de réseaux satellitaires civils à des fins militaires souligne la complexité de réguler les infrastructures de communication duales.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261129-quintupl%C3%A9-pour-le-s%C3%A9n%C3%A9galais-abdallah-sima-h%C3%A9ro%C3%AFque-avec-lens-face-%C3%A0-angers",
+     "headline": "Quintuplé pour le Sénégalais Abdallah Sima, héroïque avec Lens face à Angers",
+     "headlineEn": "Five-goal haul for Senegal's Abdallah Sima as heroic Lens beat Angers",
+     "summary": "L'attaquant sénégalais Abdallah Sima a réalisé une performance exceptionnelle en inscrivant cinq buts lors du succès de Lens contre Angers. Menés au score, les Sang et Or ont pu s'appuyer sur l'efficacité clinique de leur joueur pour signer un quintuplé inédit en Ligue 1 depuis 2014 et mettre fin à une série décevante.",
+     "why": "Cet exploit individuel inédit en Ligue 1 depuis 2014 permet à Lens d'interrompre une mauvaise série et d'engranger des points précieux.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Süddeutsche Zeitung",
+     "lang": "de",
+     "url": "https://www.sueddeutsche.de/sport/fc-bayern-hsv-kimmich-rot-platzverweis-li.3587749",
+     "headline": "0:0 beim HSV: Bayerns Problemberg wächst weiter",
+     "headlineEn": "0-0 at HSV: Bayern's mountain of problems continues to grow",
+     "summary": "Der FC Bayern München kam beim Hamburger SV nicht über ein torloses Unentschieden hinaus. Neben dem Punktverlust wiegt die Rote Karte gegen Joshua Kimmich sowie eine schwere Verletzung von Konrad Laimer schwer. Die personellen Sorgen des Rekordmeisters verschärfen sich vor den kommenden entscheidenden Wochen deutlich.",
+     "why": "Le manque d'efficacité du Bayern Munich et les suspensions disciplinaires fragilisent sa position en tête de la Bundesliga.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 26,
+  "of": 29,
+  "items": 235,
+  "skipped": [
+   "Euronews (EN): HTTP 406",
+   "Euronews (FR): HTTP 406",
+   "Foreign Affairs (EN)"
+  ]
+ },
+ "words": 5167,
+ "readMin": 26,
+ "storyCount": 25
+}
