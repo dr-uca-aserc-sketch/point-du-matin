@@ -1,0 +1,405 @@
+{
+ "date": "2026-12-01",
+ "kind": "daily",
+ "heat": 0.85,
+ "oneThing": "British acting legend Sir Michael Caine has died at age 93, while Israeli opposition leader Gadi Eisenkot edges closer to replacing Benjamin Netanyahu.",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Après-élections en Espagne",
+   "change": "Alberto Núñez Feijóo prépare la formation d'un gouvernement avec le soutien de l'extrême droite Vox après la défaite de Pedro Sánchez."
+  },
+  {
+   "n": "02",
+   "thread": "Diplomatie Pékin-Pyongyang",
+   "change": "Kim Jong-un effectue sa première visite d'État en Chine pour s'entretenir avec Xi Jinping et sceller leur soutien mutuel."
+  },
+  {
+   "n": "03",
+   "thread": "Rapport de l'ONU sur le Liban",
+   "change": "Le Haut-Commissariat aux droits de l'homme accuse Israël et le Hezbollah de probables crimes de guerre lors du conflit."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "Culture & Cinema",
+   "source": "Reuters",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGc2aXBvbGIxcmk5NDBBOXUzVTFCcG9BV2R1YTFWcTVPRjBjR0ZIZkVOYWp6ZGw4YTNQTDhqemItdENXdnZYREMwYVF4TDRPTnE1RDRySldpejVtajR6MnZRZWtVVjRUMW9ramkySG1fX3FrRkluY2NpcnZiLVBZU2pObC0zRnBPZzJJMmZRVDQ5bDF5X1kzcGRuLXNESU85a3VTLUtBOFY?oc=5",
+   "headline": "Michael Caine, the Cockney who conquered Hollywood, dies at 93",
+   "headlineEn": "Michael Caine, le Cockney qui a conquis Hollywood, s'éteint à l'âge de 93 ans",
+   "contested": "",
+   "why": "La disparition de Michael Caine marque la fin d'une époque glorieuse du cinéma britannique et mondial.",
+   "stat": "93",
+   "statLabel": "âge du décès de l'acteur britannique Sir Michael Caine",
+   "chart": null,
+   "paras": [
+    "The iconic British actor Sir Michael Caine has died at the age of ninety-three, leaving behind an extraordinary career spanning nearly eight decades across global cinema. Renowned for his distinct Cockney accent and effortlessly naturalistic acting style, Caine transitioned from humble working-class origins in London to become one of Hollywood's most revered and versatile leading men. His passing has prompted an overwhelming wave of tributes from fellow actors, directors, and fans across the globe who celebrate his vast contributions to film history, indelible screen presence, and remarkable personal journey throughout his long life.",
+    "Born Maurice Joseph Micklewhite in South London, Caine rose to international stardom during the swinging sixties with defining roles in classic films like Alfie and The Italian Job. Over his brilliant career, he appeared in well over one hundred and sixty feature films, earning six Academy Award nominations and winning two Oscars for Best Supporting Actor. His talent allowed him to move seamlessly between gritty crime dramas, sophisticated comedies, and major Hollywood blockbusters, demonstrating a rare emotional depth that captured the hearts of multiple generations of filmgoers around the world.",
+    "Throughout his lengthy career, Caine was celebrated for bringing an authentic working-class voice to a British film industry historically dominated by upper-class accents. He famously refused to alter his distinctive speech patterns, proving to aspiring actors that talent and authenticity mattered far more than social background. Directors frequently praised his exceptional professionalism, meticulous preparation, and subtle on-screen restraint. Caine believed that genuine acting meant simply being rather than performing, a philosophy that rendered his characters deeply believable, empathetic, and enduring across diverse genres and complex narrative storylines.",
+    "In the latter stages of his remarkable career, Caine introduced himself to entirely new generations of filmgoers through his fruitful collaboration with acclaimed director Christopher Nolan. Most notably, his memorable portrayal of Alfred Pennyworth, the loyal and wise butler to Bruce Wayne in the Dark Knight trilogy, earned widespread critical acclaim and box-office triumph. Nolan and other prominent filmmakers often described Caine as a talismanic presence whose quiet authority, warmth, and gravitas elevated every cinematic project he touched, cementing his status as an indispensable icon of modern global cinema.",
+    "Tributes poured in rapidly from around the international arts community as news of his death spread across major media networks. Colleagues described him as an extraordinary craftsman, a generous scene partner, and a genuine gentleman who never forgot his humble beginnings despite achieving immense global fame. Fans remembered his classic movie quotes, sharp wit, and unpretentious charm that made him a beloved household name. His impressive legacy encompasses classic cinema, prestigious accolades, and an inspiring life story that continues to resonate with audiences and artists in Britain and far beyond.",
+    "Michael Caine's passing represents a profound moment of reflection for the film industry, marking the loss of one of the last remaining titans from cinema's golden era. Beyond the accolades, awards, and memorable roles, Caine will be remembered as a pioneer who permanently broadened the possibilities for working-class performers on the international stage. His extraordinary filmography remains a timeless testament to his craft, ensuring that his warmth, intelligence, and unforgettable screen persona will continue to entertain, inspire, and captivate audiences for generations to come."
+   ]
+  },
+  {
+   "desk": "Tech & Policy",
+   "source": "AP News",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5",
+   "headline": "Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy",
+   "headlineEn": "Le PDG de Nvidia affirme au Congrès qu'il ne pensait pas que sa maîtresse était une espionne",
+   "contested": "",
+   "why": "L'affaire met en lumière les tensions croissantes entre sécurité nationale et géants de la tech américaine.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "Nvidia Chief Executive Officer Jensen Huang appeared before United States congressional committees to defend himself against intense scrutiny regarding potential national security compromises. Facing sharp questioning from lawmakers on Capitol Hill, Huang explicitly denied knowingly sharing sensitive technology or trade secrets with a former executive with whom he had an extramarital affair. The high-stakes hearings reflect growing bipartisan anxiety in Washington concerning advanced artificial intelligence technology, intellectual property protection, and potential espionage activities involving foreign powers seeking access to critical American semiconductor technology and key supply chains.",
+    "The controversy centers on allegations surrounding Huang's personal relationship with a former Nvidia vice president who is currently under federal investigation for alleged ties to foreign intelligence operations. During his testimony, Huang insisted that he had no reason to believe the woman was acting as an agent for foreign entities during their relationship. He emphasized that strict internal security protocols were consistently maintained within Nvidia, assuring lawmakers that proprietary chip designs and sensitive artificial intelligence algorithms remained fully protected from unauthorized access or illicit commercial transfer.",
+    "Lawmakers pressed Huang on how Nvidia monitors executive conduct and handles potential corporate espionage risks within its upper management ranks. Congressional committee members expressed deep concern over whether personal relationships could create vulnerabilities that foreign intelligence services might exploit to gain competitive technological advantages. Huang outlined the company's compliance measures, internal oversight mechanisms, and cooperation with federal law enforcement agencies, maintaining that Nvidia takes national security responsibilities extremely seriously while continuing to dominate the global market for high-performance artificial intelligence microchips and hardware.",
+    "The hearings come at a delicate moment for Nvidia, which has faced mounting pressure from Washington regarding chip exports to foreign markets. Federal regulators have increasingly restricted sales of advanced semiconductors to prevent potential military applications by geopolitical rivals. Huang's appearance before Congress highlights the complex intersection of corporate leadership, personal ethics, and national security in the rapidly evolving technology sector, where leading American companies find themselves on the front lines of global technological competition and strategic supply chain defense.",
+    "Company representatives and corporate officers reaffirmed that Nvidia's business operations, financial outlook, and strategic partnerships remain entirely intact despite the ongoing congressional inquiries. Executive leadership reiterated that internal audits found no evidence of compromised security or unauthorized data transfers linked to the matter. However, lawmakers indicated that congressional investigations into corporate governance, executive oversight, and foreign espionage risks in the semiconductor industry will continue, signaling sustained legislative scrutiny for major technology firms navigating complex geopolitical and regulatory landscapes.",
+    "This high-profile inquiry underscores the intense political spotlight now focused on semiconductor manufacturers as artificial intelligence becomes a central battleground for economic and strategic dominance. Washington's heightened vigilance means tech leaders must navigate unprecedented scrutiny over their personal conduct, international sales, and internal governance. As Congress considers potential legislative reforms to protect critical infrastructure, Huang's testimony serves as a stark reminder that Silicon Valley executives operate under constant observation, where corporate decisions and personal actions directly impact national security considerations and global market stability."
+   ]
+  },
+  {
+   "desk": "International & Middle East",
+   "source": "PBS News",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://www.pbs.org/newshour/world/after-key-deal-gadi-eisenkot-says-hes-close-to-forming-new-israeli-government",
+   "headline": "After key deal, Gadi Eisenkot says he's close to forming new Israeli government",
+   "headlineEn": "Après un accord clé, Gadi Eisenkot se dit proche de former un nouveau gouvernement israélien",
+   "contested": "",
+   "why": "Un changement d'alliance à Jérusalem pourrait mettre fin à l'ère Netanyahu et modifier la dynamique politique au Proche-Orient.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "Israeli opposition leader Gadi Eisenkot announced significant progress toward forming a new governing coalition, bringing the country closer to a potential political transition that could end Prime Minister Benjamin Netanyahu's long tenure in power. Following intensive negotiations and a crucial coalition agreement, Eisenkot expressed confidence that he controls sufficient parliamentary support to present a new government to the Knesset. This political breakthrough comes amid heightened domestic political tension, ongoing security challenges, and substantial international diplomacy concerning future governance, regional stability, and ceasefire arrangements in the Middle East.",
+    "The proposed coalition unites a diverse group of political factions opposed to Netanyahu's leadership, including centrist, secular, and cooperative Arab parties willing to support a new administration. Eisenkot, a former military chief of staff known for his pragmatic approach, has worked rapidly to finalize ministerial appointments and policy agreements before his statutory mandate expires. Supporters argue that a new coalition could restore political stability, address urgent domestic priorities, and reshape Israel's approach to regional security, while political opponents warn that a narrow government faces significant structural hurdles.",
+    "In a notable international development, Eisenkot held a constructive conversation with United States President Donald Trump to discuss pressing regional concerns. According to statements from Eisenkot's party, the two leaders addressed topics including Iran's nuclear ambitions, regional security, and the situation in Gaza. The discussion suggests that key foreign allies are preparing for a potential leadership change in Jerusalem, evaluating how a new administration might navigate complex diplomatic negotiations, security alliances, and strategic coordination across the broader Middle Eastern landscape.",
+    "Prime Minister Benjamin Netanyahu and his allies have vigorously criticized the opposition's coalition efforts, calling on conservative supporters to protest the prospective political agreement. Right-wing demonstrators gathered in Jerusalem to voice opposition to any government reliant on Arab political parties, highlighting deep social and political divisions within the country. Netanyahu's supporters contend that a coalition composed of ideologically disparate factions will struggle to govern effectively during a period of acute national security trial, arguing that strong, experienced leadership remains vital.",
+    "Despite fierce political pushback from the incumbent leadership, Eisenkot remains determined to finalize coalition details and request a formal vote of confidence in the Knesset. Parliamentary procedures require the designated prime minister to present his cabinet and policy guidelines before the legislature can officially approve the transition of executive power. Political analysts emphasize that securing a reliable majority will require continuous negotiation and discipline among coalition partners, as even minor disagreements could threaten the fragile consensus required to sustain a government.",
+    "If successful, Eisenkot's coalition would mark a dramatic turning point in Israeli political history, altering the balance of power and establishing new governance priorities. The coming days will be decisive as parliamentary leaders finalize agreements and prepare for a potential Knesset vote. Domestic observers and international governments alike are watching the situation closely, recognizing that the outcome will have far-reaching implications for domestic policy, regional diplomacy, international relations, and the future trajectory of security operations throughout the Middle East."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMndCY19EUzF6TnBKODc2QVFWVVM2RGVPci1keUFhTHFFY2JXYUVFQzdoam5nam94SVhHRFN5bXdyTEViRkYxNy0xYXJmQUpoSFZxYXQ1LVM4TFB2RzU2cHk1eWlEOGFGTTdNeFlVazlWbmdJcW10ZWU5RzJ2NGtFeTlBYUZzRnRYNE1jS1RVbG9ucHhmWlQ4bW9CN013eFRscWVuazlPZ1pWb3M4pHZHZEvTWlyaWlhS2ZzdmUxR0xKN0hjanVXQQ?oc=5",
+     "headline": "Désaccord sur le budget de l’UE: Luc Frieden espère un accord cette année et une dérogation sur la fiscalité du tabac",
+     "headlineEn": "EU budget disagreement: Luc Frieden hopes for an agreement this year and a tobacco tax derogation",
+     "summary": "Face au blocage persistant autour du budget européen, le Premier ministre luxembourgeois Luc Frieden a réaffirmé son souhait de voir un compromis émerger avant la fin de l'année. En parallèle, le gouvernement luxembourgeois cherche à obtenir une dérogation spécifique concernant la fiscalité appliquée au tabac. Cette mesure vise à protéger la souveraineté fiscale nationale et la compétitivité du Grand-Duché, tout en poursuivant les négociations budgétaires communautaires. Frieden insiste sur l'importance de stabiliser les finances de l'UE sans pénaliser de manière disproportionnée le modèle économique luxembourgeois.",
+     "why": "Le budget européen et les règles fiscales transfrontalières influencent directement les finances publiques luxembourgeoises.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTDhKZ1FfeWs0NjB0aDBrblVHaEZEZkllM09rVTJIU0x5NVhOVXBtbFMzdmxnVTJGZ0J3dGNZX0FySXdlVV9ZTGpqQVFyQ0dPaE1xT2pkbDQyQmdfS0xabW8zTXVuR3ZpVTVrNGl0RFFzUnd5eW1OXzB2VzA0c0N5QXBCdUVUWXV5WTlpRHpuaVhpc0lyUk5jUFBKUmQ5a3lZdmp2MUo5ck5qbzIwaEROemdCMWI?oc=5",
+     "headline": "Romain Bausch: Steuerzahler finanzieren die Reform zur Hälfte selbst",
+     "headlineEn": "Romain Bausch: Taxpayers fund half of the reform themselves",
+     "summary": "Der luxemburgische Wirtschafts- und Finanzexperte Romain Bausch bezieht klar Stellung zur geplanten Steuerreform im Grand-Duché. Seine detaillierte Analyse zeigt, dass die Bürger selbst rund die Hälfte der Entlastungen finanzieren müssen, etwa durch die kalte Progression und Anpassungen bei den indirekten Abgaben. Die Reform bringe zwar punktuelle Erleichterungen für private Haushalte, lasse aber grundlegende strukturelle Fragen des luxemburgischen Steuersystems weitgehend ungelöst. Bausch mahnt daher eine nachhaltige Finanzpolitik an, damit die staatlichen Einnahmen langfristig die steigenden öffentlichen Ausgaben decken können.",
+     "why": "La répartition de la charge fiscale touche directement le pouvoir d'achat des résidents et des frontaliers.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekY0Zzl3WEHHNW42OG1lSjFudExON0czOURPcFJ3bjJTaXNVOFpvbHJrcENFV1pWU2hCaS1fQXEzNFFRTDRGT1BZQXBVWGJBelFBZjdPamlNNE4zTnBsaVBaU0hqS281Zmx4TUtkZXRxa0R1RHlZMDVXQ2xlS3FmUnVxZElvLWhwU255UHBsMnZfOEZNSzZIbi1fWk9velBSdnF0T3NUYjFfWTNZbkdwSmpIVTBXY2ZQYWhzVGZpbjQ0Y2ZW?oc=5",
+     "headline": "Selon l'OGBL: La direction de Dussmann intimiderait ses employés avant les élections sociales",
+     "headlineEn": "According to the OGBL: Dussmann management is reportedly intimidating employees before social elections",
+     "summary": "Le syndicat OGBL accuse la direction du groupe de services Dussmann au Luxembourg de pratiquer des intimidations envers son personnel à l'approche des élections sociales. Selon l'organisation syndicale, des pressions directes seraient exercées sur les salariés pour influencer leur vote ou restreindre leur engagement syndical au sein de l'entreprise. L'OGBL demande le respect strict des droits des travailleurs et le déroulement équitable du scrutin professionnel. La direction de l'entreprise n'a pas tardé à rejeter fermement ces accusations, défendant son respect scrupuleux des règles du dialogue social.",
+     "why": "Les élections sociales déterminent la représentation des salariés dans l'une des plus grandes entreprises de services du pays.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "BBC News",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+     "headline": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+     "headlineEn": "L'ONU déclare qu'Israël et le Hezbollah pourraient avoir commis des crimes de guerre au Liban",
+     "summary": "A report by the United Nations human rights office concluded there are reasonable grounds to believe both Israel and Hezbollah committed war crimes during their recent conflict in Lebanon. The UN highlights widespread destruction and civilian casualties resulting from military operations in populated areas. Israel firmly rejected the findings as biased, alleging the report rewards terrorism, while human rights advocates call for international investigations into the actions of both parties. The report underscores growing international scrutiny over military tactics and civilian protections in Middle Eastern warfare.",
+     "why": "Les conclusions de l'ONU sur d'éventuels crimes de guerre accentuent la pression diplomatique sur le conflit au Proche-Orient.",
+     "paywalled": false,
+     "contested": "Israël rejette catégoriquement le rapport de l'ONU en le qualifiant de biaisé et partisan, alors que les enquêteurs de l'ONU affirment disposer de preuves raisonnables quant à des violations commises par les deux parties.",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/international/article/2026/12/01/recu-avec-faste-a-pekin-kim-jong-un-joue-sur-la-concurrence-entre-grandes-puissances_6817276_3210.html",
+     "headline": "Kim Jong-un, reçu avec faste en Chine, joue sur la concurrence entre grandes puissances",
+     "headlineEn": "Kim Jong-un, received with fanfare in China, plays on competition between major powers",
+     "summary": "Le dirigeant nord-coréen Kim Jong-un effectue une visite d'État en Chine, où il a été accueilli avec les honneurs par le président Xi Jinping. Cette rencontre symbolise le renforcement des liens stratégiques et économiques entre Beijing et Pyongyang, dans un contexte d'alignement diplomatique renforcé. Xi Jinping a réaffirmé le soutien ferme de la Chine à la Corée du Nord. De son côté, Kim Jong-un exploite habilement les rivalités géopolitiques mondiales pour consolider le statut de puissance nucléaire de son pays, rendant tout projet de dénucléarisation de plus en plus illusoire.",
+     "why": "Le rapprochement pérenne entre Beijing et Pyongyang complexifie la gestion de la sécurité nucléaire en Asie de l'Est.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "PBS News",
+     "lang": "en",
+     "url": "https://www.pbs.org/newshour/world/estonia-closes-border-with-russia-after-officials-blame-moscow-for-acts-of-sabotage",
+     "headline": "Estonia closes border with Russia after officials blame Moscow for acts of sabotage",
+     "headlineEn": "L'Estonie ferme sa frontière avec la Russie après avoir accusé Moscou d'actes de sabotage",
+     "summary": "Estonia has indefinitely shut down its border crossings with Russia following a series of sabotage incidents targeting its domestic defense industry. Estonian authorities explicitly blamed Moscow for orchestrating the attacks to destabilize the Baltic region. The closure has halted overland transport, leaving hundreds of commercial trucks stranded at adjacent border sectors in Latvia. The move reflects deepening security tensions between Baltic NATO members and Russia, effectively raising a new physical barrier along Europe's eastern frontier while cutting remaining transit channels.",
+     "why": "La fermeture de cette frontière clé accentue la rupture des réseaux de transit entre la Russie et l'Union européenne.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members?traffic_source=rss",
+     "headline": "El Salvador holds second mass trial for hundreds of suspected gang members",
+     "headlineEn": "Le Salvador organise un deuxième procès de masse pour des centaines de membres présumés de gangs",
+     "summary": "El Salvador has initiated a second mass trial involving over 560 suspected gang members as part of President Nayib Bukele's ongoing anti-crime crackdown. Defendants are being tried collectively in proceedings that human rights groups criticize for lacking individual due process and fair hearing guarantees. Many of the accused have been held in mega-prisons for years without formal charges or presented evidence. While the government defends the mass trials as essential to dismantling criminal syndicates, international observers express mounting concern over systemic human rights violations across the judicial system.",
+     "why": "Cette procédure judiciaire géante illustre la dérive autoritaire et la contestation des droits de la défense sous le régime Bukele.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTVhZjYydGVZcnpnYU9jeFVCOVJmcGxMbGcyLTVOY19VSVNTYUV3Q3NUNGpvZUU1alF3N0VLMEhMazlWZnZvWFhmU0ZMcjNnY2o5U2RUN0pKQmU2SnJHTWFwTnRIWDVGYmwtX09TLWNYQ0kxQU02Q3BabkpZZTFrQWZCcEE0SEpZc3gtN3djclNVQ2lHVjczQ1RUc0hkR0FtVE8wWEotZG4?oc=5",
+     "headline": "India’s lower house passes landmark legislation to expand Parliament",
+     "headlineEn": "La chambre basse de l'Inde adopte une loi historique pour élargir le Parlement",
+     "summary": "India's Lok Sabha has passed landmark legislation designed to overhaul and expand the nation's parliamentary structure. The comprehensive reform package increases the total number of legislative seats to reflect population growth and reserves one-third of all parliamentary seats for female candidates. Supported by Prime Minister Narendra Modi's government, the bill represents the most significant redrawing of India's electoral landscape in half a century. Proponents argue the measure will enhance democratic representation and gender equity, while critics monitor how seat redistribution across states will affect regional political balances.",
+     "why": "La restructuration du Parlement indien réinvente le paysage politique de la plus grande démocratie du monde.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "PBS News",
+     "lang": "en",
+     "url": "https://www.pbs.org/newshour/world/paraguay-arrests-former-first-lady-amid-probe-of-bank-collapse-that-toppled-her-husband",
+     "headline": "Paraguay arrests former first lady amid probe of bank collapse that toppled her husband",
+     "headlineEn": "Le Paraguay arrête l'ancienne première dame dans l'enquête sur la faillite bancaire qui a renversé son mari",
+     "summary": "Paraguayan police have arrested former First Lady Leticia Ocampos as part of a sweeping investigation into money laundering and illegal enrichment. The charges stem from the catastrophic collapse of Ueno Bank, an event that triggered widespread economic panic, froze the financial accounts of nearly half the country's population, and ultimately forced her husband, Santiago Peña, from the presidency. Authorities state that Ocampos played a key role in diverting funds before the bank's liquidity crisis. The scandal continues to shake Paraguay's political and financial establishment to its core.",
+     "why": "L'effondrement financier du principal établissement bancaire paraguayen provoque d'importantes répercussions politiques.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC News",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
+     "headline": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+     "headlineEn": "Plus de 220 migrants meurent après le chavirage d'une embarcation au large de la Mauritanie",
+     "summary": "More than 220 migrants lost their lives after their overcrowded vessel capsized off the coast of Mauritania. The boat was attempting to navigate the Atlantic migration route toward Spain's Canary Islands, widely recognized as one of the deadliest sea journeys in the world. Emergency services and local rescue teams recovered bodies along the coastline while searching for potential survivors. Officials report that the vessel was carrying over three hundred individuals fleeing economic hardship and regional instability, underscoring the relentless human toll of irregular migration routes toward Europe.",
+     "why": "Ce naufrage tragique met en lumière les périls extrêmes de la route migratoire de l'Atlantique vers l'Europe.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Foreign Affairs",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SanczejE2clZuaGo3V09oeW5FS3JlQUVWU1IySi1ncnpyVnJlQVg4dHpDMVlBZWF2d05DUWpGampzRkJIZDJhVGQ2U1pHVU5yMDR5N2pTM3hGanBISEpEWVRBVkI5amJfT0dneUxR?oc=5",
+     "headline": "Iran’s Dispensable Leaders",
+     "headlineEn": "Les dirigeants irremplaçables mais sacrifiables de l'Iran",
+     "summary": "An analysis in Foreign Affairs examines the political resilience and structural vulnerabilities of the Islamic Republic of Iran amidst mounting domestic economic distress and external geopolitical pressure. The article explores how the clerical regime navigates leadership succession and internal dissent by treating political elites as dispensable while prioritizing institutional self-preservation. High inflation and widespread public dissatisfaction over basic commodities pose an escalating threat to social stability. The piece concludes that despite regime adaptability, systemic economic mismanagement and shifting regional alliances severely limit Tehran's strategic leverage and internal cohesion over the long term.",
+     "why": "Une analyse approfondie des dynamiques de pouvoir internes à Téhéran face aux crises économiques et géopolitiques.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+     "headline": "Spain's vote-winner vows to govern but not cling to power at all costs",
+     "headlineEn": "Le vainqueur du scrutin en Espagne s'engage à gouverner sans s'accrocher au pouvoir à tout prix",
+     "summary": "Following Sunday's general elections in Spain, conservative leader Alberto Núñez Feijóo expressed his intent to form a government after securing the most parliamentary seats. However, his party fell short of an absolute majority, leaving him dependent on the anti-immigration Vox party to form a governing coalition. Feijóo emphasized that while he aims to lead the country out of political instability, he will not compromise fundamental principles or cling to power at any cost. Meanwhile, outgoing Socialist Prime Minister Pedro Sánchez faces potential removal from office, signaling a major political shift in Spain amid intense coalition negotiations.",
+     "why": "La formation d'une coalition incluant la droite dure en Espagne pourrait modifier l'équilibre politique au sein du Conseil européen.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMndCY1_EUzF6TnBKODc2QVFWVVM2RGVPci1keUFhTHFFY2JXYUVFQzdoam5nam94SVhHRFN5bXdyTEViRkYxNy0xYXJmQUpoSFZxYXQ1LVM4TFB2RzU2cHk1eWlEOGFGTTdNeFlVazlWbmdJcW10ZWU5RzJ2NGtFeTlBYUZzRnRYNE1jS1RVbG9ucHhmWlQ4bW9CN013eFRscWVuazlOZ1pVb3M4cEhaSG1IZEVvTWlyaWlhS2ZzdmUxR0xKN0hfanVXQQ?oc=5",
+     "headline": "Désaccord sur le budget de l’UE: Luc Frieden espère un accord cette année et une dérogation sur la fiscalité du tabac",
+     "headlineEn": "Disagreement over EU budget: Luc Frieden hopes for an agreement this year and a derogation on tobacco taxation",
+     "summary": "Les négociations autour du budget pluriannuel de l'Union européenne restent bloquées en raison de divergences marquées entre les États membres sur les priorités financières. Le Premier ministre luxembourgeois, Luc Frieden, a exprimé mardi son souhait de voir un compromis politique émerger d'ici la fin de l'année afin d'éviter un blocage budgétaire prolongé. Parallèlement, le Luxembourg sollicite des aménagements spécifiques, notamment une dérogation concernant l'harmonisation fiscale des produits du tabac. Le gouvernement vise à préserver ses recettes fiscales tout en participant de manière constructive aux discussions européennes sur la compétitivité et les investissements d'avenir.",
+     "why": "Un blocage du budget européen impacterait directement les financements des projets communautaires et la stratégie fiscale du Grand-Duché.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Euronews",
+     "lang": "en",
+     "url": "https://www.euronews.com/2026/12/01/hundreds-of-trucks-stuck-at-russian-latvian-border-after-estonia-closes-crossing",
+     "headline": "Hundreds of trucks stuck at Russian-Latvian border after Estonia closes crossing",
+     "headlineEn": "Des centaines de camions bloqués à la frontière russo-lettonne après la fermeture du passage par l'Estonie",
+     "summary": "Hundreds of freight trucks remain stranded near the Russian-Latvian border following Estonia's sudden decision to close its overland border crossings with Russia indefinitely. Tallinn cited security concerns and potential hybrid threats as the main reasons for shutting the border, which served as one of the last remaining direct transit links between Russia and the European Union. The closure has forced commercial traffic to reroute toward neighboring Baltic nations, creating severe logistical bottlenecks and extensive delays. Regional authorities are attempting to manage the growing traffic queues while security measures along the EU's eastern border continue to tighten.",
+     "why": "La fermeture progressive des frontières terrestres de l'UE avec la Russie perturbe durablement le fret transfrontalier et renforce les tensions sécuritaires dans les Baltes.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-nig%C3%A9ria-la-raffinerie-dangote-fait-une-entr%C3%A9e-historique-en-bourse",
+     "headline": "Nigéria : la raffinerie Dangote fait une entrée historique en bourse",
+     "headlineEn": "Nigeria: Dangote refinery makes historic stock market debut",
+     "summary": "La gigantesque raffinerie Dangote a concrétisé une introduction en Bourse historique mardi à la Bourse de Lagos, marquant une étape majeure pour le secteur financier africain. L'entreprise est parvenue à lever plus de deux milliards de dollars dans le cadre de cette opération particulièrement attendue par les investisseurs. Dès les premières transactions, le titre Dangote a bondi de 24 %, traduisant l'enthousiasme du marché face aux perspectives industrielles du complexe énergétique. Cette cotation doit permettre de renforcer l'autonomie pétrolière du Nigeria et de transformer la dynamique d'approvisionnement en carburant sur l'ensemble du continent africain.",
+     "why": "Cette levée de fonds record stimule les marchés financiers africains et vise à réduire la dépendance du Nigeria aux importations de carburant raffiné.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "FAZ",
+     "lang": "de",
+     "url": "https://www.faz.net/aktuell/wirtschaft/schnitzer-nennt-reform-der-rente-mit-63-eine-bankrotterklaerung-201733982.html",
+     "headline": "Chefin der Wirtschaftsweisen: Kompromiss zur „Rente mit 63“ ist eine „Bankrotterklärung“",
+     "headlineEn": "Head of Economic Experts Council: Compromise on 'Pension at 63' is a 'declaration of bankruptcy'",
+     "summary": "Die Chefin des Sachverständigenrates zur Begutachtung der gesamtwirtschaftlichen Entwicklung, Monika Schnitzer, hat den jüngsten Kompromiss der Regierungskoalition zur schrittweisen Reduzierung der sogenannten „Rente mit 63“ scharf kritisiert. In einem Beitrag bezeichnete sie das Verhandlungsergebnis als politische Bankrotterklärung, da die Reformen nicht weit genug gingen, um die langfristige Finanzierbarkeit des deutschen Rentensystems zu sichern. Auch weitere Mitglieder der Rentenkommission äußerten deutliche Vorbehalte gegen die Vereinbarungen zwischen Union und SPD. Experten mahnen seit Langem tiefgreifendere Anpassungen an, um den demografischen Wandel und die steigenden Beitragsbelastungen für die jüngeren Generationen tragfähig abzufedern.",
+     "why": "Le débat sur les retraites en Allemagne illustre la difficulté des grandes économies européennes à financer le vieillissement démographique sans déstabiliser les finances publiques.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb0VpVjhiN0F2Q1pfTVdPdjFpanRXUDkyUnhqX1dpaTdDTk5idlBUVXhoSjZzeml5SkhTWnMzSXBIeDNUbWMydmEtTXJiSDhCTGZ6MFdRNDBsN3dRS2xhZ1VmV1FwUzlRTW53OFVhUUd2RGktNF9PZmoxQk1HYXpIX2t1Wm1FMUxzd29rN2I3NFMybTFGUnBxM0Jobm0wWkZtaFgxZjdJOHI0VUtmUHI0Z0RwaDNCYzNrOHc0QmZhUU96WkE?oc=5",
+     "headline": "Amazon cuts white-collar jobs across units as company hosts flashy AWS show",
+     "headlineEn": "Amazon supprime des emplois du tertiaire dans plusieurs divisions en plein salon AWS",
+     "summary": "Amazon has initiated a new wave of corporate job cuts across multiple divisions, even as the tech giant hosts its annual flagship Amazon Web Services cloud conference in Las Vegas. The workforce reductions primarily target corporate and managerial positions, reflecting ongoing efforts to streamline operations and reduce structural expenditures. Despite robust growth in cloud computing infrastructure and artificial intelligence operations, corporate management continues to adjust staffing levels to manage cost pressure. Affected employees across various corporate departments are receiving severance packages as the company reorganizes internal teams toward high-priority technology investments and automated operational structures.",
+     "why": "La poursuite des licenciements chez Amazon démontre la réallocation des ressources du secteur technologique vers l'intelligence artificielle au détriment des postes administratifs.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGpoVm5HNjVMaHRfTkhPOEhleW9SbGlzaTVjUmxNS3N3aVhleFJHek5pbmh6SlZpdnJiYmd6aVdoOGhpSjRucDhENVptV0pVRF9ScXVvUmVRdnRoeFk1N3BFeEFkMDNxZVlnMHFjSEN0WG5Lb1MyTHZleVZmazR2aDBCZWpKRG1zeS13Nmc1WjN1RVFiUmkwZXFJNFFVNnQydWxpVk5yOFNRVlByVmc2Tk5yTQ?oc=5",
+     "headline": "OpenAI expects cash burn to surge to $45 billion in 2026, The Information reports",
+     "headlineEn": "OpenAI prévoit une consommation de trésorerie grimpant à 45 milliards de dollars en 2026, selon The Information",
+     "summary": "Artificial intelligence research company OpenAI projects its annual cash burn to increase significantly, reaching approximately $45 billion in 2026, according to financial reports cited by The Information. The substantial rise in operational expenditures is driven by expanding computing capacity requirements, advanced model training costs, and aggressive talent acquisition in a competitive market. To fund these massive capital requirements, OpenAI continues to negotiate major investment rounds with strategic corporate partners and institutional investors. The figures highlight the extraordinary financial scale needed to maintain leadership in generative artificial intelligence infrastructure as development costs escalate rapidly.",
+     "why": "L'explosion des besoins en capital d'OpenAI souligne les coûts vertigineux du développement des modèles d'IA générative de pointe.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ1N3ck82cVZJTDlLbndKdDdpZDdnX2V0QUxZaURSa0ZtejZiNlR5UF9Jck01cWlxMWJyX285TTFOYU5LWk95TTB1MGh6LWkzUG9UeUZPX2hGRWpQUnFQazJGS0NMc0R3Nm5vNmhwcTJXVldzWU12R1A5dzVLU1dza3dpNzVpT0p1NzJOWGs2bE40Y1hqTEI3ZHNHSElBQTY1VkUw?oc=5",
+     "headline": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
+     "headlineEn": "Anthropic affirme avoir trouvé un moyen théorique de casser le chiffrement qui protège Internet",
+     "summary": "Artificial intelligence research firm Anthropic announced that its researchers have identified a theoretical vulnerability method capable of undermining standard cryptographic algorithms currently securing global internet communications. The discovery focuses on mathematical frameworks that could allow advanced computational systems to decipher encrypted data channels far more rapidly than previously anticipated. While Anthropic emphasized that no practical implementation currently exists to exploit this theoretical flaw, the findings have prompted cybersecurity experts to urge accelerated adoption of post-quantum cryptographic standards. Government agencies and cybersecurity protocols worldwide are actively assessing the potential long-term implications for global digital infrastructure and sensitive data protection.",
+     "why": "Cette avancée théorique relance les inquiétudes sur la pérennité des standards actuels de cybersécurité face aux progrès de l'IA et du calcul avancé.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzdIQUpXdmxJTGRnYUNGRklHX0I4UHBROE5RRVlUa2RZQUMyZ0s0dklPNkZBYkRXdmRKOEJ1elNDRWhuZHJ6elBrVzdlMko2bktvR3NQWUpSdFVOZVlkMUhQa1ZNenFsN1NvMlRlSFpKcmNGdzhLUWV2Y1RuWjJEYXZrVjl4QjkwcEFrRUdnVDc0dDlnOEd3b01GeFB4eUxSMlFJMnlwVVNuTzQ?oc=5",
+     "headline": "Storm pounding Southern California with extreme rains and causing water rescues",
+     "headlineEn": "Une tempête frappe le sud de la Californie avec des pluies extrêmes et provoque des sauvetages aquatiques",
+     "summary": "A severe weather system driven by an El Niño pattern is pounding Southern California, bringing intense rainfall, severe localized flooding, and high-risk atmospheric conditions across urban areas. Emergency services in Los Angeles and surrounding counties have executed multiple water rescues as rising floodwaters inundate roadways and low-lying residential neighborhoods. Weather forecasters issued widespread flash flood warnings while warning residents of potential mudslides in areas previously impacted by wildfires. Local authorities have opened emergency shelters and urged communities to remain off flooded roads as extreme precipitation continues to test regional infrastructure resilience.",
+     "why": "La récurrence d'épisodes pluviométriques extrêmes liés à El Niño fragilise les infrastructures métropolitaines et intensifie les risques d'inondations éclair.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "SZ",
+     "lang": "de",
+     "url": "https://www.sueddeutsche.de/sport/bayern-hertha-dfb-pokal-urbig-pavlovic-li.3589360",
+     "headline": "FC Bayern im DFB-Pokal: Die Schwächephase ist vorerst beendet",
+     "headlineEn": "FC Bayern in DFB-Pokal: The weak phase is over for now",
+     "summary": "Der FC Bayern München hat im DFB-Pokal ein deutliches Zeichen gesetzt und den Zweitliga-Spitzenreiter Hertha BSC mit 6:1 besiegt. Nach den Startelf-Rückkehrern Michael Olise und Luis Díaz überzeugten die Münchner spielerisch, wobei Aleksandar Pavlovic als dreifacher Torschütze glänzte. Überschattet wurde der Viertelfinaleinzug jedoch von einer Kopfverletzung des Torhüters Jonas Urbig, der ausgewechselt werden musste.",
+     "why": "Ce succès éclatant qualifie le Bayern pour les quarts de finale de la Coupe d'Allemagne et met un terme provisoire à sa passe d'armes poussive.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AFP",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSQ3F6Tm9QOFp5SW15TnZkelBYMnB4SmVybFlTTW94WTlXZEpTRE85bmZyd0dCUEp4M2pUdjM3TGxqam8zX2pSRXV3Yw?oc=5",
+     "headline": "Marchand powers to world gold as records tumble in Beijing pool",
+     "headlineEn": "Marchand s'impose pour l'or mondial alors que les records tombent dans le bassin de Pékin",
+     "summary": "Le nageur français Léon Marchand a une nouvelle fois dominé les Championnats du monde en bassin à Pékin en décrochant la médaille d'or avec une performance magistrale. Au terme d'une finale intense marquée par plusieurs records battus, le champion tricolore a affirmé sa suprématie internationale. Cette victoire confirme son statut de patron de la natation mondiale et couronne une compétition particulièrement rapide en Chine.",
+     "why": "Léon Marchand confirme son hégémonie sur la natation mondiale en décrochant un nouveau titre majeur assorti de temps de référence.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 27,
+  "of": 29,
+  "items": 248,
+  "skipped": [
+   "Reuters (FR)",
+   "Euronews (FR): HTTP 406"
+  ]
+ },
+ "words": 4215,
+ "readMin": 21,
+ "storyCount": 25
+}
