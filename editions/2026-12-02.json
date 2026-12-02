@@ -1,0 +1,405 @@
+{
+ "date": "2026-12-02",
+ "kind": "daily",
+ "heat": 0.85,
+ "oneThing": "Billionaire investor Warren Buffett has died at 96, ending a legendary career that transformed Berkshire Hathaway into a trillion-dollar powerhouse.",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Élections en Espagne",
+   "change": "Alberto Núñez Feijóo et les conservateurs entament des négociations difficiles avec Vox pour former une coalition après la défaite des socialistes."
+  },
+  {
+   "n": "02",
+   "thread": "Proche-Orient",
+   "change": "En Israël, l'opposant Gadi Eisenkot annonce un accord de coalition pour remplacer Netanyahou, tandis que des extrémistes incendient des églises en Cisjordanie."
+  },
+  {
+   "n": "03",
+   "thread": "Chine et Corée du Nord",
+   "change": "Kim Jong-un poursuit sa visite d'État à Pékin, reçu chaleureusement par Xi Jinping sur fond de rivalités géopolitiques mondiales."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "Reuters",
+   "source": "Reuters",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUm5NWmJHNmVJMUFyTjZDTGx2MjBManBsUTB0UG4zQkdrbVY1VklvYURLVGtwTEEyeUota3R6d0l3d2JDNHBDVnFuZVR6anQzdURMbTc0NzBsNGhMZ3FMUlI1aGdrX2FfdHo3eEdTeFJSQmxYcGxUWjZUdmgyaUliVlpZQ0VOUVk5bkVQejh1QUlaaUxvNURka2U4QW5BOTRUeS1tMU1FZDhmYUtLN3JqYzJRTjFLdw?oc=5",
+   "headline": "Warren Buffett, legendary investor who built Berkshire Hathaway empire, dies at 96",
+   "headlineEn": "Mort de Warren Buffett, investisseur légendaire qui a bâti l'empire Berkshire Hathaway à l'âge de 96 ans",
+   "contested": "",
+   "why": "La disparition de la figure emblématique de Wall Street marque la fin d'une époque pour la finance mondiale et les marchés d'investissement.",
+   "stat": "96 ans",
+   "statLabel": "Âge du célèbre investisseur Warren Buffett à son décès",
+   "chart": null,
+   "paras": [
+    "Warren Buffett, the legendary American investor and philanthropist who transformed a struggling New England textile manufacturer into the massive conglomerate Berkshire Hathaway, has died at the age of 96. Known around the world as the Oracle of Omaha, Buffett was universally celebrated for his disciplined value-investing strategy and long-term view of market dynamics. Over seven decades, he accumulated immense wealth while retaining a famously modest lifestyle in his hometown of Omaha, Nebraska. His death marks the close of a historic chapter in modern financial history, drawing tributes from world leaders, corporate executives, and ordinary investors.",
+    "Born during the Great Depression in 1930, Buffett demonstrated an exceptional aptitude for mathematics and commerce from a very young age. He launched his first business ventures as a teenager, delivering newspapers, selling soft drinks, and installing pinball machines in local barber shops. After studying economics under Benjamin Graham at Columbia University, he refined the principles of value investing that would guide his entire career. Graham taught him to seek out fundamentally sound companies whose stock prices were significantly undervalued by short-term market noise, a simple philosophy that turned out to be extraordinarily profitable.",
+    "In 1965, Buffett took control of Berkshire Hathaway, initially aiming to turn around its core textile operation. Realizing that domestic textile manufacturing was facing insurmountable competitive headwinds, he smartly redirected the company's capital toward insurance, energy, railroads, consumer brands, and public equities. Under his leadership, Berkshire acquired massive stakes in household names such as Coca-Cola, Apple, American Express, and Bank of America. Through compound growth over more than half a century, Berkshire grew into a trillion-dollar powerhouse, delivering compound annual returns that far outpaced the benchmark S&P 500 index.",
+    "Beyond his business acumen, Buffett was equally famous for his unpretentious personality and pragmatic approach to wealth. Despite holding a personal fortune estimated at over one hundred billion dollars, he continued living in the modest Omaha house he purchased in 1958. His annual shareholder letters became required reading for millions of investors, offering clear, humorous, and straightforward commentary on corporate governance, general economics, and common investment mistakes. He eschewed complex financial engineering, repeatedly advising retail investors to invest in simple index funds rather than trying to beat the market.",
+    "Buffett was also a trailblazer in mega-philanthropy. In 2006, he pledged to give away the vast majority of his fortune to charitable foundations, most notably the Bill & Melinda Gates Foundation as well as institutions managed by his children. Alongside Bill Gates, he co-founded the Giving Pledge, encouraging hundreds of billionaires across the globe to commit at least half of their net worth to philanthropic causes. His record-setting contributions funded global health campaigns, poverty alleviation initiatives, public education projects, and social justice efforts around the world for many years.",
+    "Corporate leaders and market participants across Wall Street expressed profound sorrow following the news of his peaceful passing. Analysts note that Berkshire Hathaway spent years preparing for this inevitable transition, establishing a clear succession structure under Greg Abel to manage non-insurance operations and Ajit Jain to oversee insurance businesses. Although his steady guidance will be deeply missed, the institutional framework he carefully constructed ensures that Berkshire's corporate culture and investment principles will endure. Investors worldwide continue to reflect on the unmatched legacy of the greatest stockpicker of all time."
+   ]
+  },
+  {
+   "desk": "DW [DE]",
+   "source": "DW DE",
+   "lang": "DE",
+   "paywalled": false,
+   "url": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-rdf",
+   "headline": "Britischer Oscarpreisträger Michael Caine ist tot",
+   "headlineEn": "British Oscar winner Michael Caine dies at 93",
+   "contested": "",
+   "why": "Le décès de l'icône du cinéma britannique touche des générations de cinéphiles et de comédiens à travers le monde.",
+   "stat": "93 ans",
+   "statLabel": "Âge de l'acteur britannique Michael Caine à son décès",
+   "chart": null,
+   "paras": [
+    "Der berühmte britische Schauspieler Michael Caine ist im Alter von 93 Jahren gestorben. Seine eindrucksvolle Karriere erstreckte sich über beinahe acht Jahrzehnte und machte ihn zu einer der prägendsten Figuren des internationalen Kinos. Aus einfachen Verhältnissen stammend, arbeitete sich der zweifache Oscar-Preisträger an die Spitze der Filmwelt empor, ohne dabei seine Wurzeln in der Londoner Arbeiterklasse jemals zu vergessen. Sein unverwechselbarer Akzent und seine natürliche Eleganz brachten ihm weltweite Bewunderung ein. Regisseure, Kollegen und Fans weltweit trauern um den Verlust einer wahren Legende der Leinwand.",
+    "Geboren im Jahr 1933 im Londoner Stadtteil Rotherhithe als Maurice Joseph Micklewhite, wuchs Caine in bescheidenen Verhältnissen auf. Nach seinem Militärdienst im Koreakrieg entschied er sich für eine Theaterlaufbahn und nahm schließlich den Künstlernamen Michael Caine an. Jahrelang schlug er sich mit kleineren Bühnenrollen und Gelegenheitsarbeiten durch, bevor ihm in den 1960er Jahren der große Durchbruch gelang. Seine Darstellungen im Kriegsfilm Zulu und insbesondere in der Komödie Alfie machten ihn schlagartig zum weltweiten Star und Symbol des kulturellen Aufbruchs im damaligen Swinging London.",
+    "In den folgenden Jahrzehnten zeigte Caine eine erstaunliche Vielseitigkeit in mehr als 160 Filmproduktionen unterschiedlichster Genres. Ob als intelligenter Spion in Ipcress – Streng geheim, als schlitzohriger Ganove in Charlie staubt Millionen ab oder in dramatischen Charakterrollen, stets überzeugte er durch sein präzises und unaufgeregtes Spiel. Für seine hervorragenden Leistungen in Hannah und ihre Schwestern von Woody Allen sowie in Gottes Werk & Teufels Beitrag wurde er jeweils mit dem Oscar als bester Nebendarsteller ausgezeichnet. Später adelte ihn die britische Queen für seine Verdienste.",
+    "Auch im fortgeschrittenen Alter blieb Caine ein gefragter Darsteller für anspruchsvolle Hollywood-Produktionen. Eine jüngere Generation von Kinobesuchern lernte ihn vor allem durch seine Zusammenarbeit mit dem Regisseur Christopher Nolan kennen. In dessen gefeierter Dark Knight-Trilogie verkörperte er den treuen Butler Alfred Pennyworth mit tiefer Wärme und humorvoller Weisheit. Auch in Blockbustern wie Inception und Interstellar setzte er unvergessliche Akzente. Trotz seines enormen Erfolgs behielt Caine stets den Ruf eines äußerst professionellen, bodenständigen und nahbaren Schauspielkollegen bei allen Filmarbeiten.",
+    "Filmschaffende aus aller Welt würdigten den verstorbenen Schauspieler in zahlreichen persönlichen Nachrufen. Weggefährten hoben besonders sein außergewöhnliches handwerkliches Können und seine Fähigkeit hervor, selbst komplexen Figuren eine glaubwürdige menschliche Tiefe zu verleihen. Viele betonten, dass er die seltene Gabe besaß, vor der Kamera nicht bloß zu spielen, sondern völlig in seinen Rollen aufzugehen. Sein langer Lebensweg vom Londoner Arbeiterkind zum geachteten Weltstar inspirierte Generationen von Nachwuchsschauspielern. Sein reiches künstlerisches Erbe wird in zahlreichen Klassikern der Filmgeschichte für immer fortleben.",
+    "Mit dem Tod von Michael Caine verliert das britische und internationale Kino eine seiner letzten großen Ikonen des 20. Jahrhunderts. Seine Fähigkeit, sowohl subtilen Humor als auch tiefes menschliches Drama mühelos auf die Leinwand zu übertragen, bleibt unerreicht. Bis zuletzt blickte er dankbar auf ein erfülltes Leben und eine beispiellose Laufbahn zurück. Kinobegeisterte überall auf der Welt werden seine unverwechselbare Stimme, seine charismatische Ausstrahlung und seine zeitlosen Filmmomente in Ehren halten. Er hinterlässt eine Lücke, die in der Filmwelt kaum zu füllen sein wird."
+   ]
+  },
+  {
+   "desk": "AP News",
+   "source": "AP News",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5",
+   "headline": "Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy",
+   "headlineEn": "Le PDG de Nvidia Jensen Huang affirme devant le Congrès qu'il ne croyait pas que sa maîtresse était une espionne",
+   "contested": "",
+   "why": "L'audition du patron du géant des puces électroniques souligne les tensions géopolitiques majeures autour des technologies critiques et de la Chine.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "Nvidia Chief Executive Officer Jensen Huang testified before two U.S. House committees on Capitol Hill, addressing intense scrutiny over national security concerns and export controls. During the high-stakes hearing, Huang strongly defended his actions regarding a past extramarital relationship with an executive from a Singapore-based technology firm. He told lawmakers that he had no reason to believe the woman was acting as an undercover intelligence agent for China. The testimony highlights growing anxieties in Washington over potential leaks of critical semiconductor technology to foreign rivals amid tightening trade restrictions.",
+    "The congressional investigation centers on allegations that the Singaporean company, Megaspeed, helped Chinese entities circumvent strict American restrictions on high-end artificial intelligence microchips. Lawmakers questioned Huang extensively about whether confidential technical specifications or trade secrets were compromised during his relationship with the company's founder. Huang firmly denied transferring any sensitive corporate data or classified technological information. He emphasized that Nvidia maintains rigorous internal compliance protocols and security measures designed to prevent unauthorized access to proprietary chip designs and foreign export control violations across global operations.",
+    "As the world's leading manufacturer of advanced graphics processors, Nvidia occupies a pivotal position in the global artificial intelligence boom. The United States government has implemented increasingly stringent regulations to prevent advanced microchips from reaching Chinese military and commercial developers. Congressional committee members expressed deep worry that foreign intelligence operatives could exploit personal relationships with corporate executives to bypass export barriers. The hearing reflected the intense pressure on American tech leaders to safeguard critical supply chains and protect national security priorities in an era of escalating geopolitical competition.",
+    "In response to hostile questioning from both Republican and Democratic lawmakers, Huang underscored Nvidia's complete commitment to federal law and national security interests. He reassured the committees that internal audits conducted by independent security experts found zero evidence of compromised intellectual property or illicit technical transfers. Corporate representatives accompanying Huang emphasized that all commercial sales to international clients fully comply with United States Commerce Department rules. However, several members of Congress signaled that current oversight mechanisms might require further legislative updates to protect strategic technologies effectively.",
+    "The public hearings have drawn widespread attention across financial markets and the global technology sector. Investors have watched the proceedings closely, concerned about potential regulatory repercussions or executive distraction at the semiconductor giant. Chief Financial Officer Colette Kress separately reassured stakeholders that company operations remain fully intact and financial targets remain unaffected. Industry analysts note that Nvidia's market dominance leaves it uniquely exposed to political crosswinds between Washington and Beijing, making executive scrutiny an inevitable reality for major American tech companies operating globally.",
+    "The proceedings concluded with lawmakers requesting additional documentation and internal correspondence regarding corporate oversight of high-level executive relationships and international trade compliance. While Huang avoided immediate political sanctions, the inquiry underscores how commercial technology leadership has become inextricably linked with national defense strategy. Congress plans to continue reviewing semiconductor supply chain vulnerabilities and export enforcement policies in upcoming legislative sessions. The episode serves as a stark reminder for Silicon Valley executives that personal conduct and corporate governance are subject to strict public scrutiny today."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZzNqeWRDWHVJNTFqYld2bURaQnZ2WDUtQ0VoVVNaSkJXYnlsbDRjQzZmU1NzSF9Nc2pFMkdaS2h4RjdVek4xVGpMaUhaamR2czRwR0FNV1VNbGdqczA0MjFfM0tOYWhqcE5scllHUEtjaWRHZ2JSYzd1cHMwRllvRkJiTVQ1c1A4blFDX0xQeXFTUTRYbVh1dDBCRnBWTUwzQ2o3alJtOFQ1WFdzS0ViUTZ3eDZDWGtmc1dzWG5n?oc=5",
+     "headline": "Luxemburgisch eine „Fremdsprache“ in Luxemburg? ADR erbost über SNHBM-Jobanzeige",
+     "headlineEn": "Is Luxembourgish a \"foreign language\" in Luxembourg? ADR angered by SNHBM job ad",
+     "summary": "Die Société Nationale des Habitations à Bon Marché (SNHBM), eine staatlich geförderte Wohnungsbaugesellschaft in Luxemburg, sorgt derzeit mit einer kontroversen Stellenanzeige für erhebliche politische Aufregung. In der Stellenausschreibung wurde die luxemburgische Sprache fälschlicherweise als Fremdsprache kategorisiert, woraufhin die Partei ADR äußerst erbost reagierte und eine offizielle Erklärung forderte. Die Rechtspartei kritisiert, dass die Landessprache im eigenen Staat nicht wie eine Sekundärsprache behandelt werden dürfe, insbesondere bei Institutionen des öffentlichen Wohnungsbaus. Der Vorfall löste eine breite gesellschaftliche Debatte über die Wertschätzung und den gesetzlichen Status des Luxemburgischen im Berufsleben aus.",
+     "why": "Cette polémique reflète les tensions récurrentes autour du statut de la langue luxembourgeoise dans les institutions et le logement social.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMndCY1_0Z1zTnBKODc2QVFWVVM2RGVPci1keUFhTHFFY2JXYUVFQzdoam5nam94SVhHRFN5bXdyTEViRkYxNy0xYXJmQUpoSFZxYXQ1LVM4TFB2RzU2cHk1eWlEOGFGTTdNeFlVazlWbmdJcW10ZWU5RzJ2NGtFeTlBYUZzRnRYNE1jS1RVbG9ucHhmWlQ4bW9CN013eFRscWVuazlPZ1pWb3M4cEhaSG1IZEVvTWlyaWlhS2ZzdmUxR0xKN0hfanVXQQ?oc=5",
+     "headline": "Désaccord sur le budget de l’UE: Luc Frieden espère un accord cette année et une dérogation sur la fiscalité du tabac",
+     "headlineEn": "Disagreement over the EU budget: Luc Frieden hopes for an agreement this year and a derogation on tobacco taxation",
+     "summary": "Le Premier ministre luxembourgeois Luc Frieden s'est exprimé au sujet des négociations financières européennes en soulignant l'importance d'aboutir rapidement à un compromis à Bruxelles. Frieden a déclaré qu'il espérait fermement la conclusion d'un accord sur le budget global de l'Union européenne d'ici la fin de l'année. En outre, le Luxembourg sollicite activement une dérogation spécifique concernant l'harmonisation de la fiscalité du tabac afin de préserver ses caractéristiques économiques et ses recettes fiscales nationales. Ces tractations s'inscrivent dans un contexte d'arbitrages complexes entre les exigences budgétaires communautaires et la souveraineté fiscale des États membres.",
+     "why": "Le compromis budgétaire européen et la dérogation sur le tabac sont cruciaux pour l'équilibre des recettes fiscales du Grand-Duché.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdFlZaGFBTEM2YkRrWTV3U3oteXU3OHhWQXZfZDNrWHhGczVwbXRybU1HaFJlZ092dmhtR25QV3hWU1FvbHYwenJ6RVRFWGxyRlFVSDdWX3lvbmphYXh2YXJrajdOdHFkT2s3NlB6Q1hIUTZ1X1hUT0FQX19HWDFlSjdTc1dXdFRSUnYzRm9hTFlwbXFmVXRUMXU5OEZSNW5USEVJMmpHUE85TlR3cnpIZ0ZB?oc=5",
+     "headline": "Der Syvicol gibt den Gemeinden eine Stimme seit 40 Jahren",
+     "headlineEn": "Syvicol has been giving municipalities a voice for 40 years",
+     "summary": "Der Syndicat des Villes et Communes Luxembourgeoises (Syvicol) feiert sein 40-jähriges Bestehen als zentrale Interessenvertretung der Luxemburger Gemeinden. Seit vier Jahrzehnten gibt die Vereinigung den Kommunen eine geschlossene Stimme gegenüber der nationalen Regierung sowie den EU-Institutionen. Im Zentrum der Arbeit stehen die Festigung der lokalen Autonomie, die Begleitung von Verwaltungsreformen und die nachhaltige Entwicklung der Ortschaften. Zum Jubiläum unterstreichen Gemeindevertreter die Notwendigkeit einer starken kommunalen Selbstverwaltung, um drängende Zukunftsfragen bei der Infrastruktur, dem Wohnungsbau und dem Umweltschutz im Großherzogtum erfolgreich zu bewältigen.",
+     "why": "Le Syvicol joue un rôle charnière dans l'équilibre des pouvoirs entre le gouvernement central et les autonomies communales au Luxembourg.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "DW",
+     "lang": "en",
+     "url": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-world-4025-rdf",
+     "headline": "Israel might have committed war crimes in Lebanon — UN",
+     "headlineEn": "Israël pourrait avoir commis des crimes de guerre au Liban, selon l'ONU",
+     "summary": "The United Nations Human Rights Office has issued a report stating there are reasonable grounds to believe that Israel committed war crimes and crimes against humanity during its military operations in Lebanon. The report also noted that attacks launched by Hezbollah into northern Israeli civilian centers similarly constituted war crimes. Israeli authorities immediately rejected the findings, denouncing the document as biased and asserting that it effectively rewards terrorism. The findings add to growing international scrutiny of the regional escalation and its devastating toll on civilian infrastructure across the Middle East.",
+     "why": "Cette enquête de l'ONU accentue la pression diplomatique internationale sur les opérations militaires israéliennes au Moyen-Orient.",
+     "paywalled": false,
+     "contested": "L'ONU affirme avoir des motifs raisonnables de croire qu'Israël a commis des crimes de guerre au Liban, tandis qu'Israël rejette catégoriquement le rapport, le qualifiant de biaisé et faux.",
+     "chart": null
+    },
+    {
+     "source": "Washington Post",
+     "lang": "en",
+     "url": "https://www.washingtonpost.com/world/2026/12/01/israeli-opposition-parties-near-final-agreement-coalition-oust-netanyahu/",
+     "headline": "Israeli opposition parties near final agreement on coalition to oust Netanyahu",
+     "headlineEn": "Les partis d'opposition israéliens proches d'un accord final sur une coalition pour évincer Netanyahu",
+     "summary": "Opposition parties in Israel led by Gadi Eisenkot have reached a decisive stage in negotiations to assemble a new governing coalition, aiming to remove Prime Minister Benjamin Netanyahu from power. The political bloc has secured enough parliamentary support to potentially form a minority government backed by cooperative Arab parties ahead of an impending deadline. Meanwhile, US President Donald Trump indicated that Washington remains aligned with Eisenkot on key security issues, including strategic posture toward Iran. If finalized, the power transition would mark a monumental shift in Israeli political leadership after years of Netanyahu's governance.",
+     "why": "La chute potentielle de Benjamin Netanyahu transformerait profondément le paysage politique israélien et ses alliances diplomatiques.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Euronews",
+     "lang": "en",
+     "url": "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan",
+     "headline": "Trump and Aliyev sign Strategic Charter as US ends 34-year restrictions on Azerbaijan",
+     "headlineEn": "Trump et Aliyev signent une charte stratégique alors que les États-Unis lèvent 34 ans de restrictions sur l'Azerbaïdjan",
+     "summary": "US President Donald Trump and Azerbaijani President Ilham Aliyev have signed a landmark Strategic Partnership Charter, cementing a major diplomatic shift in the Caucasus and Central Asia. As part of the agreement, Washington formally ended 34-year-old legislative restrictions imposed on Azerbaijan during its long-standing conflict with Armenia. The bilateral deal encompasses expansive security cooperation, trade commitments, and energy infrastructure initiatives designed to strengthen American geopolitical presence in the region. The move highlights Washington's willingness to reshape long-standing foreign policy frameworks to secure strategic energy corridors and regional partnerships.",
+     "why": "Ce rapprochement redistribue les cartes géopolitiques dans le Caucase au détriment de l'influence historique de la Russie et de l'Arménie.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss",
+     "headline": "Yemeni government forces attack Houthi-held territory as battles spread",
+     "headlineEn": "Les forces gouvernementales yéménites attaquent des territoires tenus par les Houthis alors que les combats s'étendent",
+     "summary": "Yemeni government troops have launched coordinated offensives against Houthi-controlled positions as armed clashes expand across multiple front lines in the country. The military push comes alongside official calls for national unity among anti-Houthi factions to regain strategic territory. Heavy artillery fire and infantry engagements were reported across key battlegrounds, escalating a conflict that had experienced periods of uneasy stalemate. The renewed fighting threatens to further destabilize the Arabian Peninsula and worsen the severe humanitarian hardship confronting millions of Yemeni civilians.",
+     "why": "La reprise des affrontements d'ampleur au Yémen menace la stabilité sécuritaire et maritime du Moyen-Orient.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+     "headline": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+     "headlineEn": "Le Chinois Xi promet un « soutien ferme » à Kim au premier jour de sa visite d'État",
+     "summary": "Chinese President Xi Jinping hosted North Korean leader Kim Jong Un in Beijing for an official state visit, pledging firm bilateral support amid shifting global dynamics. The high-level meeting represents the second summit between the two leaders this year, following Xi's visit to Pyongyang in June. Both nations emphasized deepening diplomatic alliances and economic cooperation while navigating complex relations with Washington. The lavish reception highlights Beijing's strategic intent to reinforce its traditional alignment with North Korea as regional security discussions around nuclear deterrence continue to evolve.",
+     "why": "L'alignement renforcé entre Pékin et Pyongyang consolide le bloc asiatique face aux pressions occidentales.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+     "headline": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+     "headlineEn": "Début d'un procès de masse contre plus de 560 membres présumés de gangs au Salvador",
+     "summary": "Judicial authorities in El Salvador have opened a massive trial involving more than 560 individuals accused of belonging to criminal street gangs. The proceedings are part of President Nayib Bukele's sweeping anti-gang crackdown, which has led to the detention of tens of thousands of citizens under emergency measures. Human rights organizations have strongly criticized the mass trial format, raising concerns that defendants are being held without individualized evidence or fair access to legal representation. Supporters argue the tough security policy has drastically reduced violent crime across the nation.",
+     "why": "Les procès collectifs au Salvador illustrent le débat mondial entre efficacité sécuritaire et respect des droits de la défense.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUzduSTVWQTRsWG5wM25zQmo2TU9IX0NLMTBtSVVjOERBbmZNb3RCX1hydkdfaXpRbzNHd3BtYno1VklmUjNJM2hOc3lkUjR4MTRFT1Bnck94UXZ5REZoR21JQUMwWVUtWVN2TGVSX1RCdk5yYjc5cURUZGJIOEwwOURrUU16aDZrN2gybkhVcklCejRWdXlManN2WmhLTHowNEE?oc=5",
+     "headline": "US House passes landmark energy permitting bill",
+     "headlineEn": "La Chambre des représentants américaine adopte un projet de loi fondateur sur les permis énergétiques",
+     "summary": "The United States House of Representatives has passed landmark legislation aimed at overhauling federal energy permitting procedures to accelerate infrastructure development. The bill streamlines regulatory approval processes for both renewable energy projects and traditional fossil fuel operations by easing environmental impact requirements. Proponents argue the reform will unlock billions of dollars in private energy investment and enhance national grid reliability. However, environmental groups remain deeply divided, criticizing the reduction of statutory protections under long-standing preservation laws. The bill now advances to the White House for executive approval.",
+     "why": "Cette réforme environnementale majeure vise à accélérer les investissements énergétiques tout en modifiant le cadre réglementaire américain.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Foreign Affairs",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SanczejE2clZuaGo3V09oeW5FS3JlQUVWU1IySi1ncnpyVnJlQVg4dHpDMVlBZWF2d05DUWpGampzRkJIZDJhVGQ2U1pHVU5yMDR5N2pTM3hGanBISEpEWVRBVkI5amJfT0dneUxR?oc=5",
+     "headline": "Iran’s Dispensable Leaders",
+     "headlineEn": "Les dirigeants remplaçables de l'Iran",
+     "summary": "An analytical piece in Foreign Affairs examines the structural durability of the Iranian political regime amid internal unrest and leadership transitions. The analysis argues that Western strategy often overestimates the impact of removing key figures within Tehran's political hierarchy, as institutional mechanisms ensure continuity. Power remains concentrated within complex security networks and ideological structures that absorb political shocks and maintain regime stability. Consequently, external policymakers are urged to look beyond individual leadership figures and address the underlying institutional dynamics that sustain the Islamic Republic's domestic control and foreign strategy.",
+     "why": "L'analyse souligne la résilience institutionnelle du régime iranien face aux pressions diplomatiques et politiques externes.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUE84UWxDRTFVZzJBRUdrZFVxNmFLTXFOOFRJVDNpVmlJZTgyMnFmQ05aeW5Lb1pYNUNMX0s1UVhVVmpzbXNfRGxDQmxJcDZualZSM2ZydXpYaVZSNGlPZE9zSEFnWmZJcTNuNnhpdG5a3A1dF_dJKGf22dqc1_v_vePOFHEQvfg4MvBo7ThEWU0mYsIhR_46NrmP7FpoX5NQ5BsIWPisa60waC6DeG603e_4RMT",
+     "headline": "Warum Sánchez‘ Wahlniederlage für Ursula von der Leyen zum Verhängnis werden könnte",
+     "headlineEn": "Why Sánchez's election defeat could prove disastrous for Ursula von der Leyen",
+     "summary": "Nach den Parlamentswahlen in Spanien steht die politische Landschaft vor einer grundlegenden Umgestaltung, da die konservative Volkspartei unter Alberto Núñez Feijóo gesiegt hat, aber auf die Unterstützung der rechtspopulistischen Vox angewiesen ist. Der Machtwechsel und die Niederlage des sozialistischen Regierungschefs Pedro Sánchez erschüttern nicht nur das politische Gleichgewicht in Madrid, sondern werfen auch in Brüssel hohe Wellen auf. Für EU-Kommissionspräsidentin Ursula von der Leyen könnte das geschwächte Mitte-Links-Lager die Mehrheitsfindung bei Schlüsselvorhaben im Europäischen Parlament erheblich erschweren. Die Neuordnung in Spanien stärkt den Einfluss europaskeptischer wie auch rechter Kräfte auf EU-Ebene nachhaltig.",
+     "why": "Le revers de la gauche espagnole risque d'affaiblir les coalitions pro-européennes au sein des institutions de l'UE.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL Lëtzebuerg",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMndCY1_DS1zTnBKODc2QVFWVVM2RGVPci1keUFhTHFFY2JXYUVFQzdoam5nam94SVhHRFN5bXdyTEViRkYxNy0xYXJmQUpoSFZxYXQ1LVM4TFB2RzU2cHk1eWlEOGFGTTdNeFlVazlWbmdJcW10ZWU5RzJ2NGtFeTlBYUZzRnRYNE1jS1RVbG9ucHhmWlQ4bW9CN013eFRscWVuazlPZ1pWb3M4cEhaSG1IZEVvTWlyaWlhS2ZzdmUxR0xKN0hfanVXQQ?oc=5",
+     "headline": "Désaccord sur le budget de l’UE: Luc Frieden espère un accord cette année et une dérogation sur la fiscalité du tabac",
+     "headlineEn": "Disagreement on EU budget: Luc Frieden hopes for a deal this year and a tobacco tax exemption",
+     "summary": "Alors que les négociations entourant le budget de l'Union européenne restent bloquées en raison de profondes divergences entre les États membres, le Premier ministre luxembourgeois Luc Frieden exprime son souhait de voir un compromis aboutir avant la fin de l'année. En parallèle des discussions financières globales, le chef du gouvernement défend fermement les intérêts spécifiques du Grand-Duché à Bruxelles. Il sollicite notamment une dérogation spécifique concernant la fiscalité appliquée aux produits du tabac afin d'éviter une déstabilisation trop brutale des recettes fiscales nationales. Luc Frieden insiste sur l'importance de maintenir la solidarité communautaire tout en préservant le modèle économique luxembourgeois.",
+     "why": "Les arbitrages budgétaires européens touchent directement les recettes fiscales et la politique économique du Luxembourg.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-otan-est-plus-puissante-que-la-russie-affirme-mark-rutte-dans-un-message-adresse-directement-au-kremlin_6816226_3210.html",
+     "headline": "EN DIRECT, guerre en Ukraine : l’OTAN est « plus puissante » que la Russie, affirme Mark Rutte à l’adresse du Kremlin",
+     "headlineEn": "NATO is 'more powerful' than Russia, Mark Rutte tells Kremlin",
+     "summary": "Lors d'une conférence de presse organisée à Bruxelles, le secrétaire général de l'OTAN, Mark Rutte, a envoyé un avertissement sans ambiguïté à l'attention des dirigeants russes. Le patron de l'Alliance atlantique a réaffirmé avec force que l'organisation militaire demeure nettement plus puissante que la Russie et invincible face aux tentatives de déstabilisation. Il a souligné que l'unité des pays membres constitue un rempart inébranlable contre lequel Moscou ne pourra jamais l'emporter. Cette prise de parole ferme intervient alors que l'Alliance cherche à consolider son soutien militaire à l'Ukraine tout en envoyant un signal de dissuasion stratégique clair au Kremlin.",
+     "why": "La fermeté affichée par l'OTAN vise à maintenir la cohésion des Alliés face aux menaces répétées de Moscou.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/01/en-route-vers-la-presidence-de-davos-christine-lagarde-s-eloigne-d-une-candidature-a-l-election-presidentielle-francaise_6817283_3234.html",
+     "headline": "Christine Lagarde, en route vers la présidence de Davos, s’éloigne d’une candidature à l’élection présidentielle française",
+     "headlineEn": "Christine Lagarde, heading to Davos presidency, steps away from a French presidential bid",
+     "summary": "L'actuelle présidente de la Banque centrale européenne, Christine Lagarde, se prépare à prendre la tête du Forum économique mondial de Davos dès le 4 décembre. Cette nomination très attendue marque un tournant majeur dans la trajectoire de l'ancienne ministre française des Finances, s'éloignant ainsi des spéculations sur sa candidature à la présidentielle française de 2027. En acceptant ces fonctions prestigieuses au sein de l'organisation suisse, elle privilégie une carrière sur la scène économique internationale plutôt qu'un retour dans l'arène politique nationale. Ce choix clarifie son avenir personnel tout en amorçant la transition future à la présidence de l'institution monétaire de Francfort.",
+     "why": "Ce départ vers Davos met fin aux rumeurs politiques en France et prépare le renouvellement de la direction de la BCE.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb0VpVjhiN0F2Q1pfTVdPdjFpanRXUDkyUnhqX1dpaTdDTk5idlBUVXhoSjZzeml5SkhTWnMzSXBIeDNUbWMydmEtTXJiSDhCTGZ6MFdRNDBsN3dRS2xhZ1VmV1FwUzlRTW53OFVhUUd2RGktNF9PZmoxQk1HYXpIX2t1Wm1FMUxzd29rN2I3NFMybTFGUnBxM0Jobm0wWkZtaFgxZjdJOHI0VUtmUHI0Z0RwaDNCYzNrOHc0QmZhUU96WkE?oc=5",
+     "headline": "Amazon cuts white-collar jobs across units as company hosts flashy AWS show",
+     "headlineEn": "Amazon supprime des postes de cadres dans plusieurs unités en plein événement AWS",
+     "summary": "Amazon has initiated a new wave of corporate job cuts across several business units, even as the tech giant showcases its cloud computing developments at its annual AWS conference. The layoffs affect white-collar employees as executive management continues to streamline corporate headcount and optimize operational costs following years of rapid expansion. This contrast highlights the ongoing tension between heavy investments in artificial intelligence infrastructure and strict corporate cost discipline. Analysts observe that tech firms are prioritizing efficiency and reallocating capital toward AI capabilities while reducing administrative overhead across conventional enterprise operations.",
+     "why": "Amazon illustre la tendance des géants technologiques à réduire leurs effectifs administratifs pour financer leurs investissements IA.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "FAZ",
+     "lang": "de",
+     "url": "https://www.faz.net/aktuell/wirtschaft/schnitzer-nennt-reform-der-rente-mit-63-eine-bankrotterklaerung-201733982.html",
+     "headline": "Chefin der Wirtschaftsweisen: Kompromiss zur „Rente mit 63“ ist eine „Bankrotterklärung“",
+     "headlineEn": "Head of Economic Council: Compromise on 'pension at 63' is a 'declaration of bankruptcy'",
+     "summary": "Der von der Koalition aus CDU/CSU und SPD ausgehandelte Kompromiss zur schrittweisen Reduzierung statt Abschaffung der sogenannten Rente mit 63 stößt bei führenden Ökonomen auf scharfe Kritik. Monika Schnitzer, die Vorsitzende des Sachverständigenrates zur Begutachtung der gesamtwirtschaftlichen Entwicklung, bezeichnete die Einigung öffentlich als finanzpolitische Bankrotterklärung. Auch Mitglieder der Rentenkommission warnen davor, dass halbe Maßnahmen die drängenden demografischen Lasten des Rentensystems keineswegs lösen. Die Entscheidung verdeutlicht den schwierigen Spagat der Bundesregierung zwischen der politischen Zumutbarkeit von Reformen und der langfristigen Bezahlbarkeit der gesetzlichen Altersvorsorge in Deutschland.",
+     "why": "Les hésitations allemandes sur les retraites soulignent le défi budgétaire majeur posé par le vieillissement démographique en Europe.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ1N3ck82cVZJTDlLbndKdDdpZDdnX2V0QUxZaURSa0ZtejZiNlR5UF9Jck01cWlxMWJyX285TTFOYU5LWk95TTB1MGh6LWkzUG9UeUZPX2hGRWpQUnFQazJGS0NMc0R3Nm5vNmhwcTJXVldzWU12R1A5dzVLU1dza3dpNzVpT0p1NzJOWGs2bE40Y1hqTEI3ZHNHSElBQTY1VkUw?oc=5",
+     "headline": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
+     "headlineEn": "Anthropic affirme avoir trouvé un moyen théorique de casser le chiffrement du web",
+     "summary": "Artificial intelligence research firm Anthropic announced that its researchers have uncovered a theoretical methodology that could potentially crack conventional cryptographic algorithms safeguarding internet traffic. While the company emphasized that this vulnerability remains purely theoretical and cannot be immediately exploited in practical scenarios, cybersecurity experts view the discovery as a significant milestone. The finding highlights the accelerating capacity of advanced AI models to analyze complex mathematical frameworks underlying modern cybersecurity standards. Industry leaders are urging cybersecurity vendors and software developers to expedite the implementation of post-quantum and AI-resistant encryption standards across digital networks.",
+     "why": "Cette avancée scientifique rappelle la nécessité de renforcer la cybersécurité mondiale face aux capacités émergentes de l'IA.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261201-etats-unis-los-angeles-californie-alerte-risques-inondations-potentiellement-mortelles-crues-tempete-el-nino-evacuation-intemperies",
+     "headline": "États-Unis : Los Angeles en alerte face aux risques d'inondations 'potentiellement mortelles'",
+     "headlineEn": "United States: Los Angeles on alert for 'potentially deadly' flooding risks",
+     "summary": "Une tempête hivernale particulièrement violente s'abat actuellement sur le sud de la Californie, provoquant des précipitations torrentielles et menaçant de déclencher des inondations potentiellement mortelles. Les autorités météorologiques de Los Angeles et du comté de Ventura ont émis des bulletins d'alerte maximale en raison des risques élevés de crues éclair et de glissements de terrain. Plusieurs axes routiers stratégiques ont été fermés, tandis que des ordres d'évacuation préventive ont été transmis aux habitants des zones vulnérables. Cet événement climatique extrême met à rude épreuve les infrastructures urbaines peu habituées à recevoir de tels volumes de pluie en si peu de temps.",
+     "why": "Les phénomènes météorologiques extrêmes répétés en Californie soulignent la vulnérabilité croissante des grandes métropoles face au changement climatique.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/kanada-meldet-mutmaßlich-ki-gestützte-cyberangriffe/a-80103193?maca=de-rss-de-all-1119-rdf",
+     "headline": "Kanada meldet mutmaßlich KI-gestützte Cyberangriffe",
+     "headlineEn": "Canada reports suspected AI-supported cyberattacks",
+     "summary": "Die kanadische Regierung ist nach offiziellen Angaben das Ziel einer Serie von Cyberangriffen geworden, die mutmaßlich mit Unterstützung künstlicher Intelligenz durchgeführt wurden. Regierungsstellen bestätigten die Attacken auf staatliche IT-Systeme, untersuchen derzeit jedoch noch das genaue Ausmaß der entstandenen Schäden und den Ursprung der Angreifer. Der Einsatz von KI-Technologien ermöglicht es Hackern, Angriffsvektoren zu automatisieren und Sicherheitsbarrieren rascher zu überwinden. Behörden weltweit beobachten diese Entwicklung mit großer Sorge, da automatisierte Angriffe die digitale Infrastruktur von Staaten zunehmend bedrohen. Kanada hat seine Cybersicherheitsmaßnahmen umgehend verschärft, um weitere Vorfälle zu verhindern.",
+     "why": "L'usage croissant de l'IA par des cyberattaquants exige une modernisation urgente de la défense numérique des États.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "AFP.com",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSQ3F6Tm9QOFp5SW15TnZkelBYMnB4SmVybFlTTW94WTlXZEpTRE85bmZyd0dCUEp4M2pUdjM3TGxqam8zX2pSRXV3Yw?oc=5",
+     "headline": "Marchand powers to world gold as records tumble in Beijing pool",
+     "headlineEn": "Marchand s'empare de l'or mondial alors que les records tombent à Pékin",
+     "summary": "French swimming star Léon Marchand delivered another dominant performance in Beijing, securing world gold in convincing fashion. Marchand shattered competitive records in the pool, continuing his remarkable run of international victories following his Olympic triumphs. His impressive speed and technical precision left rival swimmers far behind, confirming his undisputed standing as one of the dominant figures in modern swimming worldwide.",
+     "why": "Léon Marchand confirme son hégémonie mondiale sur la natation internationale.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "SZ",
+     "lang": "de",
+     "url": "https://www.sueddeutsche.de/sport/bayern-hertha-dfb-pokal-urbig-pavlovic-li.3589360",
+     "headline": "FC Bayern im DFB-Pokal: Die Schwächephase ist vorerst beendet",
+     "headlineEn": "FC Bayern in DFB-Pokal: Weak phase ended for now",
+     "summary": "Der FC Bayern München hat seine jüngste Schwächephase im DFB-Pokal eindrucksvoll beendet und den Zweitliga-Spitzenreiter Hertha BSC mit 6:1 besiegt. Die zurückgekehrten Leistungsträger Michael Olise und Dreifachtorschütze Aleksandar Pavlovic dominierten das Spielgeschehen nach Belieben. Allerdings trübte eine verletzungsbedingte Auswechslung von Torhüter Jonas Urbig nach einem Kopftreffer die Freude über den Einzug ins Viertelfinale der Münchner deutlich.",
+     "why": "Le Bayern Munich retrouve son efficacité offensive pour se qualifier sans trembler en Coupe d'Allemagne.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 27,
+  "of": 29,
+  "items": 246,
+  "skipped": [
+   "Reuters (FR)",
+   "Euronews (FR): HTTP 406"
+  ]
+ },
+ "words": 4224,
+ "readMin": 21,
+ "storyCount": 25
+}
