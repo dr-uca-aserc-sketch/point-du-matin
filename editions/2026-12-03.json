@@ -1,0 +1,257 @@
+{
+ "date": "2026-12-03",
+ "kind": "daily",
+ "heat": 0.7,
+ "oneThing": "US Congress sent a bill to President Donald Trump that would force the release of additional files related to Jeffrey Epstein.",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Publication des affaires Epstein aux États-Unis",
+   "change": "Le Sénat américain a approuvé à l'unanimité le projet de loi ordonnant la divulgation de nouveaux documents, le transmettant directement à Donald Trump."
+  },
+  {
+   "n": "02",
+   "thread": "Procédure judiciaire contre Nidal Hasan (Fort Hood)",
+   "change": "Après une brève suspension en première instance, la cour d'appel américaine a réautorisé l'exécution par peloton d'exécution du condamné."
+  },
+  {
+   "n": "03",
+   "thread": "Tensions politiques et coalition en Israël",
+   "change": "Gadi Eisenkot poursuit les négociations de coalition avec les partis ultra-orthodoxes pour évincer Benjamin Netanyahou, alors qu'un allié fixe de nouvelles exigences."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "Justice",
+   "source": "AP News",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmxzNVU3a1BmQ0RYaldDS3BYZ0wtMHZReEVFeVA4TTZ1dzc2N0ZMRG1rVjZYNTB5OXVtX0lmTy1TWWx6bXJjYTZYV1VwTjhadUhqejJNUFNRQkFRXzRyRm40Y0JvRkF2RGcyZUpTVHowdkdPd3YwRWktdzdxMkpuUEc0RmhDVjhYanJYWnd1NnNXUzVrVU5DRV93QXY2ekxfR2dnVTBNQQ?oc=5",
+   "headline": "Army says it will execute ex-Maj. Nidal Hasan on Saturday for Fort Hood massacre",
+   "headlineEn": "L'armée américaine annonce l'exécution ce samedi de l'ancien commandant Nidal Hasan pour le massacre de Fort Hood",
+   "contested": "",
+   "why": "Cette décision judiciaire relance le débat sur l'application de la peine de mort militaire aux États-Unis après 65 ans de moratoire.",
+   "stat": "13",
+   "statLabel": "personnes tuées lors de la fusillade de Fort Hood en 2009",
+   "chart": null,
+   "paras": [
+    "The United States military has officially announced that it plans to proceed with the execution of former Army Major Nidal Hasan this coming Saturday. Hasan was convicted for his role in the deadly 2009 shooting spree at the Fort Hood military base in Texas, which resulted in the tragic deaths of thirteen people and left dozens of others injured. The announcement follows a swift sequence of judicial actions that cleared the remaining legal obstacles, paving the way for the military justice system to carry out the death sentence after more than a decade of complex post-conviction appeals.",
+    "The path to this scheduled execution saw dramatic procedural turns in federal courts over recent days. A lower district judge had temporarily granted a stay of execution earlier in the week to review defense petitions regarding constitutional rights and trial procedures. However, a federal appeals court promptly overturned that stay, concluding that the lower court had committed a fundamental legal error by staying the execution. This appellate ruling effectively restored the military authority's mandate to execute Hasan, rejecting the defense arguments for additional delays and permitting military correctional officers to finalize their operational preparations.",
+    "If the sentence is carried out as scheduled, Hasan's execution will mark the first military execution executed by the United States armed services in sixty-five years. The decision brings renewed focus to the military death penalty framework, which operates under distinct statutory procedures within the Uniform Code of Military Justice. Legal scholars and civil rights observers have closely tracked the proceedings due to the rarity of military capital punishment and the specific statutory requirements needed before a military commander can order a capital sentence executed. The case highlights long-standing debates regarding military legal administration.",
+    "The 2009 shooting at Fort Hood remains one of the most horrific domestic violence events on an American military installation. Hasan, who served as a military psychiatrist prior to the attack, opened fire on unarmed service members preparing for deployment overseas. The assault shattered families and triggered immediate operational reviews across military facilities nationwide to strengthen installation security and identify internal threats. For many victims and surviving family members, the impending execution represents a long-awaited finality to a painful legal battle that has spanned nearly seventeen years since the tragic events took place.",
+    "Defense attorneys representing Hasan had raised multiple challenges regarding his mental state during court-martial proceedings and subsequent legal challenges. They argued that technical aspects of his defense representation and military court rulings warranted further scrutiny from federal civilian courts. However, government prosecutors maintained throughout the appellate process that Hasan received full due process under military law and that the gravity of his actions justified the capital sentence imposed by the military panel. The appellate court agreed with the prosecution, confirming that no further federal intervention was legally justified under existing statutes.",
+    "As Saturday approaches, military officials at the designated federal facility are finalizing the security protocols and logistical arrangements required for carrying out the sentence by firing squad. Public interest and media attention remain high, reflecting the profound historical weight of the decision. While some advocacy groups raise broader ethical questions about capital punishment in general, military authorities emphasize their adherence to established legal mandates. The impending execution serves as a stark reminder of the tragic events at Fort Hood and closure of a historic military judicial proceeding."
+   ]
+  },
+  {
+   "desk": "International",
+   "source": "DW",
+   "lang": "DE",
+   "paywalled": false,
+   "url": "https://www.dw.com/de/usa-warnen-vor-übergreifen-des-ukraine-krieges-auf-nato-staaten/a-80116888?maca=de-rss-de-all-1119-rdf",
+   "headline": "USA warnen vor Übergreifen des Ukraine-Krieges auf NATO-Staaten",
+   "headlineEn": "US warns of Ukraine war spreading to NATO states",
+   "contested": "La Pologne demande l'interception des missiles russes au-dessus de l'Ukraine, mais plusieurs alliés dont l'Allemagne, l'Italie et les États-Unis prônent la retenue.",
+   "why": "Les récentes frappes russes près d'ambassades à Kiev et la multiplication des incidents frontaliers inquiètent vivement l'Alliance atlantique.",
+   "stat": "25",
+   "statLabel": "personnes tuées dans les attaques russes récentes à travers l'Ukraine",
+   "chart": null,
+   "paras": [
+    "US-Außenminister Marco Rubio hat auf dem NATO-Gipfel in Brüssel vor der wachsenden Gefahr gewarnt, dass sich der Ukraine-Krieg auf das Gebiet der Verbündeten ausweiten könnte. Die Besorgnis unter den Allianzpartnern nimmt deutlich zu, da in letzter Zeit mehrere Vorfälle an den Grenzen gemeldet wurden. Rubio betonte vor den versammelten Außenministern, dass die zunehmenden Luftangriffe und Verletzungen des Luftraums eine ernste Bedrohung für die gesamte Region darstellen. Die Mitgliedstaaten müssen daher ihre Aufmerksamkeit schärfen und auf mögliche Deeskalationsschritte sowie verteidigungspolitische Anpassungen vorbereitet sein, um den Frieden in Europa langfristig zu sichern.",
+    "In den vergangenen Tagen haben massive russische Drohnen- und Raketenangriffe schwere Schäden in ukrainischen Städten angerichtet. Besonders betroffen war die Hauptstadt Kiew, wo historische Gebäude und auch das Umfeld diplomatischer Vertretungen getroffen wurden. Unter anderem zersprangen Fensterscheiben der deutschen Botschaft durch die Wucht von Detonationen in unmittelbarer Nähe. Präsident Wolodymyr Selenskyj verurteilte die Angriffe scharf als zielgerichteten Terror gegen die Zivilbevölkerung. Die Vorfälle verdeutlichen die anhaltende Brutalität des Konflikts und setzen die internationalen Partner unter erheblichen Druck, ihre Unterstützung für die ukrainische Luftverteidigung nochmals zu verstärken.",
+    "Innerhalb des Bündnisses wird derzeit intensiv über die richtige Strategie gegenüber den russischen Angriffen diskutiert. Während Polen fordert, dass NATO-Kräfte russische Raketen bereits über ukrainischem Gebiet abfangen sollten, mahnen andere Partner wie Deutschland, die USA und Italien zur Vorsicht. NATO-Generalsekretär Mark Rutte stellte klar, dass es innerhalb der Allianz noch keinen Konsens für einen solch weitreichenden Schritt gibt. Die Zurückhaltung entspringt der Sorge vor einer direkten militärischen Konfrontation zwischen der NATO und Russland, was zu einer unkontrollierbaren Eskalation führen könnte. Die Debatte offenbart unterschiedliche Sicherheitswahrnehmungen.",
+    "Neben den militärischen Herausforderungen rücken auch die diplomatischen Vertretungen in Kiew verstärkt in den Fokus. Die Einschläge nahe westlicher Botschaften werden von vielen Beobachtern als gezielte Provokation Moskaus interpretiert, um die Unterstützung der europäischen Staaten für die Ukraine zu schwächen. Trotz der Schäden an Gebäuden wie der deutschen Botschaft betonen europäische Politiker, dass sich das Bündnis nicht einschüchtern lasse. Die Präsenz internationaler Diplomaten vor Ort bleibt ein wichtiges Zeichen der Solidarität. Dennoch erzwingen die jüngsten Vorfälle eine ständige Überprüfung der Sicherheitsmaßnahmen für das diplomatische Personal im Land.",
+    "Parallel zu den geopolitischen Spannungen gewinnt die Diskussion über die langfristige Finanzierung der Verteidigungsausgaben an Bedeutung. Die Vereinigten Staaten drängen die europäischen Partner sowie Kanada dazu, ihre Militärbudgets weiter aufzustocken und insbesondere den Schutz der arktischen Regionen zu verstärken. Viele europäische Länder stehen vor der schwierigen Aufgabe, hohe Verteidigungsinvestitionen mit den veränderten wirtschaftlichen Rahmenbedingungen abzustimmen. Die Beratungen in Brüssel machten deutlich, dass der Ukraine-Krieg die gesamte europäische Sicherheitsarchitektur nachhaltig verändert hat und dauerhaft höhere Mittel für Abschreckung und Verteidigung erforderlich sein werden.",
+    "Die kommenden Wochen werden zeigen, ob die NATO-Staaten eine gemeinsame Linie zur Abwehr hybrider und konventioneller Bedrohungen finden können. Die Zivilbevölkerung in der Ukraine blickt mit Sorge auf den bevorstehenden Winter, da die Infrastruktur des Landes durch die ständigen Luftangriffe stark geschädigt ist. International laufen weitere diplomatische Initiativen, um Lösungen für eine Stabilisierung der Region zu suchen. Das Treffen der Außenminister verdeutlichte jedoch, dass die diplomatischen Wege steiniger werden und die Einigkeit der Alliierten auf eine harte Probe gestellt wird, während der Krieg unvermindert weitergeht."
+   ]
+  },
+  {
+   "desk": "Technologie",
+   "source": "Al Jazeera",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say?traffic_source=rss",
+   "headline": "Nvidia’s top lawyer contradicted CEO Huang in testimony, US lawmakers say",
+   "headlineEn": "Le principal avocat de Nvidia a contredit le PDG Jensen Huang lors de son audition, selon les parlementaires américains",
+   "contested": "",
+   "why": "Les divergences de témoignages au Congrès américain accentuent la pression réglementaire sur les exportations de puces d'IA vers la Chine.",
+   "stat": "9",
+   "statLabel": "heures d'audition à huis clos pour le directeur juridique de Nvidia",
+   "chart": null,
+   "paras": [
+    "United States lawmakers conducting a high-profile inquiry into artificial intelligence chip exports have stated that Nvidia’s chief legal officer, Tim Teter, provided testimony that directly contradicted statements made by chief executive Jensen Huang. The congressional panel interviewed Teter during an extensive nine-hour closed-door session in Washington. The investigation centers on whether the semiconductor giant took adequate steps to prevent advanced microchips from reaching restricted markets in China. Lawmakers expressed deep frustration over discrepancies between executive testimony and corporate documentation, signaling that regulatory scrutiny of major technology firms will intensify significantly over coming months.",
+    "The controversy deepened after lawmakers disclosed that Huang had previously denied having detailed knowledge of specific vetting procedures and key business arrangements during his own marathon deposition. However, congressional investigators revealed that internal company communications and Teter's testimony painted a very different picture of executive involvement in compliance oversight. The committee is examining whether Nvidia exhibited willful blindness regarding potential smuggling operations that allowed high-performance graphics processors to bypass federal export controls. These revelations have raised serious questions among both Democratic and Republican committee members about the accuracy of corporate disclosures.",
+    "Adding another layer of complexity to the congressional probe, lawmakers revealed that an individual linked by investigators to foreign intelligence interests had directly approached Huang seeking employment within Nvidia. During questioning, legislators pressed legal counsel on how security screening mechanisms handle potential corporate espionage risks. The committee expressed concern that rapid corporate expansion may have compromised internal compliance protocols. Nvidia maintains that it adheres strictly to all international trade laws and export restrictions, but lawmakers argued that existing safeguards appear insufficient given the national security implications of cutting-edge artificial intelligence hardware.",
+    "The fallout from the Capitol Hill hearings was immediately felt across financial markets, where technology stocks experienced a noticeable pause following weeks of strong gains. Investor sentiment turned cautious as market analysts evaluated the potential impact of heightened regulatory oversight and prospective fines or export restrictions on Nvidia's global operations. Industry experts noted that semiconductor companies face an increasingly delicate balancing act between pursuing aggressive commercial growth in international markets and complying with stringent national security mandates imposed by Washington authorities seeking to maintain technological leadership.",
+    "Congressional leaders indicated that the investigation is far from over and that additional corporate executives may be called to testify under oath before the committee. Bipartisan lawmakers emphasized that maintaining effective export controls on advanced microprocessors is essential for safeguarding military capabilities and critical national infrastructure. The probe highlights growing skepticism in Washington regarding self-regulation by major technology corporations. Lawmakers are currently drafting legislative proposals aimed at tightening oversight mechanisms, increasing transparency requirements, and imposing stiffer financial penalties for compliance failures in the semiconductor manufacturing sector.",
+    "As the legal and political pressure mounts, Nvidia continues to defend its corporate governance practices while attempting to reassure customers and shareholders. The company emphasized its ongoing cooperation with federal investigators and reaffirmed its commitment to international law compliance. However, the stark contradictions highlighted by lawmakers during Teter’s testimony have cast a persistent shadow over executive leadership. The outcome of this congressional inquiry could set a precedent for how the United States government regulates foreign sales of critical artificial intelligence technologies during a time of heightened global competition."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "DW",
+     "lang": "en",
+     "url": "https://www.dw.com/en/afd-s-far-right-european-party-could-lose-public-funding/a-80121187?maca=en-rss-en-world-4025-rdf",
+     "headline": "AfD's far-right European party could lose public funding",
+     "headlineEn": "Le parti européen d'extrême droite de l'AfD pourrait perdre ses financements publics",
+     "summary": "The European party Europe of Sovereign Nations, which includes Germany's Alternative for Germany (AfD), faces the loss of millions of euros in European Union funding following an investigation by an expert group. The panel determined that Dutch and Polish member delegations within the far-right political group have repeatedly violated fundamental EU values and legal principles. Consequently, the party's institutional financial support is now directly threatened. This decision represents a significant financial setback for the coalition as European authorities step up oversight of parliamentary groups that undermine democratic norms.",
+     "why": "Cette mesure marque un durcissement des autorités européennes face aux formations d'extrême droite accusées de violer les valeurs fondamentales de l'UE.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Repubblica",
+     "lang": "it",
+     "url": "https://www.repubblica.it/esteri/2026/12/03/news/colpire_droni_russi_in_territorio_ucraino_varsavia_divide_alleati_nato-425767648/",
+     "headline": "Colpire i droni russi in territorio ucraino. Varsavia divide gli alleati: Usa sì, Italia e Germania no",
+     "headlineEn": "Striking Russian drones in Ukrainian territory: Warsaw divides allies with US in favor, Italy and Germany opposed",
+     "summary": "La proposta della Polonia di abbattere droni e missili russi direttamente nei cieli ucraini prima che si avvicinino ai confini dell'Alleanza ha provocato spaccature tra gli alleati della NATO. Mentre Varsavia trova l'apertura favorevole di Washington per contenere le violazioni dello spazio aereo, nazioni chiave come Germania e Italia esprimono forti perplessità. Il ministro degli Esteri italiano Antonio Tajani ha sottolineato i rischi di un'escalation diretta con Mosca. Anche il segretario generale della NATO Mark Rutte ha frenato le ambizioni polacche, ricordando che un consenso unitario tra i paesi membri è ancora del tutto assente.",
+     "why": "Le débat sur l'interception des projectiles russes illustre la ligne de fracture au sein de l'OTAN entre fermeté militaire et crainte d'un engrenage direct avec Moscou.",
+     "paywalled": false,
+     "contested": "Les Alliés de l'OTAN s'opposent sur l'interception des droni et missiles russes depuis le territoire ukrainien : la Pologne et les États-Unis soutiennent l'initiative, tandis que l'Allemagne et l'Italie expriment de fortes réserves quant aux risques d'escalade.",
+     "chart": null
+    },
+    {
+     "source": "Financial Times",
+     "lang": "en",
+     "url": "https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1",
+     "headline": "About 70% of EVs sold in EU would not qualify for ‘Made in Europe’ subsidies, study says",
+     "headlineEn": "Environ 70 % des véhicules électriques vendus dans l'UE ne répondraient pas aux critères des subventions « Made in Europe », selon une étude",
+     "summary": "A new industry study reveals that approximately 70 percent of electric vehicles currently sold across the European Union fail to satisfy proposed 'Made in Europe' subsidy requirements. The European Automobile Manufacturers' Association has warned that current supply chains remain heavily dependent on foreign components, particularly battery cells and critical raw materials. Consequently, automobile trade representatives are urging Brussels policymakers to grant carmakers an extended transition period before enforcing these strict local-content mandates. Without regulatory flexibility, industry leaders caution that European manufacturers could face severe competitive disadvantages against international rivals.",
+     "why": "L'industrie automobile européenne alerte sur la difficulté d'atteindre l'autonomie industrielle sans pénaliser la transition écologique du continent.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "AFP",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc2xNSW5aTUM4ZGoyUEN1bzJ3UWctc0hyQ2hwS0ozOFFLeWg1bTNkN01UeGh0dTBPVmhzdENtXy1pRVJEMGFaZUxmMUtlUFgxdU02Q196Wnk5YVdzT0wxQ2thT2oya3BEbW41NC1mTTVpMmxxZS14dlBUREJWd3NMQlFpU3phY3pKeEZfbkhkQzRpR3FUVHpBQ0ZMRnhMeTRhOGMzQWlmQUtJUTVVUzF4ek1BWmtBM3B3ek9NeGpn?oc=5",
+     "headline": "Les ventes de Klarna aux États-Unis ont augmenté de 32 % au mois de novembre grâce au succès du Black Friday",
+     "headlineEn": "Klarna's US sales rose 32% in November driven by Black Friday success",
+     "summary": "Le spécialiste suédois du paiement fractionné Klarna a enregistré une hausse remarquable de 32 % de ses ventes aux États-Unis durant le mois de novembre. Cette progression substantielle s'explique principalement par une fréquentation record lors des opérations commerciales du Black Friday et du Cyber Monday. Les consommateurs américains ont largement plébiscité les solutions de paiement différé pour étaler leurs dépenses de fin d'année face aux pressions inflationnistes. Ces résultats confirment l'ancrage solide du modèle d'achat immédiat et de règlement ultérieur au sein du marché de la grande distribution outre-Atlantique.",
+     "why": "La forte croissance des paiements fractionnés aux États-Unis reflète l'évolution des habitudes de consommation face aux contraintes du pouvoir d'achat.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Repubblica",
+     "lang": "it",
+     "url": "https://www.repubblica.it/economia/2026/12/03/news/gas_l_inverno_piu_costoso_di_sempre_rincari_di_480_euro_in_bolletta_milano_peggio_di_roma-425767086/",
+     "headline": "Gas, l’inverno più costoso di sempre: rincari di 480 euro in bolletta. Milano peggio di Roma",
+     "headlineEn": "Gas, the most expensive winter ever: 480 euro bill increases, Milan worse than Rome",
+     "summary": "Un nuovo rapporto del think tank energetico Ecco evidenzia che l'imminente stagione invernale si prefigura come la più onerosa di sempre per le famiglie italiane. Tra novembre e marzo, le spese per il riscaldamento domestico registreranno un incremento medio di 480 euro in bolletta, segnando un aumento del 50% rispetto all'inverno precedente. Le disparità geografiche risultano evidenti: le famiglie di Milano subiranno rincari più marcati rispetto a quelle residenti a Roma a causa delle differenze climatiche e dei consumi. Gli analisti sollecitano interventi strutturali per proteggere i bilanci familiari dalle tensioni geopolitiche sui mercati del gas.",
+     "why": "La hausse continue des coûts de l'énergie menace le pouvoir d'achat des ménages européens à l'approche de la saison froide.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/ford-beendet-autoproduktion-in-köln/a-80110844?maca=de-rss-de-all-1119-rdf",
+     "headline": "Ford beendet Autoproduktion in Köln",
+     "headlineEn": "Ford ends vehicle production in Cologne",
+     "summary": "Der US-amerikanische Automobilkonzern Ford hat offiziell bekanntgegeben, seine Fahrzeugherstellung im traditionsreichen Werk Köln im Jahr 2028 endgültig einzustellen. Nach fast einhundert Jahren industrieller Fertigung zieht sich das Unternehmen damit vollständig aus der Automobilproduktion auf deutschem Boden zurück. Dieser radikale Schritt markiert das Ende einer historischen Industrieära und trifft den Wirtschaftsstandort Nordrhein-Westfalen sowie tausende Beschäftigte sehr hart. Branchenexperten bewerten die Entscheidung als deutliches Warnsignal für die gesamte deutsche Automobilindustrie, die mit hohen Energiekosten, einer verhaltenen Nachfrage nach Elektrofahrzeugen und starkem internationalem Konkurrenzdruck zu kämpfen hat.",
+     "why": "L'arrêt de la production de Ford à Cologne symbolise les défis majeurs d'attractivité et de compétitivité auxquels fait face l'industrie automobile allemande.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVHY3UERaVGRjZXRkbmZVRTJqZ3UyNy04OC1oaGlYRV82YUpkTTlTcURYTjZNUGExZUg2U3lGWXlRcHRrRHRsUWQwMDZweWhjY2ROZzBXMGhvZUlmdzlycGlPQU9CNHQ5Q1JwWXVxRUtMejZlWkplNzB4TFVKNk9KY3c1aEsyTWpGMVhoRFFDZ2N2RHA5aXFJWWU5LWVUUXgxNjNYNmFJdlhaTmV0amJkZVAxRmpIT1otaFFRdw?oc=5",
+     "headline": "Data Summit : Comment le Luxembourg veut faire progresser la gestion des données et l’IA",
+     "headlineEn": "Data Summit: How Luxembourg aims to advance data management and AI",
+     "summary": "Le Luxembourg a accueilli le Data Summit, un événement majeur réunissant experts de la technologie, décideurs politiques et acteurs économiques autour de la gouvernance des données. Les interventions ont mis en lumière les ambitions du Grand-Duché pour accélérer l'adoption de l'intelligence artificielle tout en garantissant des cadres éthiques et sécurisés. Les participants ont insisted sur la nécessité de moderniser les infrastructures numériques publiques et privées pour renforcer l'interopérabilité des systèmes. Ce sommet confirme la volonté stratégique du pays de se positionner comme un hub européen de confiance pour la gestion responsable des données massives.",
+     "why": "Le Luxembourg cherche à consolider son positionnement stratégique comme centre névralgique de l'économie des données et de l'intelligence artificielle responsable en Europe.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/03/ca-risque-d-etre-la-plus-grande-epidemie-d-ebola-jamais-observee-des-modelisations-alertent-sur-une-contagion-regionale-en-afrique_6817824_3244.html",
+     "headline": "« Ça risque d’être la plus grande épidémie d’Ebola jamais observée » : des modélisations alertent sur une contagion régionale en Afrique",
+     "headlineEn": "\"This could be the largest Ebola outbreak ever observed\": Models warn of regional spread in Africa",
+     "summary": "Des modélisations épidémiologiques publiées dans la revue Nature Health tirent la sonnette d'alarme concernant l'épidémie d'Ebola qui frappe actuellement la République démocratique du Congo. Selon les chercheurs, le virus risque de se propager à onze pays voisins, menaçant particulièrement les nations aux systèmes de santé les plus fragiles comme le Soudan du Sud, le Burundi et la République centrafricaine. L'ampleur potentielle de cette vague épidémique pourrait dépasser tous les bilans observés par le passé. Les experts internationaux appellent à un déploiement sanitaire d'urgence et à un renforcement immédiat des mesures de surveillance transfrontalière.",
+     "why": "La modélisation d'une extension régionale d'Ebola souligne la vulnérabilité des structures sanitaires et l'urgence d'une réponse vaccinale et logistique internationale.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/ki-nutzung-in-deutschland-immer-stärker-verbreitet/a-80116168?maca=de-rss-de-all-1119-rdf",
+     "headline": "KI-Nutzung in Deutschland immer stärker verbreitet",
+     "headlineEn": "AI usage increasingly widespread in Germany",
+     "summary": "Die Nutzung von Anwendungen der Künstlichen Intelligenz hat in der Bundesrepublik Deutschland innerhalb des vergangenen Jahres enorm zugenommen. Eine neue Untersuchung verdeutlicht, dass ein wachsender Teil der Bevölkerung KI-Tools regelmäßig konsultiert. Überraschenderweise steht dabei keineswegs der berufliche Einsatz im Vordergrund, sondern vielmehr private Anwendungsbereiche wie die persönliche Informationssuche, Texterstellung und kreative Alltagsplanung. Experten führen diesen kontinuierlichen Trend auf die verbesserte Nutzerfreundlichkeit digitaler Assistenten zurück. Gleichwohl bleiben Fragen des Datenschutzes und der ethischen Verantwortung ein zentrales Thema in der öffentlichen Debatte.",
+     "why": "L'adoption massive de l'IA par le grand public allemand témoigne d'un changement culturel majeur dans l'usage quotidien des technologies numériques.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/sports/20261202-ballon-or-africain-marocain-achraf-hakimi-caf-awards",
+     "headline": "Ballon d'Or africain : comme en 2025, le Marocain Achraf Hakimi sacré lors des CAF Awards",
+     "headlineEn": "African Ballon d'Or: Moroccan Achraf Hakimi crowned at the CAF Awards, repeating his 2025 win",
+     "summary": "Le défenseur international marocain Achraf Hakimi a été sacré joueur africain de l'année lors de la cérémonie des CAF Awards 2026. Déjà lauréat en 2025, le latéral droit d'exception conserve ainsi sa couronne continentale. Cette récompense vient couronner une saison remarquable sous les couleurs du Paris Saint-Germain ainsi qu'avec la sélection du Maroc lors des grands rendez-vous internationaux.",
+     "why": "Achraf Hakimi confirme sa suprématie individuelle sur le football africain en remportant le trophée pour la deuxième année consécutive.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Süddeutsche Zeitung",
+     "lang": "de",
+     "url": "https://www.sueddeutsche.de/sport/dfb-pokal-achtelfinale-dortmund-bvb-eintracht-frankfurt-li.3590036",
+     "headline": "DFB-Pokal: Ebnoutalib schießt den BVB aus dem Pokal",
+     "headlineEn": "DFB-Pokal: Ebnoutalib knocks BVB out of the cup",
+     "summary": "Eintracht Frankfurt hat im Achtelfinale des DFB-Pokals einen spektakulären 5:2-Erfolg gegen Borussia Dortmund gefeiert. Überragender Akteur des Abends war Nationalstürmer Ebnoutalib, der mit drei Treffern den souveränen Sieg der Hessen festmachte. Für den aktuellen Bundesliga-Tabellenführer Borussia Dortmund stellt dieses deutliche Pokal-Aus vor heimischem Publikum bereits die zweite schmerzhafte Pflichtspielniederlage in Serie dar.",
+     "why": "Cette élimination surprise fragilise le leader de la Bundesliga et propulse l'Eintracht Frankfurt en quart de finale du DFB-Pokal.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 28,
+  "of": 29,
+  "items": 259,
+  "skipped": [
+   "Euronews (FR): HTTP 406"
+  ]
+ },
+ "words": 2993,
+ "readMin": 15,
+ "storyCount": 14
+}
