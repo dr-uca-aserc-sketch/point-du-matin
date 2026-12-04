@@ -1,0 +1,361 @@
+{
+ "date": "2026-12-04",
+ "kind": "daily",
+ "heat": 0.8,
+ "oneThing": "",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "L'affaire Nvidia et le trafic de puces vers la Chine",
+   "change": "Jensen Huang concède devant le Sénat que des puces ont fui vers la Chine tout en niant toute implication directe dans la contrebande."
+  },
+  {
+   "n": "02",
+   "thread": "La crise politique vénézuélienne",
+   "change": "Edmundo González Urrutia met fin à deux ans d'exil en Espagne et retrouve María Corina Machado à Caracas sous l'enthousiasme populaire."
+  },
+  {
+   "n": "03",
+   "thread": "Tensions diplomatiques et frappes en Ukraine",
+   "change": "Moscou convoque les ambassadeurs sur la base d'un faux document tandis que des frappes russes endommagent l'ambassade d'Allemagne à Kyiv."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "",
+   "source": "AP News",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
+   "headline": "Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing",
+   "headlineEn": "Jensen Huang fait face aux questions embarrassantes du Sénat américain sur ses affaires et la contrebande de puces",
+   "contested": "",
+   "why": "Les fuites de technologies stratégiques vers la Chine ravivent les craintes sécuritaires au Congrès américain.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "Nvidia Chief Executive Officer Jensen Huang experienced an extraordinarily tense confrontation before the United States Senate Banking Committee on Capitol Hill. Lawmakers from both major political parties united to challenge the technology executive regarding critical national security vulnerabilities, potential export regulation violations, and widespread allegations of microchip smuggling overseas. During the heated proceedings, senators scrutinized Huang over how advanced artificial intelligence hardware produced by his firm managed to breach strict federal export restrictions and reach unauthorized markets in China despite existing trade embargos and government controls.",
+    "Under intense questioning from lawmakers, Huang publicly acknowledged for the very first time that systems equipped with high-performance Nvidia graphics processing units had indeed been illicitly transported into Chinese territory through complex supply chain leakages. The chief executive admitted to personal shortcomings, stating that he should have exercised far greater caution regarding international oversight mechanisms. However, he consistently denied having prior personal knowledge of systematic smuggling networks or direct involvement in bypassing federal export compliance protocols, insisting that third-party distributors and external intermediaries had exploited systemic gaps without corporate knowledge or approval.",
+    "The congressional inquiry quickly shifted beyond corporate supply chains to address severe personal controversies involving Huang and potential intelligence risks. Senators aggressively questioned the chief executive regarding his admitted romantic affair with a former senior employee, Alice Huang, who has been publicly linked by intelligence officials to foreign espionage operations. Committee members expressed sharp skepticism regarding Huang's assertions that national defense secrets remained uncompromised throughout the relationship. Lawmakers voiced serious concern that sensitive corporate data, technological blueprints, and confidential strategic decisions might have been compromised, severely damaging American technological leadership and international security interests.",
+    "Congressional leaders openly criticized Huang for what they characterized as willful blindness toward the geopolitical realities of modern artificial intelligence deployment. Several members of the Senate panel directly accused the CEO of prioritizing commercial profits and market dominance over fundamental national security duties. One senator explicitly declared disbelief in Huang's testimony, raising fundamental questions about corporate governance at the world's most prominent semiconductor company. The hearing highlighted growing bipartisan determination in Washington to impose far stricter regulatory oversight on leading technology firms, ending years of congressional deference to major silicon manufacturers.",
+    "In response to the sharp congressional critique, Huang pledged that Nvidia would immediately implement comprehensive reforms designed to tighten digital supply chains and secure global hardware distribution channels. The chief executive promised to collaborate closely with federal agencies, law enforcement authorities, and international partners to audit shipping logs, enhance hardware tracking systems, and prevent illicit transshipments through neutral jurisdictions. Despite these firm commitments, congressional investigators announced plans to continue examining corporate internal emails, financial disclosures, and third-party vendor agreements to determine whether executives ignored explicit warnings regarding ongoing export control breaches.",
+    "The high-profile Senate hearing underscores the escalating geopolitical friction surrounding artificial intelligence and microchip manufacturing between global superpowers. As semiconductor hardware becomes increasingly central to defense infrastructure and economic supremacy, major technology manufacturers face unprecedented scrutiny over international sales and corporate ethics. Financial markets reflected this heightened uncertainty, with technology equities experiencing fluctuations as investors weighed potential legislative restrictions against strong corporate revenue growth. The ongoing scandal marks a significant turning point for Nvidia, transforming routine business operations and executive conduct into matters of vital national security and international strategic policy."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "RTL.lu [FR]",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2FLUmlKWGlEczduZ2Z4ZG9aXzVKbW9mdzkyendDc1RuZGktR2g2RVBXU2RlcFltanVQWS0xYWRVQ09QVXVkZkJIX2dMWHIxY2ZzZ1VkQk9oVGxlZU1aelVILUhkMk5lLWVxM2cwR2lsc0VZNjdfTEHREVWz79oPrzgAsEsAL-LlzrqGOAlq1-PRBdOtEVvgbVU_dBLY0qsSsm0smNQ29kRV_ZT2S8?oc=5",
+     "headline": "Jusqu'à 10.800€ pour l'électrique: Le Luxembourg lance son leasing social automobile à partir du 1er janvier",
+     "headlineEn": "Up to €10,800 for electric vehicles: Luxembourg launches social car leasing from January 1",
+     "summary": "Le gouvernement luxembourgeois introduira un nouveau dispositif de leasing social automobile à partir du 1er janvier. Cette mesure prévoit des aides substantielles pouvant atteindre jusqu'à 10 800 euros pour faciliter l'acquisition de véhicules électriques par les ménages éligibles. L'objectif principal est d'accélérer la transition écologique du parc automobile national tout en soutenant le pouvoir d'achat des foyers à revenus modestes. Le programme s'inscrit pleinement dans la stratégie globale de décarbonation des transports de l'État luxembourgeois face aux exigences climatiques européennes.",
+     "why": "Cette initiative vise à rendre la mobilité électrique accessible aux ménages à faibles revenus tout en réduisant les émissions.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort [DE]",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdUN5OWNpQnpING5NdENFZFRZdVVWTjN1WWVEX3RNb1BhWG5FcldNSWdnWTBTN0FtU2YwQldmUTE2VnIxWVlmSzFtcEpqT3BXSzBiQlpTcnVaMldqd0V0RUZST3VkS0trVUJNMGhnT0N5cEdtR2hncUlBdjA3T0c3T0ZlNWExZUhXTXNmTGduYU41VHNYS0xVa2NMWUppN29oY2VQTVdkX3Bkci1lUGsyNVA5SQ?oc=5",
+     "headline": "Höhere Kosten für Unternehmen, höhere Einnahmen für die Rentenkasse",
+     "headlineEn": "Higher costs for companies, higher revenues for the pension fund",
+     "summary": "Neue finanzielle Regelungen bringen wesentliche Anpassungen für das luxemburgische Rentensystem mit sich. Unternehmen im gesamten Land stehen künftig deutlich höheren Abgaben gegenüber, was die betrieblichen Nebenkosten spürbar steigert. Gleichzeitig führen diese gesetzlich beschlossenen Maßnahmen zu einer unmittelbaren Erhöhung der Einnahmen der nationalen Rentenkasse, um deren langfristige Stabilität nachhaltig zu sichern. Die künftige Anpassung sorgt für intensive Diskussionen zwischen Arbeitgeberverbänden und den Vertretern der Sozialversicherungen über die finanzielle Belastung der ansässigen Firmen im Großherzogtum. Wirtschaftsvertreter warnen vor möglichen Auswirkungen auf die Wettbewerbsfähigkeit.",
+     "why": "L'équilibre financier de la caisse de retraite luxembourgeoise impacte directement les entreprises et la soutenabilité du modèle social.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort [DE]",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS2RLcDFVb1dnV2VIeGp1a0xDeTNIaEZGVFNGd181ODVBdTVvdVpHeVpCYWV0ZERtTkxBSHVwaElvT0g1TjBhdXI1M1lJYmIxZjAzalNEZDVDWGVwejZIZDZfM3JCcjZ4bDRFd1FqM184Q0tubWt2b09nZXVCTWVXaWhiNFd1U2FKTlpTMFVrUy1tZzNfMzRLckRORldBeUh3U281cjRvVTA2Q0E4ckotVUdBWnFvS01zX1JuTWgwRGJLc2VKclg3eDFsZ3BGLVJQclpra0RfRQ?oc=5",
+     "headline": "Gestrichene Ruhetage und kurzfristige Rückrufe: Personal in Gefängnissen unter Druck",
+     "headlineEn": "Cancelled days off and short-notice recalls: Prison staff under pressure",
+     "summary": "Das Personal in den luxemburgischen Vollzugsanstalten schlägt Alarm wegen einer seit Wochen extremen Arbeitsbelastung. Gestrichene Ruhetage und kurzfristige Rückrufe aus dem regulären Urlaub gehören für viele Vollzugsbeamte mittlerweile zum belastenden Alltag. Die spürbar angespannte Personallage beeinträchtigt nicht nur das persönliche Wohlbefinden der Beschäftigten, sondern stellt auch den ordnungsgemäßen Betrieb der staatlichen Einrichtungen vor große Sicherheitsherausforderungen. Gewerkschaftliche Vertretungen fordern deshalb rasche und konkrete Maßnahmen des Justizministeriums zur nachhaltigen Entlastung des Aufsichtspersonals im Strafvollzug. Sie verlangen eine zügige Erhöhung der Stellenanteile.",
+     "why": "Les tensions sur les effectifs pénitentiaires posent des questions de sécurité et de gestion des infrastructures publiques.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "France 24 [FR]",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/europe/20261203-faux-grossier-paris-londres-d%C3%A9noncent-convocation-leurs-ambassadeurs-moscou",
+     "headline": "\"Un faux grossier\" : Paris et Londres dénoncent la convocation de leurs ambassadeurs à Moscou",
+     "headlineEn": "\"A gross fake\": Paris and London denounce the summoning of their ambassadors to Moscow",
+     "summary": "Paris et Londres ont vivement réagi à la convocation de leurs ambassadeurs respectifs par le ministère des Affaires étrangères russe à Moscou. Les autorités russes ont justifié cette mesure en s'appuyant sur la prétendue transcription d'un entretien téléphonique entre le président Emmanuel Macron et le Premier ministre britannique Andy Burnham concernant Kaliningrad. Les diplomaties française et britannique qualifient fermement ce document de faux grossier façonné dans le cadre d'une campagne de désinformation russe. Cet épisode illustre une nouvelle escalade des tensions diplomatiques et de la guerre d'information entre la Russie et les pays européens.",
+     "why": "Cette manipulation souligne l'intensité de la guerre d'information et des tensions diplomatiques entre la Russie et l'Europe.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW [DE]",
+     "lang": "de",
+     "url": "https://www.dw.com/de/drohnenangriff-auf-kyjiw-berlin-bestellt-botschafter-ein/a-80126535?maca=de-rss-de-all-1119-rdf",
+     "headline": "Drohnenangriff auf Kyjiw: Berlin bestellt Botschafter ein",
+     "headlineEn": "Drone attack on Kyiv: Berlin summons ambassador",
+     "summary": "Bei schweren russischen Luftangriffen auf die ukrainische Hauptstadt Kyjiw ist unter anderem das Gebäude der deutschen Botschaft beschädigt worden. Die Bundesregierung reagierte umgehend auf diesen gravierenden Vorfall und bestellte den russischen Botschafter in Berlin zu einem formalen diplomatischer Protest ein. Gleichzeitig kündigte das deutsche Verteidigungsministerium an, die ukrainische Luftverteidigung umgehend mit weiteren modernen Lenkflugkörpern zu verstärken. Die anhaltenden Wellen von Drohnen- und Raketenangriffen richten weiterhin verheerende Schäden an der zivilen Infrastruktur in Kyjiw an und fordern zahlreiche Opfer unter der Bevölkerung.",
+     "why": "L'atteinte aux installations diplomatiques allemandes à Kiev durcit la réponse militaire et diplomatique de Berlin.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP [EN]",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbm1GMXA3ZUNwRkVfV3dTQzF5WjNFYzc2aVBUaHZtWG5Pd05iOFhKRHpQZWtpalBuQ1M3NHVEMXpIOE1mTUJhbGZHUlNPZG1PQVZLbnhJelNQNUZ6bmdITEhuS0pxZTlROXhxZDNhaGJCR1NFellZUWxOZFJEdXRIeWxhb3B3TVFlMFBEWHNKcUdKRUpueWlBYlZ3?oc=5",
+     "headline": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say",
+     "headlineEn": "Le commandant de la marine parmi les 4 officiers syriens tués dans une attaque des Houthis en Arabie saoudite, selon des responsables",
+     "summary": "A Syrian navy commander and three other officers were killed during a military training exercise in Saudi Arabia following a strike launched by Yemen's Houthi rebels. The attack targeted military installations inside Saudi territory, according to statements from officials and statements released by the rebel movement. The presence of senior Syrian military personnel comes as Damascus evaluates sending troops to support Saudi forces in their ongoing conflict against the Houthis. This incident highlights the expanding regional dimension of the warfare in the Arabian Peninsula.",
+     "why": "La mort d'officiers syriens en Arabie saoudite révèle l'extension des alliances et des frappes houthis au Moyen-Orient.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera [EN]",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
+     "headline": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
+     "headlineEn": "Le président de l'Assemblée nationale du Venezuela appelle à l'unité alors qu'Edmundo rentre d'exil",
+     "summary": "Venezuelan opposition leader Edmundo González Urrutia has returned home to Caracas after spending more than two years in exile in Spain. He was greeted by enthusiastic supporters and prominent opposition leader María Corina Machado upon his arrival at the airport. In response to his return, National Assembly President Jorge Rodríguez called for national unity while political tensions remain high following the disputed 2024 presidential election. The return of the prominent opposition candidate marks a significant turn in Venezuela's ongoing political crisis.",
+     "why": "Le retour d'Edmundo González à Caracas relance la dynamique politique de l'opposition face au pouvoir vénézuélien.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Al Jazeera [EN]",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs?traffic_source=rss",
+     "headline": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
+     "headlineEn": "Les troupes salvadoriennes en Haïti reprennent des infrastructures critiques aux gangs",
+     "summary": "Salvadoran military forces deployed in Haiti have assisted local security units in capturing key infrastructure from armed gangs in controlled areas of the country. The joint operation successfully secured a vital power facility and a coastguard headquarters that had been under gang control for months. This intervention forms part of wider international security efforts aimed at restoring state authority and law in Port-au-Prince. The takeover represents a crucial tactical advance against armed groups that have disrupted basic public services across the nation.",
+     "why": "L'intervention de forces centraméricaines permet de sécuriser des infrastructures essentielles face au contrôle des gangs en Haïti.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters [EN]",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpJnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5",
+     "headline": "India central bank surprises with outsized 50-basis-point hike as inflation risks grow",
+     "headlineEn": "La banque centrale de l'Inde surprend avec une hausse de 50 points de base face aux risques d'inflation",
+     "summary": "The Reserve Bank of India surprised financial markets by raising its key benchmark interest rate by 50 basis points. The central bank cited growing inflationary risks and external economic pressures as the primary drivers behind this aggressive monetary tightening decision. Following the official announcement, domestic stock and bond markets experienced notable declines, while the Indian rupee rallied against major international currencies. Policymakers emphasized their firm commitment to stabilizing consumer prices even as economic growth concerns persist across key sectors.",
+     "why": "La hausse inattendue des taux d'intérêt en Inde reflète les vives inquiétudes face à l'inflation émergente dans la région.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC [EN]",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+     "headline": "Carney abandons 2030 climate target as his major projects bill advances",
+     "headlineEn": "Carney abandonne l'objectif climatique pour 2030 alors que son projet de loi accélérant les projets progresse",
+     "summary": "Canadian Prime Minister Mark Carney announced that Canada will miss its 2030 greenhouse gas reduction targets, arguing that previous climate goals no longer match current global economic challenges. Simultaneously, the government's controversial Bill C-39 successfully passed a key vote in the House of Commons. The proposed legislation aims to fast-track approval processes for major infrastructure and energy projects across the country. Environmental groups have criticized the policy shift, while industrial leaders welcomed the regulatory streamlining intended to boost investment.",
+     "why": "Le virage réglementaire et climatique du Canada illustre les tensions entre impératifs industriels et engagements environnementaux.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Council on Foreign Relations [EN]",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYVUwdDBpeDZPN1FCU25HSkhVMkl1dENYOTVKRXN4ZHkyVXFDWVY1aWZsR19NbjhMSXhKMW1iNllmM1RRd09peUZJUGR0UUxiNkROalBXV1dUbk91clZsUXZoSWJrZ2I2ZElyNHBHVzFaVXQzMHZ1Q2toWlZOUHRpXzFYMVA1Tlp0X1poakFoRlU?oc=5",
+     "headline": "What the NSA’s Post-Quantum Encryption Warning Really Means",
+     "headlineEn": "Ce que signifie vraiment l'avertissement de la NSA sur le chiffrement post-quantique",
+     "summary": "A recent advisory from the National Security Agency highlighting vulnerabilities in current cryptographic systems has refocused attention on post-quantum cybersecurity. Security analysts at the Council on Foreign Relations examine how rapid developments in quantum and artificial intelligence computing threaten to undermine foundational data encryption methods. The analysis underscores the urgent need for public infrastructure and private enterprises to transition toward quantum-resistant security algorithms. Failing to upgrade these security frameworks risks exposing critical financial, governmental, and communications networks to systemic breaches.",
+     "why": "L'urgence du chiffrement post-quantique devient un enjeu géopolitique stratégique pour la protection des données globales.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "France 24",
+     "lang": "FR",
+     "url": "https://www.france24.com/fr/europe/20261203-faux-grossier-paris-londres-d%C3%A9noncent-convocation-leurs-ambassadeurs-moscou",
+     "headline": "\"Un faux grossier\" : Paris et Londres dénoncent la convocation de leurs ambassadeurs à Moscou",
+     "headlineEn": "\"A gross fake\": Paris and London denounce the summoning of their ambassadors to Moscow",
+     "summary": "Paris et Londres ont vivement réagi à la convocation de leurs ambassadeurs respectifs par le ministère russe des Affaires étrangères à Moscou. Les autorités russes ont motivé cette démarche en s'appuyant sur ce qu'elles présentent comme la transcription d'un entretien téléphonique entre le président français Emmanuel Macron et le Premier ministre britannique Andy Burnham, évoquant un plan d'annexion de l'enclave de Kaliningrad. La diplomatie française a dénoncé un faux grossier et une manipulation grossière orchestrée par la propagande du Kremlin. Les Chancelleries occidentales soulignent que cette campagne d'intoxication vise à déstabiliser l'opinion publique européenne.",
+     "why": "Cette fausse rumeur illustre l'intensification des campagnes de désinformation russes visant à diviser les Alliés et à créer des tensions diplomatiques directes avec l'OTAN.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "EN",
+     "url": "https://www.dw.com/en/afd-s-far-right-european-party-could-lose-public-funding/a-80121187?maca=en-rss-en-world-4025-rdf",
+     "headline": "AfD's far-right European party could lose public funding",
+     "headlineEn": "Le parti européen d'extrême droite de l'AfD pourrait perdre ses financements publics",
+     "summary": "The European political party Europe of Sovereign Nations, which includes Germany's Alternative for Germany (AfD), faces the potential loss of millions of euros in European Union funding. An independent expert panel appointed by the EU concluded that Dutch and Polish member parties within the alliance have repeatedly violated fundamental EU values. This decision follows a formal inquiry into the group's compliance with democratic principles and rule of law standards. If confirmed by the authority for European political parties, the financial sanction would deal a significant blow to the far-right group's operational budget across Europe.",
+     "why": "La perte de financements européens fragiliserait considérablement la structuration politique et financière des réseaux d'extrême droite à l'échelle du continent.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "France 24",
+     "lang": "FR",
+     "url": "https://www.france24.com/fr/france/20261203-attaques-chimiques-syrie-2013-ex-g%C3%A9n%C3%A9ral-al-hassan-mis-examen-%C3%A9crou%C3%A9-france",
+     "headline": "Syrie : l'ex-général Bassam al-Hassan écroué en France dans l'affaire des attaques chimiques de 2013",
+     "headlineEn": "Syria: Ex-general Bassam al-Hassan remanded in custody in France over 2013 chemical attacks",
+     "summary": "L'ancien général syrien Bassam al-Hassan, proche conseiller du président déchu Bachar al-Assad, a été mis en examen et placé en détention provisoire en France. Arrêté au Liban puis extradé vers le territoire français, l'officier supérieur est poursuivi pour complicité de crimes contre l'humanité et de crimes de guerre. La justice française s'intéresse particulièrement à son rôle présumé dans les attaques au gaz sarin survenues en 2013, ayant coûté la vie à plus de 1 400 civils syriens. Cette procédure s'inscrit dans le cadre de la compétence universelle exercée par le pôle crimes contre l'humanité du tribunal de Paris.",
+     "why": "Cette arrestation marque une étape judiciaire majeure dans la poursuite internationale des crimes de guerre commis sous le régime d'Assad.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "BBC",
+     "lang": "EN",
+     "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+     "headline": "Number of billionaires hits record high, banking giant says",
+     "headlineEn": "Le nombre de milliardaires atteint un sommet historique, selon un géant bancaire",
+     "summary": "The total number of billionaires worldwide has reached a new record high, according to an annual wealth study released by Swiss banking giant UBS. The combined financial assets of the world's wealthiest individuals now stand at nearly 20 trillion dollars, reflecting rapid wealth accumulation across technology, finance, and industrial sectors. Analysts point out that strong stock market performance and high asset valuations have driven this expansion despite broader global macroeconomic uncertainty. This surging wealth concentration comes as household budgets worldwide remain under strain from elevated living costs and sustained energy prices.",
+     "why": "La concentration record des richesses mondiales ravive le débat économique et politique sur les inégalités et la fiscalité du capital.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5",
+     "headline": "India central bank surprises with outsized 50-basis-point hike as inflation risks grow",
+     "headlineEn": "La Banque centrale de l'Inde surprend avec une hausse de taux marquée de 50 points de base face aux risques d'inflation",
+     "summary": "The Reserve Bank of India has surprised financial markets by raising its key interest rate by 50 basis points, larger than expected by most economists. Policy makers cited persistent inflationary risks and volatile food and energy prices as the primary triggers for this decisive monetary tightening. Following the announcement, Indian stock indices and government bond prices registered notable declines while the Indian rupee strengthened against major global currencies. Central bank officials emphasized that curbing inflation expectations remains paramount to protecting long-term economic expansion across South Asia's largest economy.",
+     "why": "Le resserrement monétaire inattendu en Inde signale que les banques centrales des marchés émergents restent très vigilantes face aux pressions inflationnistes.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AFP",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MNnZKUVZNWTY0eDJkb3I0cnlMMlF3RFE0YXNGay1wSXpvOWNoX2pndmhQUTVNNkZsQXBSMk4wVzlGNHF2QzB3WldrVQ?oc=5",
+     "headline": "Tech giant Foxconn beats forecasts with third-quarter profit jump",
+     "headlineEn": "Le géant de la tech Foxconn dépasse les prévisions avec un bond du bénéfice au troisième trimestre",
+     "summary": "Le géant taïwanais de l'électronique Foxconn a publié des résultats financiers supérieurs aux attentes des analystes pour le troisième trimestre, soutenus par un bond impressionnant de son bénéfice net. L'entreprise, principal assembleur des smartphones d'Apple et fournisseur majeur de serveurs informatiques pour l'intelligence artificielle, a bénéficié de commandes soutenues sur ses marchés clés. La direction du groupe attribue cette performance solide à la montée en puissance de l'infrastructure d'IA et à une gestion rigoureuse de ses coûts de production. Ces chiffres rassurent le secteur technologique quant à la vigueur de la demande mondiale en matériel informatique haut de gamme.",
+     "why": "La santé financière de Foxconn reflète la dynamique de la demande mondiale d'équipements électroniques et de serveurs d'IA.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "Euronews",
+     "lang": "EN",
+     "url": "https://www.euronews.com/2026/12/03/strongest-el-nino-on-record-set-to-peak-in-coming-weeks-un-warns",
+     "headline": "Strongest El Niño on record set to peak in coming weeks, UN warns",
+     "headlineEn": "L'épisode d'El Niño le plus puissant jamais enregistré devrait atteindre son pic dans les prochaines semaines, avertit l'ONU",
+     "summary": "The World Meteorological Organization has warned that the current El Niño phenomenon is the strongest recorded since modern climate measurements began in 1950. UN climate experts expect the weather pattern to reach its peak intensity between December and January, but emphasize that environmental consequences will endure into 2027. The phenomenon is already causing severe heatwaves, disruptions to agriculture, and extreme precipitation events across global ecosystems. Meteorologists stress that the interaction between this historic El Niño and underlying global climate change increases the frequency of severe weather disasters worldwide.",
+     "why": "L'intensité exceptionnelle d'El Niño menace d'aggraver les événements météorologiques extrêmes et les sécheresses dans de nombreuses régions du monde jusqu'en 2027.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AFP",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4tYlNoT2o2d2dETndmekRrTTNWaDRyUnZQMW1fOEo4QXdFWlZncWxxMThXUWgyVm9Idkc3bWlhZHdrTWVpNGlKcUdwQQ?oc=5",
+     "headline": "mRNA Ebola vaccine trial launched in Uganda",
+     "headlineEn": "Lancement en Ouganda d'un essai clinique pour un vaccin à ARN messager contre le virus Ebola",
+     "summary": "Un essai clinique novateur visant à tester un vaccin à ARN messager contre le virus Ebola a été officiellement lancé en Ouganda. Ce projet scientifique ambitionne d'évaluer la sécurité et l'efficacité de cette technologie médicale de pointe pour protéger les populations locales contre les flambées épidémiques mortelles. Les chercheurs espèrent que l'utilisation de l'ARNm permettra une fabrication plus rapide et une meilleure adaptation ciblée face aux différentes souches du virus. Cette avancée clinique constitue un espoir majeur pour le renforcement de la souveraineté sanitaire et de la prévention infectieuse sur le continent africain.",
+     "why": "L'application de la technologie de l'ARN messager aux épidémies tropicales pourrait révolutionner la réponse sanitaire face aux virus mortels émergents.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjdOTUpyMmFnMFhCYVBoeTR4QW5jTmdOY2FhUXJHQlNPTWRaekdTclZfcnQxdE1VRzZzX2VIYkJNTjV6YjU0VnAweTNRSndSM3daMWRzUTg4dDVzVlFmOUt4dTF1T2JSSGRVWG5kYWFUMmFPelcxMmcwaUc1cGdXTjVrX01KQ2VySU1QX2V5akRkRHdLNkFLeTZsaV9TREdRS2tKdUppTjdjUQ?oc=5",
+     "headline": "Tech companies back US call to upgrade digital security systems as AI fears mount",
+     "headlineEn": "Les entreprises technologiques soutiennent l'appel américain à moderniser les systèmes de sécurité numérique face aux craintes sur l'IA",
+     "summary": "Major technology corporations have pledged support for a new United States government initiative calling for rapid upgrades to national cryptographic and digital security architecture. The National Security Agency alerted industry leaders after recent technical discoveries indicated that advancing artificial intelligence capability poses serious risks to current encryption protocols. Technical experts warn that existing data protection systems could become vulnerable to automated decryption tools much sooner than previously anticipated. The collaborative initiative aims to accelerate the deployment of post-quantum standards across defense, financial networks, and critical commercial infrastructure.",
+     "why": "La montée en puissance de l'intelligence artificielle pose une menace directe sur les normes actuelles de chiffrement et de cybersécurité des infrastructures critiques.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "AFP",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JYm9Sc1NpZUJIWGt4RHBEVHdYNG91RFVYVk04enVsUF9XVTR1UEJDVnljdkNwcFBqUHIyM0Y1Y21vRGtmSlNNN2hpMA?oc=5",
+     "headline": "Lopez double earns Liga leaders Barca win at Atletico",
+     "headlineEn": "Le doublé de López offre la victoire au Barça, leader de La Liga, face à l'Atlético",
+     "summary": "Le FC Barcelone s'est imposé sur la pelouse de l'Atlético de Madrid grâce à un doublé décisif du jeune milieu de terrain Fermín López. Cette victoire prestigieuse permet aux hommes du club catalan de consolider leur fauteuil de leader du championnat d'Espagne tout en tenant à distance leurs concurrents directs au titre après une prestation collective très aboutie.",
+     "why": "Ce succès précieux conforte la première place du FC Barcelone au classement du championnat d'Espagne.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AFP",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCdDBGbjcxSjl2OEkzWHV3TTZ0eEpQWnNLemd0czEtWFdQVFoybGlBZjRtZjJYQVZOQktGQV90eXVPOGVuWHpJb0UwYw?oc=5",
+     "headline": "McIlroy hit with two-shot penalty as Laporta leads in Abu Dhabi",
+     "headlineEn": "McIlroy écope d'une pénalité de deux coups alors que Laporta mène à Abou Dabi",
+     "summary": "Le golfeur nord-irlandais Rory McIlroy a écopé d'une pénalité de deux coups lors du premier tour du tournoi d'Abou Dabi pour une infraction aux règles sur le green. Cet incident dommageable a freiné sa progression au classement général, laissant provisoirement la tête de l'épreuve au golfeur espagnol Paul Laporta au terme d'une journée particulièrement disputée.",
+     "why": "Une erreur de règle coûte cher à Rory McIlroy dans sa quête de titre sur le circuit du DP World Tour.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 27,
+  "of": 29,
+  "items": 254,
+  "skipped": [
+   "Reuters (FR)",
+   "Euronews (FR): HTTP 406"
+  ]
+ },
+ "words": 3071,
+ "readMin": 15,
+ "storyCount": 23
+}
