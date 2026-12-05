@@ -1,0 +1,405 @@
+{
+ "date": "2026-12-05",
+ "kind": "daily",
+ "heat": 0.85,
+ "oneThing": "A US F-16 crashed near the Strait of Hormuz with its pilot rescued, while conflicting claims emerged over whether friendly fire caused the incident.",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Enquêtes et auditions sur Nvidia et son PDG Jensen Huang",
+   "change": "La publication des transcriptions d'auditions au Congrès et le retard du rapport à la SEC font chuter les valeurs technologiques."
+  },
+  {
+   "n": "02",
+   "thread": "Explosion au centre de recherche nucléaire de Sarov en Russie",
+   "change": "Le bilan officiel s'établit à cinq morts, les autorités affirmant qu'aucune fuite radioactive n'a été mesurée."
+  },
+  {
+   "n": "03",
+   "thread": "Exécution du tueur de Fort Hood, Nidal Hasan",
+   "change": "La Cour suprême des États-Unis a rejeté l'ultime recours, confirmant son exécution par peloton d'exécution prévue ce samedi."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "Middle East / Defense",
+   "source": "Reuters",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHhYU2NwVE90SDg5M2owU3EtRmRjZkhEaTVIc1JRQXlzNjhVa3AySVJuU1Y2WFNBRW9NODU0cFZKZEQ2cHY2MHJvWVhlRldXSE1wY0NOR253YzZXeG03ejlxSVpqZ1JkQ04tbEMtZkM2QXIwRFgzUjNZV1ZVa1VIM0J0dWpXa3MwbWxaM0tWbHdUeVF3MU9FYVhEZ3U1VnlTSmY2cWZnbllUTnAtdUJBeEZUU2JUTVVZRE03LTlDaE83OFNKWEoxYlQ5d1RLVldWTDUw?oc=5",
+   "headline": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet",
+   "headlineEn": "L'armée iranienne attribue le crash du F-16 américain à un tir ami, Mehr rétracte son affirmation",
+   "contested": "Donald Trump affirme que la cause exacte demeure inconnue, tandis que l'armée iranienne soutient que le F-16 a été victime d'un tir ami américain et l'agence Mehr a rétracté sa version antérieure sur un tir iranien.",
+   "why": "Une escalade militaire directe ou des tirs amis dans le détroit d'Ormuz menacent la sécurité du fret pétrolier mondial.",
+   "stat": "F-16",
+   "statLabel": "type d'avion de chasse américain tombé près du détroit d'Ormuz",
+   "chart": null,
+   "paras": [
+    "A United States Air Force F-16 fighter jet crashed near the strategic Strait of Hormuz on Friday amid ongoing regional tensions. The pilot successfully ejected from the aircraft before impact and was promptly rescued by an uncrewed military drone boat operating in the area. Official reports confirmed that the pilot remained in great shape and suffered no critical injuries during the ordeal. However, the precise circumstances surrounding the downing of the advanced warplane immediately ignited widespread international debate, with conflicting accounts emerging from both American and Iranian officials regarding what caused the crash.",
+    "United States President Donald Trump publicly addressed the incident shortly after confirmation of the pilot's recovery. Speaking to military personnel and reporters, the president emphasized that the pilot was rescued unharmed and commended the technological efficiency of the automated recovery operations in local maritime waters. President Trump explicitly noted that military investigators had not yet determined the exact cause of the crash. He suggested that potential mechanical failure or equipment malfunction could not be ruled out at this stage, while stressing that senior defense officials were conducting a thorough investigation into the matter.",
+    "Iranian authorities issued statements regarding the incident, presenting a starkly different narrative from initial media speculations across the region. Iran's military official command released a statement attributing the crash to friendly fire originating from another American fighter aircraft operating nearby. Concurrently, the Iranian news agency Mehr formally retracted its previous reporting, which had initially claimed that Iranian air defense systems had successfully targeted and shot down the jet. The sudden reversal highlights the delicate diplomatic and military atmosphere surrounding military aviation encounters within the contested airspace over the vital international shipping route.",
+    "The incident underscores the extreme fragility of maritime and aerial security along the Strait of Hormuz, where international forces routinely patrol vital energy trade corridors. With large volumes of commercial oil tankers transiting daily, any unexpected military confrontation or miscalculation risks triggering serious escalation. Security experts monitor regional airspace operations closely, noting that dense deployments of fighters, armed drones, and air defense networks significantly heighten the danger of misidentification or operational accidents. As military investigations proceed, defense authorities aim to determine whether technical flaws or tactical errors triggered the high-profile crash.",
+    "The rapid deployment of a autonomous drone boat to execute the maritime pilot extraction highlights shifting tactical doctrine in military search and rescue missions. Automated surface vessels proved capable of navigating hazardous waters quickly, reducing exposure for human rescue crews operating in potential combat zones. Defense analysts observe that integrating autonomous rescue systems into front-line naval assets represents a substantial evolution for modern defense forces. The operational success of the drone recovery system ensured the pilot's safety despite the chaotic circumstances surrounding the aircraft's loss in international waters near Iranian coastal space.",
+    "As inquiries into the downing of the F-16 continue, diplomatic observers emphasize the importance of transparent communication between major international powers operating in the Persian Gulf. Preventing accidental clashes remains a paramount objective for global trade stability and regional security. Further official technical findings regarding radar data, flight recorders, and communication logs are expected to be reviewed by military command in the coming days. Until conclusive evidence is published, the event serves as a stark reminder of the persistent volatile risks inherent in concentrated military deployments across critical global choke points."
+   ]
+  },
+  {
+   "desk": "South Asia / Security",
+   "source": "Euronews",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five",
+   "headline": "Attack on Canadian-operated mining project in Pakistan kills five",
+   "headlineEn": "Attaque contre un projet minier sous gestion canadienne au Pakistan : au moins cinq morts",
+   "contested": "",
+   "why": "L'insécurité au Baloutchistan met directement en péril les investissements étrangers majeurs dans les ressources stratégiques du Pakistan.",
+   "stat": "5",
+   "statLabel": "personnes tuées lors de l'attaque d'un site minier au Baloutchistan",
+   "chart": null,
+   "paras": [
+    "A deadly militant assault on a high-profile mining project in Pakistan's resource-rich province of Balochistan has left at least five people dead and multiple individuals wounded. Heavily armed insurgents stormed the operational facility associated with Canadian mining firm Barrick Gold Corporation in the remote Chagai district on Saturday morning. Local authorities confirmed that three security officers and two civilian workers were killed during the violent clash. The attack underscores growing security vulnerabilities surrounding major industrial infrastructure projects in a region long plagued by separatist unrest and persistent militant activities targeting state infrastructure.",
+    "Following the initial armed assault, the insurgents seized multiple hostages at the mining complex, creating a critical hostage crisis. Officials reported that around twenty to thirty individuals were captured during the raid, including several foreign workers employed at the site. Reports indicate that citizens from Australia and South Africa are among those held captive by the militant forces. Security personnel surrounding the perimeter engaged in intense firefights with the attackers, successfully killing three insurgents while attempting to secure the compound and safeguard the remaining workers trapped inside the facility.",
+    "Balochistan has long experienced intense unrest driven by regional separatist groups who accuse the central government in Islamabad of exploiting local mineral resources without sharing economic benefits with native populations. Mining ventures involving international corporations have frequently become target zones for armed groups seeking to disrupt government development initiatives. The strategic Reko Diq project represents one of the largest undeveloped copper and gold deposits globally, making its operational security vital for Pakistan's national economy. However, repeated security breaches threaten to alienate crucial foreign investors and delay strategic extraction infrastructure.",
+    "In response to the bloody siege, Pakistani military forces and specialized counter-terrorism units deployed additional reinforcements to secure the Chagai district. Emergency services rushed injured personnel to regional medical centers while tactical teams established strict cordons around the mining project perimeter. Government spokespersons vowed to neutralize remaining threats and ensure the safe release of all hostages. The central government reiterated its commitment to providing stringent defense measures for foreign experts and industrial assets, acknowledging that protecting international personnel remains paramount for maintaining economic stability and foreign trade partnerships.",
+    "The attack highlights the complex geopolitical challenges facing multi-billion-dollar foreign investments in volatile regions of South Asia. International corporate executives and diplomatic missions closely monitor security developments as safety concerns mount over personnel stationed at remote operational sites. Experts note that safeguarding expansive mining corridors requires extensive military coordination, advanced surveillance systems, and robust intelligence gathering. Without long-term stabilization and socio-economic integration of regional communities, major industrial ventures remain exposed to asymmetrical attacks from local insurgent factions determined to undermine federal authority and international commercial agreements.",
+    "International reactions to the tragic event have stressed the urgent necessity of de-escalating violence while prioritizing human life during hostage resolution efforts. Foreign governments whose citizens were caught in the assault are coordinating with Pakistani diplomatic authorities to monitor rescue operations. As tactical units work to resolve the crisis in Balochistan, the incident serves as a grim reminder of the high human and political cost associated with developing strategic mineral reserves amidst ongoing regional insurgencies. Future economic initiatives in the province will depend heavily on restoring sustained security."
+   ]
+  },
+  {
+   "desk": "Asia / Disasters",
+   "source": "DW",
+   "lang": "DE",
+   "paywalled": false,
+   "url": "https://www.dw.com/de/china-brennender-lastwagen-in-tunnel-löst-katastrophe-aus/a-80148472?maca=de-rss-de-all-1119-rdf",
+   "headline": "China: Brennender Lastwagen in Tunnel löst Katastrophe aus",
+   "headlineEn": "China: Burning truck in highway tunnel triggers disaster killing 26",
+   "contested": "",
+   "why": "Ce drame constitue l'un des accidents de tunnel routier les plus meurtriers au monde ces dernières années.",
+   "stat": "26",
+   "statLabel": "personnes mortes dans l'incendie d'un tunnel autoroutier en Chine",
+   "chart": null,
+   "paras": [
+    "Ein schweres Unglück in einem Autobahntunnel im Südosten von China hat mindestens 26 Menschen das Leben gekostet. Nach offiziellen Angaben geriet ein beladener Lastkraftwagen im Inneren des langen Tunnels in der Provinz Fujian plötzlich in Brand. Die Flammen breiteten sich extrem schnell aus und führten zu einer immensen Rauchentwicklung innerhalb der geschlossenen Röhre. Nachfolgende Fahrzeuge, darunter ein voll besetzter Reisebus sowie zahlreiche Personenkraftwagen, wurden von der tödlichen Rauchwolke eingeschlossen. Viele Insassen hatten keine Chance mehr, rechtzeitig ins Freie zu gelangen, bevor das giftige Kohlenmonoxid die Fahrbahn verqualmte.",
+    "Die Rettungsarbeiten gestalteten sich äußerst schwierig und gefährlich für die alarmierten Feuerwehr- und Katastrophenschutzkräfte. Durch die extrem hohe Hitzeentwicklung und den dichten, undurchdringlichen Rauch konnten die Einsatzkräfte erst nach Stunden tief in das Tunnelbauwerk vordringen. Ersthelfer mussten spezielle Atemgeräte verwenden, um eingeschlossene Opfer aus den Wracks der ausgebrannten Fahrzeuge zu bergen. Mehrere Personen wurden mit schweren Brandverletzungen und Vergiftungen in umliegende Krankenhäuser transportiert. Die zuständigen Behörden leiteten umgehend eine umfassende Untersuchung ein, um die genaue Ursache des LKW-Brandes sowie mögliche Sicherheitsmängel im Tunnel zu klären.",
+    "Das Ereignis gilt bereits jetzt als einer der folgenschwersten Tunnelbrände weltweit seit vielen Jahren. Historische Vergleiche werden zu verheerenden Tunnelschäden der Vergangenheit gezogen, darunter die Katastrophen im Mont-Blanc-Tunnel zwischen Frankreich und Italien sowie Unfälle in Südkorea. Experten für Verkehrssicherheit betonen, wie anfällig geschlossene Tunnelsysteme für rapide Hitzeausbreitung und plötzlichen Sauerstoffmangel sind. In vielen Fällen sind es nicht die Flammen selbst, sondern die toxischen Rauchgase, die innerhalb weniger Minuten zur Bewusstlosigkeit der Passagiere führen. Die Tragödie löste in ganz China tiefes Entsetzen und eine Debatte über Infrastruktursicherheit aus.",
+    "Chinesische Staatsmedien berichteten ausführlich über den Vorfall und zeigten Aufnahmen von den Bergungsarbeiten vor Ort. Regierungsvertreter kündigten an, sämtliche Autobahntunnel der Region einer strengen Sicherheitsüberprüfung zu unterziehen. Besonderes Augenmerk soll dabei auf das Funktionieren der Notfallbelüftung, die Erreichbarkeit der Fluchtwege sowie die automatischen Sprinkleranlagen gelegt werden. Die Provinzregierung versprach den Familien der Opfer finanzielle Unterstützung und psychologische Betreuung. Gleichzeitig laufen die Ermittlungen der Kriminalpolizei, ob technische Defekte am Lkw, Überladung oder menschliches Versagen den fatalen Brand auslösten.",
+    "Ingenieure und Fachleute für Brandverhütung weisen darauf hin, dass die Entfluchtungsbedingungen in langen Straßentunneln extreme Anforderungen an Fahrbahnarchitektur und Leitsysteme stellen. Wenn schwere Transportfahrzeuge im Tunnel Feuer fangen, entstehen innerhalb kürzester Zeit Temperaturen von über eintausend Grad Celsius. Solche Bedingungen zerstören Beleuchtungs- und Belüftungssysteme rasch und erschweren die Selbstrettung der Verkehrsteilnehmer erheblich. Die Tragödie in Fujian unterstreicht die Notwendigkeit fortschrittlicher Rauchsaug- und Erkennungstechnologien in modernen Infrastrukturbauten, um das Risiko verheerender Massenunfälle auf stark befahrenen Fernstraßen künftig effektiv zu minimieren.",
+    "Nach Beendigung der unmittelbaren Löscharbeiten bleibt der betroffene Streckenabschnitt der Autobahn bis auf Weiteres für den Verkehr gesperrt. Gutachter müssen die Statik der Tunneldecke und die Unversehrtheit der Betonkonstruktion gründlich prüfen, bevor eine Freigabe erfolgen kann. Der Ausfall der wichtigen Verkehrsverbindung führt zu erheblichen Umleitungen und logistischen Verzögerungen im regionalen Güterverkehr. Die chinesischen Behörden mahnten alle Transportunternehmen zu erhöhter Vorsicht und regelmäßiger Wartung ihrer Fahrzeuge. Das Gedenken an die sechsundzwanzig Todesopfer prägt die Region, während die Suche nach Antworten auf diese Katastrophe andauert."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNczFsX0hJZndVcEY5SzVnM1ZXNVYxajV2MGJFUVNybFo1MExhdG5HSWQyTkpyOHptZ1kwdElkWHVLc0RaNkV3a0JFdFoyMm9IQ2Z6enhRMWJsY2Nkai13RGxjR0tTSWdvYTNWLXdLM1VpX3dlNUVDN2k5Z25HQWREM25vZkZpUjdrMFBYM2ZNZ3d1Nnc4UzUyT2hBal9iTHdna3lF?oc=5",
+     "headline": "Warum wir jetzt über eine Tram im Norden sprechen sollten",
+     "headlineEn": "Why we should talk about a tram network in the north of Luxembourg now",
+     "summary": "Die politische und gesellschaftliche Debatte über den konsequenten Ausbau des öffentlichen Personennahverkehrs in Luxemburg nimmt eine neue Wendung. Neben der Erweiterung des bestehenden Straßenbahnnetzes in der Hauptstadt rückt nun die systematische Anbindung der nördlichen Regionen des Großherzogtums verstärkt in den Mittelpunkt der nationalen Verkehrsplanung. Zahlreiche Experten und regionale Mandatsträger fordern eine vorausschauende Infrastrukturpolitik, um das Mobilitätsnetz auch außerhalb des städtischen Verdichtungsraums zukunftssicher und leistungsfähig zu gestalten. Diese Diskussion betrifft sowohl die spürbare Entlastung des überlasteten Straßenverkehrs als auch die nachhaltige Vernetzung von Wohngebieten und Arbeitsplätzen im gesamten Norden des Landes.",
+     "why": "L'extension des transports en commun modernes vers le Nord est cruciale pour désengorger le réseau routier luxembourgeois et équilibrer le développement régional.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcVJKRXZnTDlOSGtBaEhQcmlFNzJ6VkQzbW1xdWFHVFp3U1RDT0Z4b25jQU53QTRORnBfdjVXV25ha01OTEhzRnRka3RGV0dMemJjRDJ6ak5nVFgzTUxrZjVTTHZEb3lrLWJBeXFQc2h2a2pVOGk0ZktZTHVIdWtsNEdWSTQzcjk5QXBrRGRyRXA0Ym1CUVFhSXlEQlNnaWt3azhxdkhn?oc=5",
+     "headline": "Ein verlassener Busbahnhof wird zum Umsteigeknoten",
+     "headlineEn": "An abandoned bus station is converted into a transport hub",
+     "summary": "Ein bisher weitgehend ungenutztes Areal einer ehemaligen Busstation im Land wird durch gezielte Infrastrukturmaßnahmen in ein modernes Umsteigezentrum für den öffentlichen Personennahverkehr umgewandelt. Das ambitionierte Bauprojekt zielt darauf ab, regionale Bus- und Bahnverbindungen deutlich effizienter miteinander zu verknüpfen und Pendlern den täglichen Wechsel zwischen verschiedenen Transportmitteln spürbar zu erleichtern. Durch die bauliche Neugestaltung sollen gleichzeitig die angrenzenden städtischen Quartiere aufgewertet und die örtlichen Verkehrsflüsse innerhalb der betroffenen Gemeinde nachhaltig optimiert werden. Diese konkrete Baumaßnahme fügt sich nahtlos in die umfassende Strategie der Regierung ein, den öffentlichen Transport landesweit attraktiver zu gestalten.",
+     "why": "La modernisation des infrastructures communales d'échange facilite le quotidien des navetteurs et s'inscrit dans la transition globale vers des mobilités durables.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTDE0WTZtQTd0QWxsV0xwRElRcXcxcjdwRnE3eWhLMXAxZnpld0R4dzFHSUctNDlXV0h2bDg3bGlPT3NLSlV6T0dwZGh6VUlqSGliY1hLaXVJcENJZTRMWEFVSEc4NnNZY01fQllJRnc4N3YwMXRqSkNuWlB3OFZoTXBYVFJLUVRMUVFjaWM4akkxSEZDajBvVlBEWGs1TnBocFQ0OEJKYXRSVGl4UEJFdTl0YkZqVW9CaG1ia0NGWGt1WEU?oc=5",
+     "headline": "Finanzhilfen: Düdelingen macht Rümelingen den Traditionsbetrieb streitig",
+     "headlineEn": "Financial aid: Dudelange competes with Rumelange over traditional business",
+     "summary": "Zwischen den beiden Südgemeinden Düdelingen und Rümelingen ist eine deutliche politische Auseinandersetzung um die gezielte Gewährung kommunaler Finanzhilfen für einen etablierten Traditionsbetrieb entbrannt. Die umstrittene Standortfrage sowie die konkrete Vergabe öffentlicher Fördergelder sorgen für wachsende Spannungen zwischen den verantwortlichen Lokalpolitikern der betroffenen Region. Während die Befürworter der einen Gemeinde vor allem die wirtschaftliche Attraktivität und den Erhalt lokaler Arbeitsplätze hervorheben, verweisen die Vertreter der Nachbargemeinde auf historische Wurzeln und fairere Wettbewerbsbedingungen. Diese kontroverse Debatte verdeutlicht den zunehmenden Konkurrenzkampf benachbarter luxemburgischer Kommunen um gewerbliche Ansiedlungen sowie um staatliche und regionale Subventionen.",
+     "why": "Ce litige illustre les rivalités intercommunales dans le Sud du Luxembourg pour l'attraction d'activités économiques et l'attribution des aides publiques.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/tote-im-zentrum-von-russlands-atomprogramm-was-geschah-wirklich/a-80144746?maca=de-rss-de-all-1119-rdf",
+     "headline": "Tote im Zentrum von Russlands Atomprogramm: Was geschah wirklich?",
+     "headlineEn": "Deaths at the heart of Russia's nuclear programme: What really happened?",
+     "summary": "Bei einer schwerwiegenden Explosion im renommierten russischen Atomforschungszentrum Sarow sind nach offiziellen Angaben mindestens fünf Mitarbeiter ums Leben gekommen. Die zuständigen Behörden betonten umgehend, dass die Lage vor Ort vollständig unter Kontrolle sei und keinerlei gefährliche Radioaktivität in die Umwelt ausgetreten sei. Dennoch werfen internationale Beobachter und unabhängige Experten drängende Fragen zu den genauen technischen Umständen des Vorfalls in dieser hochgradig abgeschirmten Militäreinrichtung auf. Obwohl Vergleiche mit historischen Katastrophen wie Tschernobyl von Fachleuten entschieden zurückgewiesen werden, bleibt die allgemeine Informationslage hinsichtlich der tatsächlichen Sicherheitsstandards im russischen Nuklearsektor äußerst angespannt.",
+     "why": "Cet incident dans un centre clé de l'armement nucléaire russe suscite des interrogations mondiales sur la sécurité des installations stratégiques de Moscou.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORE40Z1FCSnhycXExRjN2dEotU0VoNUR4em4wdDQ0Y2pOVzFtM1BfajV3cnE4ckxpcFh3TU1qUnlIOHRpb3IxdDVDeHo4TmJibmRKRkhpNWtlc3ktbDFNaVJRbEhWRmZYcHpnSEV0VFdBeWF4OEVGeXFGSWYybjVDQ0VBMzI?oc=5",
+     "headline": "European diplomats vow a tougher clampdown on Russia’s shadow fleet",
+     "headlineEn": "Les diplomates européens s'engagent à renforcer la répression contre la flotte fantôme russe",
+     "summary": "European diplomats have pledged to intensify measures against Russia's shadow fleet, which Moscow uses to circumvent international maritime oil sanctions. European countries bordering the Baltic Sea are increasingly concerned about environmental hazards, navigation safety, and systematic sanctions evasion by aging oil tankers operating without transparent insurance. The diplomatic initiative aims to tighten controls, inspect suspicious vessels, and restrict access to maritime services within European waters. Strengthening enforcement against this shadow fleet is seen as a key economic lever to curb funding for Moscow's ongoing military operations in Ukraine.",
+     "why": "Les pays européens cherchent à priver Moscou de ses recettes pétrolières clandestines tout en prévenant un risque de catastrophe écologique en mer Baltique.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/fake-telefonat-von-macron-und-burnham-welchen-zweck-verfolgt-moskau/a-80143879?maca=de-rss-de-all-1119-rdf",
+     "headline": "Fake-Telefonat von Macron und Burnham: Welchen Zweck verfolgt Moskau",
+     "headlineEn": "Fake call between Macron and Burnham: What purpose is Moscow pursuing?",
+     "summary": "In den sozialen Netzwerken kursiert derzeit ein gefälschtes Gesprächsprotokoll zwischen dem französischen Präsidenten Emmanuel Macron und dem britischen Premierminister. Russische Regierungsstellen und staatliche Medien behandeln dieses gefälschte Dokument öffentlich so, als handele es sich um ein authentisches diplomatisches Schriftstück zum Ukraine-Krieg. Westliche Regierungen und unabhängige Sicherheitsexperten wiesen die kursierenden Unterlagen umgehend als gezielte Desinformationskampagne des Kremls zurück. Analysten sehen in dieser gezielten Aktion den Versuch Moskaus, europäische Allianzen systematisch zu verunsichern und die öffentliche Meinung im Westen hinsichtlich der weiteren militärischen und finanziellen Unterstützung Kiews zu spalten.",
+     "why": "Cette manœuvre de désinformation illustre les méthodes de guerre cognitive employées par Moscou pour fragiliser l'unité des Alliés européens.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
+     "headline": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
+     "headlineEn": "Le Premier ministre du Qatar appelle au dialogue pour « sauver des vies » au Moyen-Orient et au-delà",
+     "summary": "Speaking at the opening of the prestigious Doha Forum, Qatar's Prime Minister defended international diplomacy as a vital act of courage rather than a sign of political weakness. Heads of state and top diplomats gathered in the Qatari capital to address pressing geopolitical crises, emphasizing the critical need for sustained dialogue between Washington, Tehran, and key regional actors. The Qatari leadership reiterated its firm commitment to mediating complex international disputes despite mounting political hurdles. United Nations officials participating in the summit reinforced the call for unhindered maritime navigation in the Strait of Hormuz and stressed that long-term regional stability depends on lasting peace.",
+     "why": "Le Qatar réaffirme son rôle de médiateur diplomatique central dans les crises régionales opposant les puissances occidentales et le Moyen-Orient.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-%C3%A9thiopie-abiy-ahmed-pourrait-rester-au-pouvoir-jusqu-en-2039",
+     "headline": "Éthiopie : Abiy Ahmed pourrait rester au pouvoir jusqu'en 2039",
+     "headlineEn": "Ethiopia: Abiy Ahmed could remain in power until 2039",
+     "summary": "Le Parlement éthiopien a adopté une vaste réforme constitutionnelle qui modifie la structure des institutions nationales et supprime le droit à la sécession pour les communautés ethniques du pays. Dans le cadre de ce nouveau texte institutionnel, le Premier ministre Abiy Ahmed devrait accéder à la présidence en avril prochain pour un mandat de six ans. Cette révision majeure lui ouvre également la possibilité de solliciter un second mandat consécutif, lui permettant potentiellement de se maintenir au pouvoir jusqu'en 2039. La réforme suscite de vives inquiétudes parmi l'opposition quant à la centralisation du pouvoir central et au démantèlement progressif du modèle fédéraliste.",
+     "why": "La modification constitutionnelle en Éthiopie verrouille le pouvoir exécutif autour d'Abiy Ahmed et remet en cause le modèle fédéraliste ethnique de la nation.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "en",
+     "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
+     "headline": "Barrow seeking third term in Gambia's presidential election",
+     "headlineEn": "Barrow vise un troisième mandat lors de l'élection présidentielle en Gambie",
+     "summary": "Voters in Gambia have cast their ballots in a high-stakes presidential election where incumbent President Adama Barrow is actively seeking a third term in office. Polling indicates that Barrow remains the frontrunner despite widespread public discontent over high inflation, ongoing economic strain, and persistent power outages across the country. Human rights advocates and civil society organizations have also expressed deep concerns about political reconciliation process a decade after the end of Yahya Jammeh's autocratic regime. The peaceful execution of this election is viewed by international observers as a crucial benchmark for consolidating democratic governance in West Africa.",
+     "why": "Le scrutin en Gambie constitue un test majeur pour la stabilité démocratique et la reprise économique dans un pays encore marqué par la dictature.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+     "headline": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+     "headlineEn": "La Cuba condamne un largage de tracts depuis un avion pour « violation » de son espace aérien",
+     "summary": "Cuban authorities have strongly condemned a dramatic incident in which a small civilian aircraft entered Havana’s airspace and dropped political leaflets calling for free elections and fundamental civic rights. Cuban President Miguel Díaz-Canel denounced the unauthorized flight as a counterrevolutionary provocation engineered to destabilize the island nation amidst acute economic stress. The Canadian pilot operating the aircraft safely landed in Florida following the mission, having carried additional supplies intended for local activists. The bold aerial incident highlights heightened political friction surrounding Cuba and underscores the severe economic and energy challenges currently facing the government in Havana.",
+     "why": "Cet incident aérien ravive les tensions autour du régime de La Havane, confronté à une grave crise économique et sociale interne.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Foreign Affairs",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxP48hxM2dxdldxM1pneXl2YUEwWEJCb29SaDRCMVNWaGdvdU1pdFJQa2N5bWNYaGFSbS15YTBSWjBfN3ZDVHg1VnRoZ1Z6QUt1ci1NX2UwdjF4QzNxN1FLVWFfS3dtMzd0bjRfVi1YejhLVHRiNFRuUmlydUNpdEpMMy02c0FZNS1YQ2hlcGNWZjhIYXc?oc=5",
+     "headline": "The Making of Mexico: Revolution, Reform, and Transformation",
+     "headlineEn": "La fabrique du Mexique : Révolution, réforme et transformation",
+     "summary": "A comprehensive analysis in Foreign Affairs examines the historical and structural forces that have shaped modern Mexico from its revolutionary roots through successive waves of political reform. The essay explores how constitutional transformations, institutional shifts, and economic policies continuously redefine the country’s state power and fundamental social contract. Key focus areas include the enduring tension between federal centralization and regional autonomy, alongside the complex evolution of civil-military relations. Understanding Mexico’s long-term political trajectory provides vital analytical context for assessing its current governance challenges, economic integration within North America, and emerging foreign policy priorities in the region.",
+     "why": "Cet essai offre un éclairage stratégique sur l'évolution institutionnelle du Mexique et ses répercussions sur l'équilibre politique et économique nord-américain.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORE40Z1FCSnhycXExRjN2dEotU0VoNUR4em4wdDQ0Y2pOVzFtM1BfajV3cnE4ckxpcFh3TU1qUnlIOHRpb3IxdDVDeHo4TmJibmRKRkhpNWtlc3ktbDFNaVJRbEhWRmZYcHpnSEV0VFdBeWF4OEVGeXFGSWYybjVDQ0VBMzI?oc=5",
+     "headline": "European diplomats vow a tougher clampdown on Russia’s shadow fleet",
+     "headlineEn": "Les diplomates européens s'engagent à durcir la lutte contre la flotte fantôme russe",
+     "summary": "European diplomats have pledged to strengthen measures against Russia’s shadow fleet operating in the Baltic Sea and beyond. The fleet, composed of aging tankers with opaque ownership, has been used by Moscow to circumvent Western price caps and sanctions on crude oil exports. European officials are voicing growing concern over both the environmental risks of potential oil spills and the financial lifeline these maritime operations provide to Russia's military campaign in Ukraine. The stricter enforcement push reflects a unified diplomatic strategy to close regulatory loopholes and increase maritime oversight in international waters.",
+     "why": "Cette initiative vise à assécher les revenus pétroliers russes tout en réduisant les risques environnementaux en mer Baltique.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/international/article/2026/12/05/le-royaume-uni-precise-les-conditions-pour-les-echanges-entre-jeunes-europeens-et-britanniques_6818534_3210.html",
+     "headline": "Le Royaume-Uni précise les conditions pour les échanges entre jeunes Européens et Britanniques",
+     "headlineEn": "UK specifies conditions for exchanges between young Europeans and Britons",
+     "summary": "Le gouvernement britannique a précisé les critères d'accès à son nouveau dispositif « Youth Experience Scheme », conçu pour faciliter les échanges et la mobilité internationale des jeunes Européens et Britanniques âgés de 18 à 31 ans. Ce programme ambitionne de surmonter les entraves et la lourdeur administrative nées de la mise en œuvre effective du Brexit en janvier 2021. La France s'est vu attribuer un quota annuel dépassant les 15 000 places. Les candidats retenus bénéficieront ainsi de procédures simplifiées pour travailler, étudier ou effectuer des séjours linguistiques au Royaume-Uni.",
+     "why": "Ce programme réintroduit une mobilité facilitée pour les jeunes Européens vers le Royaume-Uni post-Brexit.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/mark-carney-erhält-internationalen-karlspreis-2027/a-80148528?maca=de-rss-de-all-1119-rdf",
+     "headline": "Mark Carney erhält Internationalen Karlspreis 2027",
+     "headlineEn": "Mark Carney receives International Charlemagne Prize 2027",
+     "summary": "Der Premierminister von Kanada, Mark Carney, wird im Jahr 2027 mit dem renommierten Internationalen Karlspreis zu Aachen geehrt. Dies gaben die Verantwortlichen des Preiskomitees bekannt. Der alljährlich verliehene Karlspreis zählt zu den bedeutendsten europäischen Auszeichnungen für besondere Verdienste um die europäische Einigung sowie die internationale Zusammenarbeit. Carney wird für sein ausdauerndes Engagement zur Stärkung der transatlantischen Partnerschaft und seinen Einsatz bei globalen Finanzfragen gewürdigt. Die feierliche Preisverleihung findet traditionell im historischen Krönungssaal des Aachener Rathauses statt.",
+     "why": "Le Prix Charlemagne honore l'engagement de Mark Carney en faveur des relations transatlantiques et de la coopération économique.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "DW",
+     "lang": "en",
+     "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-world-4025-rdf",
+     "headline": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
+     "headlineEn": "Christine Lagarde choisie pour diriger le Forum économique mondial à Davos alors que son mandat à la BCE s'achève",
+     "summary": "The World Economic Forum in Davos has selected Christine Lagarde to become its next head as her tenure at the European Central Bank comes to a close. The appointment remains subject to official approval by her current employer, the ECB. Lagarde, a trained lawyer who previously served as France's finance minister and managing director of the International Monetary Fund, has consistently ranked among the world's most influential political and financial figures. Her leadership at the WEF is expected to shape global economic dialogues during a period of mounting international market uncertainty.",
+     "why": "La transition de Lagarde de la BCE au WEF confirme son rôle central dans la gouvernance économique mondiale.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AFP",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IQzBieGJlOE9OS1U2Z0FiNE1iWTZXVVZMdzZzU2lSVERvXzlVeHkxbGc0dWFkQmF6ajg1WlpOdndabkxIVzduOS14bw?oc=5",
+     "headline": "German auto suppliers branch out as crisis deepens",
+     "headlineEn": "Les équipementiers automobiles allemands se diversifient face à l'aggravation de la crise",
+     "summary": "German automotive suppliers are expanding into new industrial sectors as the structural crisis within the domestic car manufacturing industry worsens. Facing reduced production volumes, rising operational costs, and the rapid transition to electric vehicles, component manufacturers are pivoting toward defense, medical technology, and industrial machinery. Executives emphasize that diversifying revenue streams is essential for survival as traditional demand from European carmakers weakens. Industry analysts note that this transformation requires significant capital investment at a time when corporate profit margins are already severely squeezed across the entire supply chain.",
+     "why": "La diversification des équipementiers allemands reflète la crise profonde de l'industrie automobile européenne.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AFP",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HXzVZVkJIR1FycENOdlI1UVBtYll6bXZZM0tyV2QzZDAwdjFaRmhtcmhyRFZnNTZpNnFyeTNwSHZZNDhPVXhubWxoUQ?oc=5",
+     "headline": "German exports rise more than expected in September",
+     "headlineEn": "Les exportations allemandes augmentent plus que prévu en septembre",
+     "summary": "Official economic statistics reveal that German exports grew more rapidly than anticipated in September, providing a rare positive signal for Europe’s largest economy. The unexpected increase was driven primarily by resilient demand from non-European trade partners, offset by steady commercial exchanges within the European Union single market. Economists caution, however, that persistent structural headwinds, fluctuating global supply chains, and high domestic energy costs continue to weigh on long-term industrial sentiment. Despite the positive monthly reading, overall manufacturing output and industrial orders remain under pressure across several key manufacturing sectors.",
+     "why": "Cette hausse surprise des exportations offre un répit temporaire à l'économie allemande en pleine stagnation.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+     "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+     "headlineEn": "Le chef du MI6 met en garde contre les périls de l'IA et affirme que le conflit avec la Russie n'est pas inéluctable",
+     "summary": "The head of Britain’s Secret Intelligence Service, MI6, has issued a stark warning regarding the emerging security threats posed by artificial intelligence and state-backed digital disruption. Speaking on global security risks, the spy chief highlighted how hostile actors could exploit advanced AI models for cognitive warfare, disinformation campaigns, and cyberattacks aimed at undermining democratic institutions. At the same time, he emphasized that geopolitical conflict with Russia is not inexorable, urging Western governments to maintain open diplomatic communication lines while strengthening strategic defenses against synthetic media and technological sabotage.",
+     "why": "Le MI6 alerte sur l'utilisation stratégique de l'IA par des puissances hostiles pour déstabiliser les démocraties.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/international/article/2026/12/05/en-finlande-les-propos-d-alexander-stubb-en-defense-des-data-centers-font-polemique_6818544_3210.html",
+     "headline": "En Finlande, les propos d’Alexander Stubb en défense des data centers font polémique",
+     "headlineEn": "In Finland, Alexander Stubb's comments defending data centers spark controversy",
+     "summary": "En Finlande, les récentes déclarations du président Alexander Stubb pour défendre l'implantation et le développement des data centers suscitent une vive controverse politique et sociale. Alors qu'un scandale implique la filiale locale du géant américain Google, des organisations écologistes dénoncent la consommation énergétique massive et l'impact environnemental de ces infrastructures numériques. Des militants environnementaux ont appelé à organiser une grande manifestation devant le palais présidentiel dimanche 6 décembre, en marge des célébrations officielles de la fête de l'indépendance nationale, afin d'exiger une régulation plus stricte du secteur technologique.",
+     "why": "Le débat finlandais souligne les tensions entre ambitions numériques et objectifs de transition écologique.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/neue-stromtrasse-ultranet-in-deutschland-in-betrieb/a-80142046?maca=de-rss-de-all-1119-rdf",
+     "headline": "Neue Stromtrasse: \"Ultranet\" in Deutschland in Betrieb",
+     "headlineEn": "New power line: 'Ultranet' goes into operation in Germany",
+     "summary": "In Deutschland ist die neue Hochspannungs-Stromleitung „Ultranet“ offiziell in Betrieb genommen worden, was einen zentralen Meilenstein für die nationale Energiewende darstellt. Die moderne Trasse ermöglicht den effizienten Transport von im Norden produziertem Windstrom direkt in die verbrauchsstarken Industriezentren im Süden des Landes. Gleichzeitig erreichte der Anteil erneuerbarer Energien am deutschen Strommix einen neuen Rekordwert. Fachleute betonen, dass der kontinuierliche Netzausbau essenziell ist, um regionale Überlastungen des Stromnetzes zu verhindern und die globale Versorgungssicherheit während des Ausstiegs aus fossilen Energieträgern langfristig zu garantieren.",
+     "why": "L'ouverture d'Ultranet améliore le transport d'énergie renouvelable du nord vers le sud industriel de l'Allemagne.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/sports/20261205-records-leon-marchand-natation-mondiaux-raisons-succes",
+     "headline": "🔴 Natation : records du monde en cascade pour Léon Marchand aux Mondiaux en petit bassin de Pékin",
+     "headlineEn": "Swimming: Cascade of world records for Léon Marchand at the Short Course Worlds in Beijing",
+     "summary": "Aux Championnats du monde de natation en petit bassin à Pékin, le Français Léon Marchand enchaîne les performances d'exception. Le tricolore a établi une cascade de nouveaux records du monde, confirmant sa supériorité absolue sur la natation internationale. Ses prestations éblouissantes dans le bassin chinois assoient encore davantage son statut de figure majeure de la discipline.",
+     "why": "Marchand confirme sa suprématie mondiale en réalisant une série de chronos historiques à Pékin.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AFP",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJV1FzekVnNUhYcjNzSUY2UHlEUHluZmc4eEY2LVJ2eWNmaHpxa3B4Uk1WVWxldXdkX1o2czVidVVTUUVnS1pZSDF1TQ?oc=5",
+     "headline": "PSG fly out of blocks to hit sorry Villarreal for six in Champions League",
+     "headlineEn": "Le PSG démarre en trombe et inflige un 6-0 à Villarreal en Ligue des champions",
+     "summary": "Paris Saint-Germain delivered an authoritative performance in the UEFA Champions League, crushing Spanish side Villarreal 6-0. The French champions stormed out of the blocks, scoring early goals and maintaining relentless attacking pressure throughout the entire match. This resounding victory boosts PSG’s standing in the tournament while demonstrating their formidable offensive capabilities on the European stage.",
+     "why": "Cette démonstration offensive relance idéalement le parcours européen du PSG en Ligue des champions.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 27,
+  "of": 29,
+  "items": 261,
+  "skipped": [
+   "Reuters (FR)",
+   "Euronews (FR): HTTP 406"
+  ]
+ },
+ "words": 4220,
+ "readMin": 21,
+ "storyCount": 25
+}
