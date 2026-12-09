@@ -1,0 +1,405 @@
+{
+ "date": "2026-12-09",
+ "kind": "daily",
+ "heat": 0.85,
+ "oneThing": "Germany’s far-right AfD took control of its first state government in Saxony-Anhalt, sparking political turmoil in Berlin.",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Ascension de l'extrême droite en Allemagne",
+   "change": "Ulrich Siegmund (AfD) est devenu ministre-président en Saxe-Anhalt, provoquant de vives joutes verbales au Bundestag."
+  },
+  {
+   "n": "02",
+   "thread": "Transition politique en Israël",
+   "change": "Gadi Eisenkot a scellé un accord stratégique avec le parti ultra-orthodoxe UTJ pour former une majorité contre Benjamin Netanyahu."
+  },
+  {
+   "n": "03",
+   "thread": "Escalade du conflit au Moyen-Orient",
+   "change": "Les Houthis ont touché la tour Kingdom Tower à Riyad, entraînant une riposte aérienne immédiate de la coalition saoudienne."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "Europe",
+   "source": "DW [DE]",
+   "lang": "DE",
+   "paywalled": false,
+   "url": "https://www.dw.com/de/merz-im-bundestag-zu-sachsen-anhalt-keine-cdu-stimmen-f%C3%BCr-die-afd/a-80182271?maca=de-rss-de-all-1119-rdf",
+   "headline": "Merz im Bundestag zu Sachsen-Anhalt: Keine CDU-Stimmen für die AfD",
+   "headlineEn": "Merz in the Bundestag on Saxony-Anhalt: No CDU votes for the AfD",
+   "contested": "",
+   "why": "L'accession de l'AfD au pouvoir régional en Allemagne bouleverse l'échiquier politique et fragilise le cordon sanitaire traditionnel.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "In der Debatte im Deutschen Bundestag hat Bundeskanzler Friedrich Merz vehement zurückgewiesen, dass Abgeordnete der CDU für den neuen Ministerpräsidenten der Alternative für Deutschland in Sachsen-Anhalt gestimmt haben. Die Wahl von Ulrich Siegmund markiert das erste Mal seit dem Zweiten Weltkrieg, dass eine rechtsextreme Partei die Führung eines deutschen Bundeslandes übernimmt. Die politische Zäsur hat im ganzen Land und weit über die Grenzen Deutschlands hinaus große Besorgnis ausgelöst. Während Merz zur Gelassenheit aufrief, stehen die etablierten Parteien unter enormem Druck, das Phänomen politisch aufzuarbeiten.",
+    "Die parlamentarische Sitzung im Bundestag war von tumultartigen Szenen und zahlreichen Ordnungsrufen der Bundestagspräsidentin Julia Klöckner geprägt. Vertreter der Opposition sowie der Koalitionspartner forderten eine lückenlose Aufklärung darüber, wie es zu der geheimen Mehrheit für den AfD-Kandidaten kommen konnte. Da die Wahl verdeckt stattfand, bleibt unklar, aus welchen Fraktionen die entscheidenden Stimmen stammten. Dennoch richtet sich die Kritik vor allem an die Union, deren Abgeordnete im Landtag von Magdeburg verdächtigt werden, das Abkommen zum cordon sanitaire verletzt zu haben.",
+    "Vertreter jüdischer Gemeinden in Deutschland äußerten sich tief besorgt über die Regierungsübernahme durch die AfD in Sachsen-Anhalt. Viele Mitglieder der Gemeinschaft berichten von schwindender Zuversicht und wachsenden Ängsten vor einer weiteren Normalisierung rechtsextremer Positionen im öffentlichen Raum. Das neue Kabinett in Magdeburg gerät zudem in die Kritik, weil ihm keine Frauen angehören und einige Mitglieder Verbindungen zur extremen Rechten aufweisen. Zudem kündigte die neue Landesregierung an, bestehende Medienstaatsverträge auf den Prüfstand zu stellen und grundlegende Reformen in der Verwaltung durchzusetzen.",
+    "Die Debatte erstreckt sich auch auf die Bundesebene, wo Stimmen nach einem offiziellen Verbotsverfahren gegen die AfD laut werden. Befürworter eines Verbots argumentieren, dass die Partei die freiheitlich-demokratische Grundordnung gezielt untergrabe und die Institutionen des Staates von innen heraus schwächen wolle. Gegner eines solchen Schrittes warnen hingegen vor den immensen juristischen Hürden und der Gefahr, Millionen von Wählern weiter zu radikalisieren. Das Thema spaltet die politische Landschaft in Deutschland tief und stellt die Bundesregierung vor eine Zerreißprobe.",
+    "Der Fall Sachsen-Anhalt zeigt das Ausmaß der politischen Polarisierung in Ostdeutschland, wo die AfD seit Jahren kontinuierlich an Wählergunst gewonnen hat. Die strukturellen Probleme der Region sowie die Unzufriedenheit mit der Bundespolitik haben den Nährboden für diesen historischen Wahlerfolg bereitet. Die etablierten Parteien stehen vor der Herausforderung, verloren gegangenes Vertrauen zurückzugewinnen, ohne dabei die eigenen demokratischen Grundsätze aufzugeben. Wie das Regieren in Magdeburg unter der neuen Führung konkret aussehen wird, beobachten Beobachter und Nachbarstaaten mit großer Skepsis.",
+    "Bundeskanzler Merz betonte erneut, dass es auf Bundesebene keinerlei Zusammenarbeit mit der AfD geben werde und die Abgrenzung unvermindert fortbestehe. Dennoch bezweifeln viele Analysten, ob der klassische Unvereinbarkeitsbeschluss auf Dauer aufrechtzuerhalten ist, wenn rechtsextreme Parteien stabile Mehrheiten in einzelnen Regionen erringen. Die Ereignisse in Magdeburg markieren somit einen Wendepunkt in der jüngeren deutschen Geschichte, der das Gefüge des gesamten Parteiensystems nachhaltig verändern dürfte. Die politischen Auseinandersetzungen in den kommenden Monaten werden zeigen, wie die parlamentarische Demokratie mit dieser Konstellation umgeht."
+   ]
+  },
+  {
+   "desk": "Moyen-Orient",
+   "source": "BBC [EN]",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+   "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+   "headlineEn": "Eisenkot élargit sa coalition en Israël avant le vote grâce à un accord avec le parti ultra-orthodoxe",
+   "contested": "",
+   "why": "Gadi Eisenkot réunit une majorité parlementaire pour évincer Benjamin Netanyahu lors d'un vote de confiance crucial à la Knesset.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "Israeli opposition leader Gadi Eisenkot has reached a critical coalition agreement with the ultra-Orthodox United Torah Judaism party, paving the way for a parliamentary confidence vote scheduled for Thursday. The agreement marks a decisive step in the opposition’s effort to replace Prime Minister Benjamin Netanyahu after months of intense political maneuvering and gridlock. Eisenkot now claims to have secured the necessary majority in the Knesset to form a minority government, which could bring an end to Netanyahu’s long-standing dominance over Israeli politics.",
+    "To secure the backing of the ultra-Orthodox lawmakers, Eisenkot was forced to accept a controversial compromise regarding military conscription, which had been a centerpiece of his election platform. The agreement grants significant exemptions from military service for yeshiva students, sparking heated debates across the political spectrum. Critics within the opposition argue that this concession undermines the principle of equal burden-sharing in national defense. However, Eisenkot’s supporters defend the move as an indispensable sacrifice required to achieve the primary goal of removing Netanyahu from power.",
+    "Political rhetoric on the Israeli right has reached a fever pitch as the likelihood of a power transfer grows closer ahead of the Knesset vote. Supporters of the outgoing government have denounced the proposed coalition as an illegitimate alliance that threatens the country’s security and social cohesion. Meanwhile, members of the prospective governing bloc argue that the new administration is necessary to restore stability and rebuild public trust in national institutions after years of polarization and ongoing security crises in the region.",
+    "The political transition comes at a delicate time for Israel as regional tensions remain extremely high following months of conflict in Gaza and along the northern border. International observers are carefully watching the developments in Jerusalem to see how a new government under Eisenkot might approach foreign policy, ceasefire negotiations, and security operations. The inclusion of diverse political factions within the coalition could make decision-making on complex military and diplomatic matters particularly challenging for the incoming leadership.",
+    "Eisenkot, a former military chief of staff, has pledged to focus his administration on national unity, institutional repair, and addressing urgent economic challenges facing Israeli households. However, managing a fragile coalition dependent on the support of religious parties will test his political skills from day one. Any internal disagreements over domestic legislation or security policy could easily destabilize the administration, leaving the parliamentary balance of power vulnerable to future confidence motions or early elections.",
+    "If the confidence vote succeeds on Thursday, it will mark one of the most significant shifts in contemporary Israeli political history, effectively ending Netanyahu’s current term in office. Parliamentarians are preparing for a long and dramatic session as final speeches and procedural debates take place before the ballots are cast. Both sides are working frantically until the last minute to ensure every coalition vote is firmly locked in, highlighting the slim margin that separates victory from defeat."
+   ]
+  },
+  {
+   "desk": "International",
+   "source": "DW [EN]",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf",
+   "headline": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+   "headlineEn": "Les Houthis frappent la tour emblématique Kingdom Tower en Arabie saoudite, faisant 13 blessés",
+   "contested": "",
+   "why": "L'escalade des frappes yéménites contre des symboles économiques saoudiens menace la stabilité régionale et ravive les tensions au Moyen-Orient.",
+   "stat": "95%",
+   "statLabel": "des décès mondiaux dus au paludisme enregistrés en Afrique selon l'OMS",
+   "chart": null,
+   "paras": [
+    "A projectile fired by Yemen’s Iran-backed Houthi movement struck the iconic Kingdom Tower in the Saudi capital of Riyadh, damaging its glass facade and injuring at least thirteen people. Saudi authorities confirmed that emergency services responded immediately to the scene to treat the wounded and secure the surrounding area in the heart of the city’s business district. The attack represents a dramatic escalation in the group's campaign against major infrastructure and economic targets inside the Kingdom, shocking residents and business communities alike.",
+    "Prior to the strike, Houthi military spokespersons had issued explicit warnings indicating that high-profile commercial and government landmarks in Saudi Arabia would be targeted. The ninety-nine-story skyscraper, which stands as one of the most recognizable architectural symbols of Saudi economic power, suffered visible structural damage along several of its upper floors. Security forces promptly cordoned off nearby streets while forensic teams began investigating the debris to determine the exact type of weapon used in this serious cross-border attack.",
+    "In response to the strike on Riyadh, the Saudi-led coalition launched a series of retaliatory airstrikes targeting Houthi positions across Yemen, including military sites in Sanaa, Taiz, and Saada. Yemeni government forces also intensified ground operations against rebel strongholds in an effort to regain territory and neutralize launch facilities. The swift military escalation underscores the fragile security environment in the Arabian Peninsula, threatening to derail ongoing regional diplomatic efforts aimed at securing a permanent ceasefire agreement.",
+    "The strike on a prominent civilian structure in the Saudi capital has drawn widespread condemnation from international partners and regional allies who called for an immediate end to unprovoked missile attacks. Security experts note that the attack demonstrates the Houthis' persistent ability to project force deep into Saudi territory despite years of coalition military operations and international sanctions aimed at curbing their arms supply lines. The incident raises fresh concerns about the vulnerability of critical urban infrastructure in the Gulf.",
+    "Financial analysts warn that repeated strikes against commercial centers could undermine foreign investment and affect business confidence across the region during a critical economic transition period. The Kingdom Tower houses numerous international corporate offices, luxury retail outlets, and hotel accommodations, making the attack particularly impactful for commercial operations in Riyadh. City officials reassured the public that extra security measures have been implemented around all key landmarks to prevent any potential follow-up attempts by the insurgent group.",
+    "The escalation coincides with heightened geopolitical instability across the broader Middle East, where multiple regional conflicts threaten to merge into a wider confrontation. Humanitarian organizations expressed deep concern that renewed fighting in Yemen will exacerbate the already dire living conditions of millions of civilians relying on aid deliveries. As both sides trade strikes, diplomatic envoys are urging all parties to exercise restraint and return to negotiations before the military confrontation spirals completely out of control."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSmp1U1JiSFJBaTExTkVYcWppR2NZU1ZiSlZydlBIdEhqd1BDVUY3c0xYN05zQ3lFMmZEeG55TE1tdVZLVGoxOW4zQVJfYnA2bGdMa192MF84aWdScFFMOHBWaFR3eE1fYWRpc1M3Z1MtNk1JOE45QmlsYWpSazdncl9uLUZiNXRDQlNuZ2J4cUhuVVdIUEdYZEsxX3dDeW1JbGc4NmZhd0Y1dXI5UFhtNUZZMmFET0hDVm9KVnBnRW1YbmNObWhOcllINHlQa3c?oc=5",
+     "headline": "Circulaire aux communes: Léon Gloden veut lutter contre les changements d'affectation non autorisés des logements",
+     "headlineEn": "Circular to municipalities: Léon Gloden wants to fight unauthorized changes of housing use",
+     "summary": "Le ministre de l'Intérieur Léon Gloden a adressé une nouvelle circulaire administrative aux administrations communales du Grand-Duché afin de renforcer les contrôles sur l'affectation des logements. Cette initiative vise prioritairement à lutter contre la transformation non autorisée d'habitations individuelles ou d'immeubles résidentiels en logements collectifs ou commerciaux sans autorisation préalable. Le gouvernement entend ainsi inciter les communes à appliquer rigoureusement les réglementations d'urbanisme existantes et à sanctionner les infractions constatées sur leur territoire. Les autorités locales disposeront désormais de directives clarifiées pour mener des inspections efficaces et préserver le parc immobilier résidentiel face à la pression immobilière croissante.",
+     "why": "Cette mesure touche directement la régulation du marché immobilier et l'application des règles d'urbanisme dans les communes luxembourgeoises.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSklNQVdxWC1ZRzJSSDNBdkpjZmwxSDFHQ3h5Y3ZoY2FDeDlNaVZ4a3J2MzNnOFZKZmpINkdwNm1XS2doQzRKWG01WHZha1BZM25ReXJoZ1BYazVCUUlxRXN6bWM4Nm1uZk5MZHJkWlBJUGdIc2hTVkhETTFRREEzM0JoV3Y0V3BTV1pMV1VmT2thcFJXSjM0M25HQ3NjZFRRYTJtdjZZU2Nqdw?oc=5",
+     "headline": "Mehr Menschen in Luxemburg befürchten sinkenden Lebensstandard",
+     "headlineEn": "More people in Luxembourg fear a declining standard of living",
+     "summary": "Immer mehr Einwohner in Luxemburg blicken mit Sorge auf ihre finanzielle Zukunft und befürchten einen spürbaren Rückgang ihres persönlichen Lebensstandards. Aktuelle Daten und Erhebungen zeigen, dass die anhaltend hohen Lebenshaltungskosten sowie die anhaltend angespannte Lage auf dem heimischen Wohnungsmarkt die Unsicherheit in vielen Haushalten deutlich verstärken. Selbst in mittleren Einkommensklassen, die traditionell als finanziell weitgehend abgesichert galten, wächst die Besorgnis über künftige Kaufkraftverluste und kontinuierlich steigende Fixkosten. Diese Entwicklung verdeutlicht den wachsenden gesellschaftlichen Druck auf die Politik, wirksame Maßnahmen zur Entlastung der Bürger und zur Sicherung der sozialen Stabilität im Großherzogtum zu ergreifen.",
+     "why": "Le sentiment d'insécurité économique grandissant au Grand-Duché reflète les pressions sur le pouvoir d'achat et le logement.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRVFQbTB4U3pJNjRiQzlfOTZ3TkVXMXFUeWRWZ3hfYmJyWk1oM0t6UkdfQktkNjN6OWtrT3FZdW5oOVFJTUhPcmZaQnRsY0ZBN05Bc2IxVDNGaGpJZzNCbFNCZnV1b0tuZE1wWG85ZUtXZ0JTams2RTFqQ1hYb25ZX0k3NFNkaTZWMmI2QjlwWGY5c0MtUGI1TmZZa1ljU0Z6d3Z4ZWo3S3RmeWhXdDdKcUNRV0xkeVJoQjZCMDNPVjdJM28zdnB5SA?oc=5",
+     "headline": "Luxembourg: Le futur centre de données Google à Bissen : \"politiquement, un scandale\" pour Mouveco",
+     "headlineEn": "Luxembourg: Future Google data centre in Bissen is 'politically a scandal' according to Mouveco",
+     "summary": "Le projet d'implantation d'un centre de données du géant américain Google à Bissen suscite de vives réactions de la part de l'organisation environnementale Mouveco. L'association qualifie le dossier de scandale politique en dénonçant une consommation excessive de ressources en eau et en électricité au détriment des objectifs écologiques nationaux. Les écologistes critiquent également l'opacité des négociations menées autour de ce projet industriel et le manque de garanties apportées quant à son impact environnemental réel. Cette prise de position relance les débats publics et politiques sur l'opportunité d'accueillir des infrastructures numériques aussi énergivores sur le territoire luxembourgeois.",
+     "why": "Ce projet soulève un débat majeur entre attractivité économique technologique et contraintes de transition écologique au Luxembourg.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWWZEQWFkRlF1ZGtHV2lKYmRGWnBnVExVWDBlandZb3lXM001YWh1WFJwOU5JU2lncFAtb0NQMUZCTHFDdWdyc2g4Z3g0Q2ZIWHQtLTBFN0pkVmpCeWJqMTh0WVB5QVRkemVNaGJzNGRKZTFLNFdMWDFvTGMzLXpwUHRqS2xERjR6dEV3OHVPakRGakRXV1dWQk1nMlpTN0JsRHRLUV96SU95QmhNTjNtQmF6OVFIZVItcllEVDRZcEFWV3RRdnU3dUZyRnB1UVV2X1FJaHoxRjJJUQ?oc=5",
+     "headline": "France takes first step to develop long-range missile in bid to close Europe's strike gap",
+     "headlineEn": "La France lance le développement d'un missile à longue portée pour combler le déficit de frappe européen",
+     "summary": "France has taken its initial step toward developing a new long-range strike missile intended to bolster European defense capabilities and narrow the continent's strategic gap. The initiative comes amid heightened security concerns in Europe and a growing consensus among allied nations on the necessity of enhancing sovereign military deterrents. French defense authorities emphasized that establishing independent deep-strike capabilities is vital for European strategic autonomy in an increasingly unstable global environment. The project is expected to involve close collaboration with European industrial partners to ensure joint operational effectiveness across allied armed forces.",
+     "why": "Cette initiative marque un tournant dans l'effort européen d'autonomie stratégique et de renforcement des capacités militaires continentales.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX0hrcFR1WjBQZlZOQzk5bVJ4aEFFZlVCMVNidklIdHVlSnRnUFlxVURxMmNjOTlHN0k1TkRvd3BJQ2RmVmpyRnFWelhNdFN0Si1xR3puUkpVbi03VWpuTE9ERUc3TnZWZy16UzJ5NGQxeWFRcVhXZ0ZseW5kdGkzREZONm82UlNiQWdWY1hwSUtBcXF1aFg1bWZhSGl4QQ?oc=5",
+     "headline": "Italy vows to keep backing Ukraine despite coalition split",
+     "headlineEn": "L'Italie s'engage à maintenir son soutien à l'Ukraine malgré des divisions au sein de la coalition",
+     "summary": "The Italian government has reaffirmed its commitment to providing continued military and financial support to Ukraine, despite emerging political divisions within its ruling coalition. Italian officials stated that Rome's stance alongside Kyiv remains unchanged and aligns fully with commitments made to European and NATO partners. The statement aims to reassure international allies after key coalition members voiced differing perspectives regarding the scope and duration of future aid packages. Government leadership underscored that maintaining European unity in supporting Ukrainian sovereignty is essential for preserving long-term stability across the continent.",
+     "why": "La solidarité européenne envers l'Ukraine fait face à des tensions politiques internes au sein d'un pays majeur du sud de l'Europe.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/09/stephane-sejourne-vice-president-de-la-commission-face-aux-menaces-commerciales-l-union-europeenne-veut-pouvoir-parler-le-langage-de-la-force_6819797_3234.html",
+     "headline": "Stéphane Séjourné, vice-président de la Commission : « Face aux menaces commerciales, l’Union européenne veut pouvoir parler le langage de la force »",
+     "headlineEn": "Stéphane Séjourné, Commission Vice-President: \"In the face of commercial threats, the European Union wants to be able to speak the language of force\"",
+     "summary": "Le vice-président de la Commission européenne, Stéphane Séjourné, a présenté une série de nouvelles mesures visant à renforcer la défense commerciale de l'Union européenne face aux pressions internationales. Bruxelles souhaite se doter d'instruments juridiques et économiques plus réactifs pour répliquer aux pratiques commerciales déloyales et aux menaces de sanctions émanant de grandes puissances étrangères. Selon le commissaire, l'Europe doit désormais assumer un rapport de force assumé afin de protéger ses entreprises stratégiques et garantir une concurrence équitable. Ces propositions marquent un virage significatif dans la doctrine commerciale européenne, privilégiant une fermeté accrue sur les marchés mondiaux.",
+     "why": "L'UE durcit sa politique commerciale pour répondre au protectionnisme américain et chinois et défendre ses souverainetés industrielles.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
+     "headline": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+     "headlineEn": "La coalition menée par les Saoudiens et le gouvernement yéménite attaquent les Houthis après la frappe sur Riyad",
+     "summary": "The Saudi-led coalition and Yemeni government forces launched coordinated air strikes targeting Houthi positions across Yemen following Tuesday's missile attack on Riyadh. Airstrikes reportedly struck military sites in Sanaa, Taiz, and Saada as government forces intensified ground operations against the rebel group. Saudi defense officials stated that the counteroffensive aims to neutralize Houthi launch capabilities and protect regional infrastructure from further aerial bombardments. The sharp escalation in military actions threatens to disrupt ongoing international diplomatic efforts aimed at establishing a durable truce in the region.",
+     "why": "Cette riposte militaire d'envergure marque une escalade majeure dans le conflit au Yémen et la sécurité de la péninsule Arabique.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
+     "headline": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+     "headlineEn": "Un PDG chinois travaillant pour Megaspeed a détourné des puces IA Nvidia vers la Chine, selon une inculpation américaine",
+     "summary": "A United States federal indictment alleges that a Chinese executive acting on behalf of Singapore-based Megaspeed conspired to illegally divert advanced Nvidia artificial intelligence chips to China. Prosecutors state that the businessman bypassed export controls by routing restricted high-performance servers through third-party intermediaries to evade federal monitoring. The case underscores growing American scrutiny over global supply chains and tech enforcement aimed at preventing sensitive semiconductor technology from reaching Chinese state-linked entities. Megaspeed has publicly denied authorizing the executive to engage in unauthorized chip transactions on its behalf.",
+     "why": "Cette affaire illustre l'intensification de la guerre technologique et le contrôle strict des puces d'intelligence artificielle entre Washington et Pékin.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "NPR",
+     "lang": "en",
+     "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
+     "headline": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
+     "headlineEn": "« Nous sommes en marge de la société », déclare un expulsé alors que la Cour suprême américaine examine la politique de Trump",
+     "summary": "The United States Supreme Court has begun hearing oral arguments regarding the legality of the Trump administration's policy of deporting asylum seekers to third countries. Human rights organizations and legal advocates argue that sending migrants to nations where they lack family ties or legal status exposes them to severe violence and economic hardship. The White House maintains that executive authorities hold broad discretion to execute immigration removals without judicial oversight in order to secure national borders. The ruling will determine whether thousands of foreign nationals can be lawfully transferred to intermediate destination states.",
+     "why": "La décision de la Cour suprême façonnera le cadre juridique des politiques d'expulsion des États-Unis et le droit d'asile international.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGp3N012UWFNaUJLbGgzaEpHeWV1MUM0Uk9DbUdSN1hNQWhFdHRsaExmQkpCZjUzLTdhQ3NtQi1aNUxtRUFYVUloUW5ndjNSY25QdmU0R2h1YkV5OXJ1QS1yQUR5TGhEdldtODNfamZ5RnFqMHFzaEtYWFpuUFQyWDRWZ2Q2ZHVjbEFEZVRPRTJFRC1QNDRR?oc=5",
+     "headline": "EXCLUSIVE: Inside the hunger zone in South Sudan as famine looms",
+     "headlineEn": "EXCLUSIF : Au cœur de la zone de famine au Soudan du Sud alors que la catastrophe menace",
+     "summary": "A severe famine risk is confronting remote regions of South Sudan as prolonged conflict, extreme weather events, and severe humanitarian funding shortages converge. Field reports indicate that thousands of families in rural communities face acute food insecurity, with basic food supplies nearly exhausted and local agricultural production severely disrupted. International aid agencies warn that without immediate emergency interventions, mortality rates among vulnerable populations, particularly young children, will escalate rapidly in the coming months. Humanitarian coordinators are appealing to international donors to mobilize emergency relief operations to prevent widespread starvation.",
+     "why": "La crise alimentaire au Soudan du Sud menace d'emporter des milliers de vies en l'absence de secours internationaux urgents.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Foreign Affairs",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jNTRzcXV5QWxSQUJhaHVKa2U3QjdiVU9Dd1JvWlZ1WEJFLWpKSUZGa081cHNOMGtVaEwtU1NEN05pekNGZnRHR3RMS0NOQXZ2RmxGN1hITEZBR2poLURyWE9OQjdXZ3otb05sY0JR?oc=5",
+     "headline": "China’s Hidden Cyber Risk",
+     "headlineEn": "Le risque cybernétique caché de la Chine",
+     "summary": "An analytical assessment published by Foreign Affairs examines the systemic vulnerabilities within China's critical digital infrastructure and state-backed cyber operations. The study highlights how rapid technological integration without proportional security oversight has exposed Chinese industrial systems to domestic operational failures and foreign cyber threats. While Western defense strategy primarily focuses on Beijing's offensive cyber capabilities, internal architectural weaknesses present a distinct risk of cascading disruption to global supply networks. Managing these unseen vulnerabilities will require international policymakers to re-evaluate how cyber interdependence influences geopolitical stability in East Asia and beyond.",
+     "why": "Cette analyse prospective éclaire la fragilité cybernétique interne de la Chine et ses implications pour la stabilité économique mondiale.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/09/stephane-sejourne-vice-president-de-la-commission-face-aux-menaces-commerciales-l-union-europeenne-veut-pouvoir-parler-le-langage-de-la-force_6819797_3234.html",
+     "headline": "Stéphane Séjourné, vice-président de la Commission : « Face aux menaces commerciales, l’Union européenne veut pouvoir parler le langage de la force »",
+     "headlineEn": "Stéphane Séjourné, Vice President of the Commission: \"In the face of commercial threats, the European Union wants to be able to speak the language of force\"",
+     "summary": "Le vice-président de la Commission européenne, Stéphane Séjourné, ainsi que le commissaire européen au commerce, Maros Sefcovic, ont présenté mercredi trois propositions législatives majeures destinées à armer l'Union européenne face aux pressions et menaces commerciales extérieures. Dans un entretien accordé au quotidien Le Monde, Stéphane Séjourné affirme que l'Europe doit sortir de sa naïveté stratégique et se doter d'outils de rétorsion rapides. Face aux politiques protectionnistes agressives engagées par Pékin et Washington, le dirigeant européen plaide fermement pour que Bruxelles apprenne enfin à parler le langage de la force afin de défendre efficacement ses entreprises et préserver son marché intérieur.",
+     "why": "Cette initiative marque un virage doctrinal majeur pour la Commission européenne, qui cherche à renforcer ses mécanismes de défense commerciale face aux tensions avec la Chine et les États-Unis.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/eu-hardliner-marco-chiesa-in-schweizer-regierung-gewählt/a-80177330?maca=de-rss-de-all-1119-rdf",
+     "headline": "EU-Hardliner Marco Chiesa in Schweizer Regierung gewählt",
+     "headlineEn": "EU hardliner Marco Chiesa elected to Swiss government",
+     "summary": "Die Schweiz steht vor einer personellen und politischen Veränderung in der Landesregierung: Der nationalkonservative Politiker Marco Chiesa von der SVP wurde in den Bundesrat gewählt und wird sein Amt Anfang 2027 antreten. Chiesa gilt als dezidierter EU-Hardliner und lehnt eine engere Anbindung der Schweiz an die Europäische Union konsequent ab. Seine Wahl könnte die Verhandlungen und Beziehungen zwischen Bern und Brüssel vor neue Herausforderungen stellen. Analysten erwarten, dass seine Präsenz im siebenköpfigen Regierungsgremium zu verstärkten politischen Spannungen führen wird, insbesondere bei der künftigen Ausgestaltung der bilateralen Verträge mit dem europäischen Binnenmarkt.",
+     "why": "L'élection d'un eurosceptique chevronné au gouvernement suisse pourrait compliquer durablement les négociations bilatérales avec l'Union européenne.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX0hrcFR1WjBQZlZOQzk5bVJ4aEFFZlVCMVNidklIdHVlSnRnUFlxVURxMmNjOTlHN0k1TkRvd3BJQ2RmVmpyRnFWelhNdFN0Si1xR3puUkpVbi03VWpuTE9ERUc3TnZWZy16UzJ5NGQxeWFRcVhXZ0ZseW5kdGkzREZONm82UlNiQWdWY1hwSUtBcXF1aFg1bWZhSGl4QQ?oc=5",
+     "headline": "Italy vows to keep backing Ukraine despite coalition split",
+     "headlineEn": "L'Italie promet de continuer à soutenir l'Ukraine malgré les divisions au sein de la coalition",
+     "summary": "The Italian government has reaffirmed its commitment to providing continued support to Ukraine despite growing internal political friction and divisions within its ruling coalition. Speaking amid debates over ongoing military and financial assistance to Kyiv, Italian officials emphasized that Rome’s alliance with Western partners remains solid. The statement comes as certain coalition partners express reservations about long-term defense spending and weapons deliveries to the war-torn nation. However, prime ministerial leadership insists that maintaining support for Ukrainian sovereignty remains a non-negotiable priority for Italy's foreign policy obligations within both NATO and the European Union frameworks.",
+     "why": "La fermeté de l'Italie garantit le maintien du consensus européen sur l'aide à l'Ukraine malgré les failles politiques internes.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "Euronews",
+     "lang": "en",
+     "url": "https://www.euronews.com/2026/12/09/putin-lets-little-known-moscow-firm-buy-ings-russian-subsidiary",
+     "headline": "Putin lets little-known Moscow firm buy ING's Russian subsidiary",
+     "headlineEn": "Poutine autorise une entreprise moscovite peu connue à racheter la filiale russe d'ING",
+     "summary": "Russian President Vladimir Putin has signed a decree allowing Global Development JSC, a little-known Moscow-based firm registered in 2024 with minimal capital, to acquire ING Bank's Russian subsidiary. The transaction was approved without requiring the usual regulatory clearances typically mandated for foreign financial assets. ING had previously terminated a prior deal with the same buyer in April after failing to obtain necessary regulatory authorizations. The Dutch financial group has not officially commented on this new presidential decree, which comes as Moscow continues to facilitate the transfer of Western corporate assets remaining in Russia to domestic buyers under simplified rules.",
+     "why": "Ce décret illustre la méthode du Kremlin pour redistribuer rapidement les actifs financiers occidentaux restés en Russie à des entités locales.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/vw-lockt-mit-hohen-abfindungen/a-80183268?maca=de-rss-de-all-1119-rdf",
+     "headline": "VW lockt mit hohen Abfindungen",
+     "headlineEn": "VW offers high severance packages to cut jobs",
+     "summary": "Der Autokonzern Volkswagen bietet seinen Beschäftigten hohe Abfindungen an, um den personellen Umbau im Zuge der Umstellung auf Elektromobilität zu beschleunigen. Die Transformation der deutschen Automobilindustrie führt zu einem spürbaren Abbau von Arbeitsplätzen, da die Fertigung von Elektromotoren deutlich weniger Personal erfordert als die Produktion herkömmlicher Verbrennungsmotoren. Mit den finanziellen Anreizen reagiert VW auf den anhaltenden Spardruck und die angespannte Lage auf den internationalen Märkten. Der Konzern versucht auf diese Weise, den notwendigen Stellenabbau ohne betriebsbedingte Kündigungen sozialverträglich zu gestalten und die Personalkosten nachhaltig zu senken.",
+     "why": "La transition vers l'électrique détruit des milliers d'emplois dans l'automobile allemande, poussant VW à des coupes budgétaires massives.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Financial Times",
+     "lang": "en",
+     "url": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
+     "headline": "US existing home sales hit 16-year low in sign of housing market stress",
+     "headlineEn": "Les ventes de logements anciens aux États-Unis atteignent leur plus bas niveau depuis 16 ans",
+     "summary": "Sales of existing homes in the United States fell in November to their lowest annual pace since 2010, highlighting persistent stress across the American housing market. The sharp drop in transactions for previously owned properties comes as high borrowing costs and elevated mortgage rates continue to price out prospective buyers. Despite strong underlying demand, elevated property prices and limited inventory have severely constrained market activity. Economists note that the slowdown in residential real estate reflects the broader impact of prolonged central bank monetary tightening, which has left many current homeowners reluctant to sell and list their properties.",
+     "why": "La crise de l'immobilier américain montre l'impact prolongé des taux d'intérêt élevés sur les ménages et la consommation.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "Euronews",
+     "lang": "en",
+     "url": "https://www.euronews.com/2026/12/09/faulty-switches-could-shut-down-engines-on-thousands-of-airbus-jets-investigators-warn",
+     "headline": "Faulty switches could shut down engines on thousands of Airbus jets, investigators warn",
+     "headlineEn": "Des interrupteurs défectueux pourraient couper les moteurs de milliers d'avions Airbus, avertissent les enquêteurs",
+     "summary": "Aviation safety investigators in New Zealand have issued an urgent warning following an incident where an Airbus jet experienced an unexpected engine shutdown during flight. The inquiry identified structural design weaknesses in an engine fire switch, which could cause engines to turn off without prior warning to pilots. Investigators are calling for comprehensive global inspections covering more than 13,000 Airbus aircraft worldwide to address the flaw. The findings highlight serious potential safety risks for airlines operating these widely used commercial jets, prompting regulatory authorities and international safety agencies to review operational guidelines for affected aircraft types.",
+     "why": "Une alerte de sécurité majeure sur la flotte mondiale d'Airbus impose des contrôles techniques d'urgence pour les compagnies aériennes.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+     "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
+     "headlineEn": "Anthropic tente d'empêcher l'IA Claude d'être utilisée pour pirater les systèmes de sécurité",
+     "summary": "Artificial intelligence developer Anthropic has introduced new technical measures to prevent its Claude AI model from being utilized to breach or crack digital security systems. The move comes as technology companies and cybersecurity experts issue heightened warnings regarding the potential misuse of advanced generative models in cyberattacks. Tech leaders have urged corporate organizations and public institutions to strengthen their defensive infrastructure against AI-driven threats. By implementing strict guardrails, Anthropic aims to restrict automated exploitation of software vulnerabilities, addressing growing international concern over how rapidly evolving artificial intelligence tools could compromise critical global network architecture.",
+     "why": "La crainte que l'IA ne serve à automatiser le cyberpiratage pousse les éditeurs à brider proactivement leurs modèles.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AFP",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lMFdVME9CNC1IOHZjbm1XTV9TWEcwNTNyM3RvdGN4SVNJNFY2THF2aXNHT0NaS0N5YzluNFpwbFYzd29mX0J3bXFoQQ?oc=5",
+     "headline": "Dismay as chaotic UN climate talks collapse without a deal",
+     "headlineEn": "Consternation alors que les négociations chaotiques du climat de l'ONU s’effondrent sans accord",
+     "summary": "International climate negotiations under the auspices of the United Nations have collapsed in disorder without producing a final agreement, causing widespread dismay among environmental diplomats and participating nations. The talks reached a stalemate after days of intense debate over funding mechanisms, emission reduction targets, and financial assistance for developing nations facing climate disasters. Delegates expressed deep disappointment as deep geopolitical divisions blocked progress on key treaty commitments. The failure of the summit highlights the growing difficulty of reaching international consensus on global environmental policy amidst competing economic priorities and shifting political alliances across major industrialized powers.",
+     "why": "L'échec des négociations climat de l'ONU illustre les blocages géopolitiques paralysants sur le financement de la transition écologique.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/sport/article/2026/12/09/le-footballeur-danois-christian-eriksen-victime-d-un-arret-cardiaque-en-plein-match-en-2021-annonce-sa-retraite_6819805_3242.html",
+     "headline": "Le footballeur danois Christian Eriksen, victime d’un arrêt cardiaque en plein match en 2021, annonce sa retraite",
+     "headlineEn": "Danish footballer Christian Eriksen, who suffered a cardiac arrest during a match in 2021, announces his retirement",
+     "summary": "Le milieu de terrain danois Christian Eriksen a annoncé sa décision de mettre un terme définitif à sa carrière professionnelle. Victime d'un arrêt cardiaque en plein match lors de l'Euro en 2021, le joueur avait réussi à revenir au plus haut niveau. Cependant, un nouveau malaise survenu en juin lors d'une rencontre amicale l'a convaincu d'arrêter. Eriksen a précisé qu'il s'agissait d'une décision mûrement réfléchie pour préserver sa santé.",
+     "why": "C'est la fin de carrière poignante d'une figure majeure du football européen après de graves alertes de santé.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AFP",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzREIzX2V0U2VvaDlYX1YyQUlvYmFWNzEtbDBtUUZTaDM0RlhqMjR2cnJyekhmU2NYUFFQVk1seGFrb2ZlVlNnMHczdw?oc=5",
+     "headline": "Springboks assistant Stick hit with two-game ban after Erasmus suspension",
+     "headlineEn": "L'entraîneur adjoint des Springboks Mzwandile Stick écope de deux matchs de suspension après celle d'Erasmus",
+     "summary": "South African rugby assistant coach Mzwandile Stick has received a two-game suspension from international disciplinary authorities. This sanction follows the recent suspension of head coach Rassie Erasmus, adding further administrative trouble to the Springboks' management team. Stick was penalized due to conduct violations during recent test matches. The South African Rugby Union has not yet confirmed whether it plans to lodge an official appeal against the disciplinary decision.",
+     "why": "L'encadrement des champions du monde sudafricains est sévèrement fragilisé par les sanctions disciplinaires successives de ses entraîneurs.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 27,
+  "of": 29,
+  "items": 248,
+  "skipped": [
+   "Euronews (FR): HTTP 406",
+   "RTL.lu (LB)"
+  ]
+ },
+ "words": 4187,
+ "readMin": 21,
+ "storyCount": 25
+}
