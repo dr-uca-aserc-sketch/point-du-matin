@@ -1,0 +1,408 @@
+{
+ "date": "2026-12-10",
+ "kind": "daily",
+ "heat": 0.85,
+ "oneThing": "Israel’s parliament is voting on a new coalition led by Gadi Eisenkot that could end Benjamin Netanyahu’s long tenure as prime minister.",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Transition politique en Israël",
+   "change": "Gadi Eisenkot conclut un accord avec un parti ultra-orthodoxe et présente son gouvernement devant la Knesset pour remplacer Benyamin Nétanyahou."
+  },
+  {
+   "n": "02",
+   "thread": "Première participation de l'AfD à la conférence des gouverneurs en Allemagne",
+   "change": "Ulrich Siegmund assiste à la réunion des ministres-présidents à Berlin et propose d'annuler les contrats audiovisuels publics en Saxe-Anhalt."
+  },
+  {
+   "n": "03",
+   "thread": "Conférence de presse annuelle de Vladimir Poutine",
+   "change": "Le président russe réaffirme sa volonté de continuer la guerre en Ukraine et met en avant l'arsenal nucléaire tactique de la Russie."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "International Desk",
+   "source": "AP News",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5",
+   "headline": "Israel will have a new prime minister if parliament backs Eisenkot’s government",
+   "headlineEn": "Israël aura un nouveau premier ministre si le parlement soutient le gouvernement d'Eisenkot",
+   "contested": "",
+   "why": "Un changement historique à la tête d'Israël pourrait mettre fin au mandat de Benyamin Nétanyahou.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "Israel’s parliament has convened for a historic confidence vote on a proposed government led by former military chief Gadi Eisenkot, signaling a potential conclusion to Benjamin Netanyahu’s long-standing reign. The crucial vote follows weeks of intensive coalition negotiation after Netanyahu lost his parliamentary majority. Eisenkot, who previously served as the head of the Israel Defense Forces, addressed the Knesset to present his vision for a unified national path forward. Supporters view the proposed administration as a necessary step to stabilize domestic politics, restore institutional integrity, and ease political division.",
+    "To assemble a viable coalition, Eisenkot successfully struck pivotal agreements across diverse political factions, including crucial backing from ultra-Orthodox parties and support from Arab lawmakers. This broad-based yet delicate alliance has sparked intense debate throughout the nation, drawing fierce criticism from right-wing opponents who organized demonstrations outside the parliament building in Jerusalem. Demonstrators expressed strong dissatisfaction with the inclusion of Arab parties, while Netanyahu defended his record vigorously in the chamber, warning that the incoming administration would embolden regional adversaries and compromise national security interests.",
+    "Eisenkot’s political rise reflects widespread public demand for strategic change following prolonged periods of political instability and conflict. During his address to lawmakers, the prime minister-designate emphasized his commitment to changing the nation’s strategic direction and implementing a comprehensive twenty-point framework supported by international partners. He stressed the importance of rebuilding diplomatic trust, strengthening security protocols, and managing domestic economic challenges. Observers note that maintaining stability within such a politically heterogeneous coalition will require continuous diplomacy and compromise among parties with fundamentally contrasting agendas.",
+    "The transition of power carries significant regional implications, particularly regarding ongoing security concerns and relations with neighboring Middle Eastern nations. Reactions in surrounding capitals have been cautious, with Lebanese commentators noting that structural foreign policy approaches toward border security are unlikely to undergo radical transformation immediately. Meanwhile, Palestinian leadership expressed potential readiness to engage with the new government provided it effectively curbs settler violence and respects international diplomatic frameworks. The international community is watching closely to see how the new leadership handles delicate regional relationships.",
+    "Netanyahu’s prospective departure marks a major turning point in modern Israeli political history, concluding a dominant era defined by hardline security policies and frequent electoral challenges. Over his career, Netanyahu reshaped the national political landscape, maintaining a firm grip on power through various coalition arrangements. His current opponents contend that a new cabinet is essential to heal political rifts and address systemic governance issues. However, loyalists maintain that his experienced leadership remains indispensable for navigating complex geopolitical threats, ensuring that political friction will persist long after the vote.",
+    "If the parliamentary vote confirms Eisenkot’s cabinet, the incoming prime minister will immediately face urgent domestic priorities, including economic stabilization and social cohesion. Managing relations between secular factions and ultra-Orthodox partners will test the government’s resilience from its very first days in office. Furthermore, navigating external diplomatic pressure while maintaining internal consensus will demand extraordinary leadership. As lawmakers cast their votes in Jerusalem, citizens across the country await the outcome of a decision that promises to redefine the political landscape of Israel for years to come."
+   ]
+  },
+  {
+   "desk": "Europe Desk",
+   "source": "DW",
+   "lang": "DE",
+   "paywalled": false,
+   "url": "https://www.dw.com/de/afd-in-sachsen-anhalt-wie-setzt-das-die-bundesregierung-unter-druck/a-80190186?maca=de-rss-de-all-1119-rdf",
+   "headline": "AfD in Sachsen-Anhalt: Wie setzt das die Bundesregierung unter Druck?",
+   "headlineEn": "AfD in Saxony-Anhalt: How is this placing pressure on the federal government?",
+   "contested": "",
+   "why": "L'arrivée de l'AfD au pouvoir régional perturbe l'échiquier politique allemand et menace le paysage médiatique public.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "Die politische Landschaft Deutschlands erlebt durch die Wahl von Ulrich Siegmund zum Ministerpräsidenten in Sachsen-Anhalt eine historische Erschütterung. Zum ersten Mal nimmt ein Vertreter der Alternative für Deutschland an der offiziellen Ministerpräsidentenkonferenz im Berliner Kanzleramt teil. Bundeskanzler Friedrich Merz versuchte nach den Beratungen, die Stimmung als weitgehend normal darzustellen, konnte jedoch die spürbare Anspannung unter den Regierungschefs der Länder nicht verbergen. Der Einzug der rechtsextremen Partei in eine Landesregierung setzt die Bundeskoalition in Berlin unter gewaltigen politischen Druck und verändert die Kooperationsdynamik.",
+    "Kaum an der Macht, hat die neue Landesregierung in Magdeburg bereits erste drastische Maßnahmen eingeleitet, die bundesweit für Entsetzen sorgen. Die AfD-Fraktion reichte umgehend einen Antrag zur Kündigung der Rundfunkstaatsverträge im Landtag ein, um den öffentlich-rechtlichen Rundfunk in der Region gezielt zu schwächen. Journalistenverbände und politische Gegner kritisieren diesen Schritt scharf als direkten Angriff auf die Pressefreiheit und die demokratische Informationskultur. Die Entwicklung zeigt deutlich, dass die Partei gewillt ist, ihre zentralen Wahlversprechen ohne Zögern umzusetzen und die etablierten Strukturen grundlegend zu verändern.",
+    "Die Teilnahme Siegmunds an den Beratungen in Berlin löste auch innerhalb der etablierten Parteien heftige Diskussionen aus. Beobachter bemerkten, dass sich der neue Ministerpräsident im vertraulichen Rahmen der Konferenz weitgehend zurückhielt, während er die öffentlichen Auftritte im Vorfeld geschickt als politische Bühne nutzte. Besonders das auffällig vertraute Auftreten zwischen Siegmund und einzelnen konservativen Politikern sorgte bei den Sozialdemokraten für erhebliche Unruhe. Die Debatte darüber, wie demokratische Parteien auf Landesebene mit der Vertretung der AfD umgehen sollten, erreicht damit eine völlig neue Eskalationsstufe.",
+    "Neben den medienpolitischen Vorstößen steht Sachsen-Anhalt auch vor unmittelbaren finanziellen Herausforderungen, da das Finanzministerium bereits eine Haushaltsperre verhängen musste. Dieser wirtschaftliche Schritt unterstreicht die schwierigen Rahmenbedingungen, unter denen die neue Landesregierung ihre Arbeit aufnimmt. Gleichzeitig beobachten die übrigen Bundesländer aufmerksam, wie sich die Zusammenarbeit im Bundesrat gestalten wird. Die Vertretung des Landes durch eine AfD-geführte Regierung könnte Entscheidungsverfahren auf Bundesebene erheblich erschweren und zu Blockaden bei wichtigen gesetzlichen Initiativen führen, was die politische Handlungsfähigkeit des Gesamtstaates beeinträchtigen könnte.",
+    "Menschenrechtsorganisationen wie das Deutsche Institut für Menschenrechte äußern zudem wachsende Besorgnis über die künftige Entwicklung von Bürgerrechten und Asylpolitik in Deutschland. Die politischen Veränderungen in Sachsen-Anhalt verstärken die Befürchtungen, dass grundlegende Freiheitsrechte unter den Druck einer verschärften Rhetorik geraten könnten. Die Bundesregierung sieht sich gefordert, klare Grenzen aufzuzeigen und gleichzeitig die Handlungsfähigkeit des Rechtsstaates zu demonstrieren. Die Verflechtung von Landes- und Bundespolitik wird durch diesen Präzedenzfall nachhaltig verändert, wobei die demokratischen Institutionen vor eine Belastungsprobe gestellt werden.",
+    "Die Vorgänge in Magdeburg und Berlin zeigen eindringlich, dass der politische Diskurs in Deutschland vor einem tiefgreifenden Wandel steht. Während die Unterstützer der AfD den Regierungsantritt als späten Erfolg feiern, betrachten viele Bürger und politische Analysten die Entwicklung mit großer Sorge um den gesellschaftlichen Zusammenhalt. Der Umgang mit der neuen Machtkonstellation wird die kommenden Monate entscheidend prägen und die Widerstandsfähigkeit der demokratischen Ordnung auf die Probe stellen. Deutschland steht somit vor einer Phase anhaltender politischer Orientierungssuche und intensiver gesellschaftlicher Auseinandersetzungen."
+   ]
+  },
+  {
+   "desk": "International Desk",
+   "source": "France 24",
+   "lang": "FR",
+   "paywalled": false,
+   "url": "https://www.france24.com/fr/info-en-continu/20261210-a-peine-au-pouvoir-l-afd-entame-la-proc%C3%A9dure-pour-rompre-avec-l-audiovisuel-public-en-saxe-anhalt",
+   "headline": "5 ans de guerre, quel cap pour Poutine ?",
+   "headlineEn": "5 years of war, what direction for Putin?",
+   "contested": "",
+   "why": "La grande conférence annuelle de Vladimir Poutine confirme la volonté de Moscou d'installer le conflit ukrainien dans la durée.",
+   "stat": "3,7 %",
+   "statLabel": "taux d'inflation annuel enregistré aux États-Unis",
+   "chart": null,
+   "paras": [
+    "Lors de sa grande conférence de presse annuelle télévisée, le président russe Vladimir Poutine a affiché une fermeté inébranlable concernant la suite des opérations militaires en Ukraine. Face aux questions des citoyens et des journalistes, le chef du Kremlin a réaffirmé que la conquête des territoires de l'est de l'Ukraine restait inévitable selon lui. Refusant catégoriquement de fixer un calendrier précis pour la fin des hostilités, le dirigeant russe a une nouvelle fois blâmé les pays européens, les désignant comme le principal obstacle à l'établissement d'une paix durable dans la région.",
+    "Au-delà des discours sur le front ukrainien, le président russe a vivement brandi la puissance nucléaire de son pays pour adresser un avertissement clair aux membres de l'Alliance atlantique. Poutine a affirmé que la Russie possédait un arsenal nucléaire tactique nettement supérieur à celui de l'OTAN, tentant ainsi d'installer un rapport de force favorable. En parallèle, Moscou poursuit le renforcement massif de ses capacités militaires dans l'enclave stratégique de Kaliningrad, une initiative qui suscite de vives inquiétudes chez les voisins baltes et polonais ainsi qu'à Kiev.",
+    "Face à ces déclarations belliqueuses, les autorités ukrainiennes ont rapidement réagi en dénonçant la stratégie de désinformation orchestrée par le commandement militaire russe. Le président Volodymyr Zelensky a averti la communauté internationale de la présence de plus de quarante mille soldats russes déployés à Kaliningrad, établissant un parallèle inquiétant avec les manœuvres observées avant l'invasion de la Crimée. Kiev affirme que les rapports transmis à Poutine sont largement embellis par ses généraux pour masquer les difficultés réelles rencontrées par les troupes d'invasion sur le terrain.",
+    "Sur le plan économique, la prolongation du conflit commence à peser lourdement sur les finances et l'industrie russes, malgré les discours rassurants diffusés par le pouvoir. De nombreuses villes industrielles subissent les contrecoups de la guerre, tandis que les dépenses militaires absorbent une part croissante du budget national. Plusieurs analystes soulignent que le Kremlin manque désormais d'options économiques durables pour soutenir l'effort de guerre sur le long terme, ce qui contraint le régime à s'appuyer sur une rhétorique nationaliste de plus en plus agressive.",
+    "Dans son intervention, Poutine s'est également appliqué à instrumentaliser de prétendus propos tenus par des dirigeants européens afin de nourrir le ressentiment de la population russe contre l'Occident. En affirmant que les Européens considèrent les Russes comme des citoyens de seconde zone, le Kremlin cherche à consolider l'unité nationale autour de son chef. Cette mise en scène médiatique vise à convaincre l'opinion publique locale que la poursuite de l'effort militaire est la seule option possible face à une hostilité extérieure supposée.",
+    "Cette démonstration de force médiatique intervient à un moment charnière où la diplomatie internationale cherche désespérément une voie de sortie au conflit. Alors que la guerre approche de sa cinquième année, la position intransigeante de Moscou confirme la perspective d'un affrontement prolongé en Europe de l'Est. Les alliés de l'Ukraine doivent désormais adapter leur stratégie face à un pouvoir russe résolu à maintenir la pression militaire et géopolitique, tout en continuant d'agiter la menace nucléaire pour dissuader toute intervention occidentale plus directe."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "RTL.lu / Luxemburger Wort",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWFhHYjNCeldxUnpRWDhkcUJ4Y0dUbEI4R1FBb0xLSTRGaFFiNzdsUkU0VWV2WW1DZkFZclZidjNjQ3Q1RlpHX0FzREd3U2xUMElHRDBwaVBEZnlLd2RXdVV2d2l1d1ZIQklDTnJjMmRtZElJYWxFdE9fdTJLLTByN0tkOXdhWThsdVFLU3BudjVnQmRUbllYdUVsM0lUOGJmLUEweW5tWUxJZXlSSjdvb0k0dUlORXdWYWIyTlQzQTNOVU9O?oc=5",
+     "headline": "Malgré l'accord avec la CNS: L’AMMD s'engage sur la voie judiciaire dans le litige sur une nouvelle convention",
+     "headlineEn": "Despite agreement with CNS, AMMD takes legal action over new convention",
+     "summary": "Malgré la récente conclusion d'un accord entre la Caisse nationale de santé et l'Association des médecins et médecins-dentistes, le litige conventionnel prend un tournant judiciaire. L'AMMD a en effet confirmé son intention de poursuivre les démarches légales entamées contre le cadre d'application de la nouvelle convention. Cette initiative s'inscrit dans un contexte où la revalorisation des tarifs médicaux devait pourtant entrer en vigueur prochainement pour l'ensemble de la profession. Les praticiens entendent faire clarifier définitivement plusieurs points juridiques contestés avant d'entériner pleinement les nouvelles règles de tarification.",
+     "why": "Ce bras de fer juridique menace de retarder la mise en œuvre de la nouvelle grille tarifaire pour la prise en charge des soins médicaux.",
+     "paywalled": false,
+     "contested": "RTL.lu met l'accent sur les démarches judiciaires poursuivies par l'AMMD malgré l'accord, tandis que le Luxemburger Wort insiste sur la revalorisation à venir des tarifs médicaux conclue avec la CNS.",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR3N5bTJUendTUTk1R1lQRk5weFNoZzVDYUZYdG9aNlh1VVZtNTdFVG96X2VFUGdPa2dteDFSU1p1TVFIblE5TFhoVm9hQjRzNUxUVXVOcVRIM2hzQ1VnOUFGZGFfNHVZS1k2b1hoSF9sZFNQeXYxbnRNcnNyOUl3Z0FPd2pHdFkyNTdwQWQyX3JlLUZ6Y2VsSFNCTnBJMFBjbGJYek44V2EyTmlKVHdDaGI4eUFrSVhabEFzT2F4Wnl5UQ?oc=5",
+     "headline": "Streit um Belgien-Vignette: Deutschland bittet um Ausnahme für Grenzpendler",
+     "headlineEn": "Dispute over Belgian vignette: Germany requests exemption for cross-border commuters",
+     "summary": "Im Streit um die geplante Einführung einer belgischen Mautvignette schaltet sich die deutsche Bundesregierung direkt ein und fordert gezielte Sonderregelungen für den grenzüberschreitenden Verkehr. Berlin hat offiziell bei den belgischen Behörden um eine Ausnahme für Auspendler gebeten, die täglich die Grenze zum Arbeiten überqueren. Es besteht die Sorge, dass die zusätzliche Abgabe eine erhebliche finanzielle Mehrbelastung für die Betroffenen bedeutet und den regionalen Arbeitsmarkt beeinträchtigt. Während Belgien vorerst an den Entwürfen festhält, dringt die Politik auf eine einvernehmliche Lösung im Sinne der europäischen Freizügigkeit.",
+     "why": "Les trajets quotidiens de milliers de frontaliers traversant la Belgique pourraient être directement impactés par cette nouvelle taxe routière.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTlFhWUh3OVRxVjVNYjctRkZ2NWcwRlR6NjU1NnBZbVdNUnl5SnFnazQtTjRybWRvamVLeFlvcTdUYUtRaFhnS21fRTVncUNPUldkb3JnREFubWZEZjhVUk94RUdEaTNRb1BsS1lTVjhwSHZiWGdTQU83X3JNQjg0VzBZSlI1elBlNVBGWlRjWFItSWpVa1o4VzctQmh6UVdOUVZlaXBtYUJaODQzVVlmNGtOQ1BUUQ?oc=5",
+     "headline": "Die Regierung redet an den KI-Sorgen der Bevölkerung vorbei",
+     "headlineEn": "Government talks past public's concerns on AI",
+     "summary": "Die luxemburgische Regierung sieht sich mit Kritik bezüglich ihrer Strategie zur künstlichen Intelligenz konfrontiert. Kritiker werfen den Verantwortlichen vor, die konkreten Ängste der Bürger vor Arbeitsplatzverlusten und Kontrollverlust zu ignorieren. Während die Politik vor allem die wirtschaftlichen Chancen und technologische Innovation betont, bleiben ethische Fragen sowie der Schutz der Privatsphäre in den offiziellen Stellungnahmen weitgehend ausgespart. Bürgerinitiativen und Experten fordern daher eine transparentere Debatte sowie verbindliche Schutzmaßnahmen für Beschäftigte. Die Kluft zwischen staatlichem Optimismus und den Vorbehalten in der Gesellschaft vergrößert sich dadurch zusehends.",
+     "why": "Le manque de prise en compte des craintes citoyennes face à l'IA risque d'affaiblir la confiance dans les politiques publiques de transition numérique.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSVJiLWUxblhJXy1wNHJ4SG9RYkZ4ZjllLW45QS1CQnRjeG1FZHNiRy1YRE0tT0U2b0dWLXVEck1XNkRpMFo4b3hXTkk5djFoX2w4b29FWDNQUDFfb2JnSTZXSWhBMllBbFh4RlhKMExlQkF3dm5WYnA3dHlRTzlfazFoZ09JQXEtQV9NLS1hMmJMc3FaVkhNLQ?oc=5",
+     "headline": "EU delays budget talks until January after Spain says it can’t approve a deal",
+     "headlineEn": "L'UE reporte les discussions budgétaires à janvier après le refus de l'Espagne",
+     "summary": "The European Union has postponed its high-stakes budget negotiations until January after Spain announced it was unable to sign off on a compromise agreement. Spanish Prime Minister Pedro Sánchez stated that political developments following recent electoral setbacks prevented his government from approving the proposed financial framework. The unexpected impasse forces EU leaders to suspend decisions on key spending priorities and financial assistance packages, including funding designated for Ukraine. European officials must now attempt to rebuild consensus early next year to avoid prolonged fiscal uncertainty across the bloc.",
+     "why": "Ce blocage budgétaire suspend temporairement les décisions d'aide financière de l'UE, notamment l'assistance à l'Ukraine.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Euronews",
+     "lang": "en",
+     "url": "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo",
+     "headline": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
+     "headlineEn": "La Sud-Africaine Navi Pillay reçoit le prix Nobel de la paix 2026 à Oslo",
+     "summary": "South African jurist Navi Pillay officially received the 2026 Nobel Peace Prize during a ceremony at Oslo City Hall. The former United Nations High Commissioner for Human Rights was honored for her lifelong commitment to international law and the protection of fundamental human rights. In her acceptance speech, Pillay sharply criticized global powers, warning against attempts to undermine international tribunals and grant immunity to political leaders accused of war crimes. She emphasized that international justice remains essential for securing lasting peace across global conflict zones.",
+     "why": "La remise de ce prix braque les projecteurs sur la défense des institutions judiciaires internationales face aux pressions politiques des grandes puissances.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Süddeutsche Zeitung",
+     "lang": "de",
+     "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-selenskij-kaliningrad-russland-li.3585810",
+     "headline": "Krieg in der Ukraine: 40 000 Soldaten in Kaliningrad: Selenskij warnt vor Plänen Russlands",
+     "headlineEn": "War in Ukraine: 40,000 soldiers in Kaliningrad: Zelensky warns of Russian plans",
+     "summary": "Der ukrainische Präsident Wolodymyr Selenskyj hat eindringlich vor einer massiven militärischen Aufrüstung Russlands in der Strategie-Exklave Kaliningrad gewarnt. Unter Berufung auf vertrauliche Geheimdienstberichte erklärte er, dass Moskau etwa 40.000 Soldaten in dem direkt an Polen und Litauen grenzenden Gebiet zusammenziehe. Selenskyj verglich diese Truppenbewegungen ausdrücklich mit den russischen Manövern auf der Halbinsel Krim vor dem Großangriff des Jahres 2022. Die anhaltende Verstärkung der Streitkräfte nahe den Grenzen von NATO- und EU-Mitgliedstaaten erhöht die Sicherheitsrisiken in der baltischen Region erneut drastisch.",
+     "why": "Une militarisation accrue de Kaliningrad renforce le risque de confrontation directe aux frontières orientales de l'OTAN et de l'UE.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/10/residents-of-saddam-husseins-birthplace-return-home-after-long-iraq-exile?traffic_source=rss",
+     "headline": "Residents of Saddam Hussein’s birthplace return home after long Iraq exile",
+     "headlineEn": "Les habitants du village natal de Saddam Hussein rentrent chez eux après un long exil",
+     "summary": "Displaced residents from Al-Awja, the birthplace of former dictator Saddam Hussein, have begun returning to their homes after years of internal exile in Iraq. This movement forms part of a national plan aimed at resolving the country's long-standing internally displaced persons crisis by next year. Many families had been prevented from returning due to severe security concerns and destroyed local infrastructure following past conflicts. Iraqi authorities have promised to restore essential services and support local reconciliation to ensure permanent resettlement for the returning population.",
+     "why": "Le retour des déplacés internes constitue une étape clé pour la stabilisation politique et sociale de l'Irak post-conflit.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC News",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+     "headline": "Canada has been quietly building its first ever foreign spy service, Carney says",
+     "headlineEn": "Le Canada prépare en secret la création de son tout premier service d'espionnage extérieur",
+     "summary": "Canadian Prime Minister Mark Carney revealed that Canada has been quietly establishing its first-ever foreign intelligence agency to collect information overseas. Canada was previously the only G7 nation lacking a dedicated foreign spy service, relying heavily on intelligence shared by allies such as the United States and the United Kingdom. Carney emphasized that building independent overseas intelligence capabilities is essential for protecting national economic and diplomatic interests amid shifting global geopolitics. The new agency will focus on gathering strategic intelligence to help the country navigate increasingly complex international relations independently.",
+     "why": "Cette initiative marque un virage stratégique majeur pour Ottawa, cherchant à réduire sa dépendance envers le renseignement américain.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+     "headline": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
+     "headlineEn": "La Réserve fédérale augmente son taux directeur malgré les pressions de Donald Trump",
+     "summary": "The U.S. Federal Reserve has raised its benchmark interest rate once again, signaling that further increases may be required to combat persistent inflation pressures. Recent economic data revealed that consumer price inflation remained lodged at uncomfortable levels, defying expectations of a rapid slowdown. The decision comes despite strong public criticism and political pressure from President Donald Trump, who has repeatedly called for rate cuts to boost economic growth. Central bank officials maintained that keeping interest rates higher for longer is necessary to bring inflation back toward their official target.",
+     "why": "La fermeté de la Fed face aux pressions politiques souligne sa détermination à juguler l'inflation américaine au risque de ralentir l'économie mondiale.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "en",
+     "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
+     "headline": "Colombia president says he was targeted by drone strike",
+     "headlineEn": "Le président colombien affirme avoir été visé par une attaque de drone",
+     "summary": "Colombian President Abelardo De La Espriella announced that he was targeted in a drone attack during an official visit to Pasto, describing the incident as a terrorist attack. Authorities confirmed that one person was killed and another injured in the strike. U.S. Secretary of State Marco Rubio expressed deep concern over the assassination attempt and offered security support. The attack underscores the escalating use of explosive weaponized drones by illegal armed groups in Colombia, moving conflict tactics from rural strongholds into urban centers and directly threatening government officials.",
+     "why": "L'emploi de drones armés par des groupes criminels en Colombie marque une escalade inquiétante des menaces pesant sur la stabilité politique régionale.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Foreign Affairs",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2bFFhRk1maFdUVXFLZFJiWFlUblMzV0NNVXJRS1pDeGJLQkt2ZDBpY0xHdmhVNkcwZzIxUlM5WGdUUS14VU5BLU5CUGZWWlNHdXl2czZGTE9pNkkxVC1DRjEzT0w0cmM3ek8xOC1MU25RRE9vQ2FSYzVQWFRldw?oc=5",
+     "headline": "America’s Vanishing Diplomats",
+     "headlineEn": "Le déclin de la diplomatie américaine",
+     "summary": "An analytical piece in Foreign Affairs examines the erosion of America's diplomatic corps and its implications for U.S. foreign policy in a multipolar world. The article highlights how chronic underfunding, political appointments, and institutional attrition have diminished the State Department's capacity to conduct effective bilateral and multilateral diplomacy. As international rivalries intensify, Washington relies increasingly on military power and economic sanctions rather than traditional diplomatic engagement. The authors argue that rebuilding professional diplomatic expertise is essential for navigating complex global crises and preserving foreign alliances in an era of heightened geopolitical instability.",
+     "why": "L'affaiblissement de l'appareil diplomatique américain limite la capacité de Washington à résoudre les crises mondiales par la voie négociée.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSVJiLWUxblhJXy1wNHJ4SG9RYkZ4ZjllLW45QS1CQnRjeG1FZHNiRy1YRE0tT0U2b0dWLXVEck1XNkRpMFo4b3hXTkk5djFoX2w4b29FWDNQUDFfb2JnSTZXSWhBMllBbFh4RlhKMExlQkF3dm5WYnA3dHlRTzlfazFoZ09JQXEtQV9NLS1hMmJMc3FaVkhNLQ?oc=5",
+     "headline": "EU delays budget talks until January after Spain says it can’t approve a deal",
+     "headlineEn": "L'UE reporte les négociations budgétaires à janvier après le refus de l'Espagne",
+     "summary": "The European Union has postponed its budget negotiations until January following Spain's declaration that it cannot approve a deal. Spanish Prime Minister Pedro Sánchez stated that political developments after recent election losses prevented his government from greenlighting the agreement. The decision effectively halted the summit's progress on key fiscal planning, including crucial funding allocations for Ukraine. European leaders were forced to wrap up the summit without consensus, rescheduling detailed talks for early next year once national political situations settle.",
+     "why": "Le blocage budgétaire européen reporte des décisions financières cruciales, notamment l'aide à l'Ukraine.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "en",
+     "url": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-rdf",
+     "headline": "EU reaches key agreement on digital euro",
+     "headlineEn": "L'UE parvient à un accord clé sur l'euro numérique",
+     "summary": "European Union negotiators have achieved a landmark agreement regarding the legal framework for a digital euro. Designed to complement physical cash rather than replace it, the digital currency aims to reduce Europe's heavy reliance on international payment processors such as Visa and Mastercard. The initiative seeks to strengthen European financial sovereignty and provide citizens with a secure, public payment alternative across the eurozone. EU institutions will now move forward with technical preparation and regulatory alignment to prepare for its potential rollout.",
+     "why": "Un euro numérique renforcerait l'indépendance financière de l'Europe face aux géants américains du paiement.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261210-l-union-europ%C3%A9enne-va-l%C3%A9gif%C3%A9rer-pour-mettre-fin-%C3%A0-l-%C3%A9levage-des-poules-en-cage",
+     "headline": "L'Union Européenne va légiférer pour mettre fin à l'élevage des poules en cage",
+     "headlineEn": "EU to legislate to end battery hen farming",
+     "summary": "La Commission européenne s'apprête à proposer une législation visant à interdire l'élevage des poules pondeuses en cage d'ici douze ans. Actuellement, environ un tiers des poules pondeuses de l'Union européenne vivent toujours en cage, bien que des disparités importantes subsistent entre les États membres. Cette initiative fait suite à une décision de la Cour de justice de l'Union européenne, saisie par une ONG après le succès d'une pétition citoyenne réunissant près d'un million de signatures. Cette transition obligatoire imposera de profonds changements structurels aux exploitations avicoles européennes.",
+     "why": "Cette législation européenne imposera une transformation majeure des normes du secteur agricole et du bien-être animal.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+     "headline": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
+     "headlineEn": "La Réserve fédérale relève son taux directeur et signale d'autres hausses malgré les pressions de Trump",
+     "summary": "The Federal Reserve raised its benchmark interest rate and indicated that additional rate increases remain likely as US inflation stayed persistently high at 3.7% in November. Central bank officials acted despite mounting political pressure from President Donald Trump to lower borrowing costs. Financial markets reacted sharply to the announcement, with stock indices declining while the US dollar rallied to a multi-month high. Economists note that sticky core consumer prices and persistent services inflation continue to complicate the Fed's efforts to steer the American economy toward a soft landing.",
+     "why": "La décision de la Fed maintient des coûts d'emprunt élevés à l'échelle mondiale et renforce le dollar américain.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFAtLVpqOTY0OVpYTnRVQVQtaTNxbDZZNmpULUpSZzBZdW5wOWlhenJvYlBfWnI3cUVGdzBFbGpOU3MtNG5GSG4yRHJfLTEyNjN6QWRsMzBwTlY5MlVSNDNkODdVMTRsYkxmZFpybW9Fc0hLWjg0Y3dYazlGcWxPcnZzWGdFbWg5TjR3UEQwNUxFZw?oc=5",
+     "headline": "China passenger car exports soar nearly 43% in November as total vehicle exports surpass 10 million",
+     "headlineEn": "Les exportations chinoises de voitures particulières s'envolent de près de 43 % en novembre",
+     "summary": "Chinese passenger car exports surged by nearly 43% in November, pushing total vehicle exports past the landmark milestone of 10 million units for the year. This dramatic growth highlights China's expanding footprint in global automotive markets, driven by competitive pricing and a rapid rollout of electric and hybrid models. Overseas shipments continued to rise strongly despite tariffs imposed by foreign regulators and heightened trade tensions with Western trading partners. Industry analysts note that domestic manufacturers are aggressively pursuing international expansion to offset slowing demand and fierce competition within China.",
+     "why": "L'essor massif de l'automobile chinoise accentue la pression concurrentielle sur les constructeurs occidentaux.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-dangote-annonce-68-milliards-de-dollars-d-investissement-en-afrique-d-ici-2030",
+     "headline": "Dangote annonce 68 milliards de dollars d'investissement en Afrique d'ici 2030",
+     "headlineEn": "Dangote announces $68 billion investment in Africa by 2030",
+     "summary": "Le groupe industriel nigérian Dangote Industries a dévoilé un plan stratégique d'expansion prévoyant près de 68 milliards de dollars d'investissements sur le continent africain d'ici 2030. Il s'agit du montant le plus élevé jamais annoncé par une entreprise privée pour le développement économique du continent. Porté par le milliardaire Aliko Dangote, ce programme vise à consolider les capacités de production dans des secteurs clés tels que la transformation industrielle et les infrastructures. Cette initiative d'envergure inédite entend stimuler le commerce intra-africain et réduire la dépendance du continent vis-à-vis des importations extérieures.",
+     "why": "Cet investissement record pourrait accélérer l'industrialisation du continent africain et renforcer son autonomie économique.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "PBS News",
+     "lang": "en",
+     "url": "https://www.pbs.org/newshour/politics/jensen-huang-returns-to-capitol-hill-as-probes-deepen-into-ai-chip-sales",
+     "headline": "Jensen Huang returns to Capitol Hill as probes deepen into AI chip sales",
+     "headlineEn": "Jensen Huang retourne au Capitole alors que les enquêtes s'intensifient sur les puces d'IA",
+     "summary": "Nvidia Chief Executive Jensen Huang returned to Capitol Hill for a classified hearing before the House Intelligence Committee as US lawmakers intensify scrutiny into advanced artificial intelligence chip exports. This third congressional appearance follows intense public questioning regarding national security compliance, potential foreign diversion, and company governance. Huang expressed regret over past reporting errors while assuring committee members that Nvidia maintains strict oversight of its high-performance semiconductor supply chains. The ongoing congressional inquiries reflect growing geopolitical concerns in Washington over maintaining American technological leadership in artificial intelligence.",
+     "why": "Le contrôle des puces d'IA par le Congrès américain illustre la dimension stratégique et sécuritaire de la technologie.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Washington Post",
+     "lang": "en",
+     "url": "https://www.washingtonpost.com/world/2026/12/10/bepicolombo-mission-puts-probes-mercurys-orbit-after-8-year-journey/",
+     "headline": "After an 8-year journey, a pair of probes can now start unlocking Mercury’s mysteries",
+     "headlineEn": "Après 8 ans de voyage, deux sondes s'apprêtent à percer les mystères de Mercure",
+     "summary": "Following a complex eight-year interplanetary voyage, the joint European-Japanese BepiColombo mission has successfully guided twin spacecraft into orbit around Mercury. Scientists anticipate that the dual probes will deliver unprecedented data regarding the innermost planet's composition, magnetic field, and extreme surface environment. Navigating Mercury's intense gravitational pull and severe solar radiation required intricate flyby maneuvers around Earth, Venus, and Mercury itself. The scientific measurements obtained during this multi-year orbital phase are expected to offer fundamental insights into planetary formation and the early evolution of our solar system.",
+     "why": "Cette mission spatiale inédite permettra de mieux comprendre les origines et la formation des planètes de notre système.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "PBS News",
+     "lang": "en",
+     "url": "https://www.pbs.org/newshour/science/record-greening-worsening-ocean-acidification-heres-whats-in-the-2026-arctic-report-card",
+     "headline": "Record greening, worsening ocean acidification. Here's what's in the 2026 Arctic Report Card",
+     "headlineEn": "Végétation record et acidification des océans : le bilan du rapport 2026 sur l'Arctique",
+     "summary": "The 2026 Arctic Report Card highlights alarming environmental transformations as the polar region continues to warm at nearly three times the global average rate. Scientists documented record tundra greening alongside accelerating permafrost thaw and worsening ocean acidification, which severely threatens marine ecosystems. The rapid melting of sea ice and land-based glaciers contributes directly to rising global sea levels and disrupted weather patterns worldwide. Researchers emphasized that these dramatic environmental shifts carry profound long-term consequences for Indigenous northern communities, Arctic wildlife habitats, and the stability of the global climate system.",
+     "why": "Le réchauffement accelerated de l'Arctique perturbe l'équilibre climatique mondial et menace la biodiversité polaire.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "FAZ",
+     "lang": "de",
+     "url": "https://www.faz.net/aktuell/sport/mehr-sport/jawochir-sindarow-besiegt-gukesh-dommaraju-und-ist-schach-weltmeister-2026-201765098.html",
+     "headline": "Usbeke Sindarow ist zum ersten Mal Schach-Weltmeister",
+     "headlineEn": "Uzbek Sindarov becomes World Chess Champion for the first time",
+     "summary": "Der 21-jährige usbekische Großmeister Jawochir Sindarow hat sich im WM-Finale in Genf gegen den indischen Titelverteidiger Gukesh Dommaraju durchgesetzt und sich erstmals zum Schach-Weltmeister gekrönt. In dem historisch jüngsten Finalduell der Schachgeschichte legte Sindarow bereits an seinem Geburtstag den Grundstein für den Erfolg und entschied zwei Tage später das Match für sich. Dieser historische Triumph markiert den bisher größten sportlichen Erfolg in seiner Karriere.",
+     "why": "Ce titre mondial d'un joueur de 21 ans marque un renouvellement générationnel au sommet des échecs internationaux.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Repubblica",
+     "lang": "it",
+     "url": "https://www.repubblica.it/sport/calcio/nazionale/2026/12/10/news/italia_francia_mondiale_under_17_gol-425786072/",
+     "headline": "Italia in finale al Mondiale U17, Francia battuta 3-0",
+     "headlineEn": "Italy reaches U17 World Cup final, defeating France 3-0",
+     "summary": "La nazionale italiana Under 17 ha conquistato una storica qualificazione alla finale dei Mondiali di categoria battendo la Francia per 3-0 in semifinale. Gli azzurrini guidati dal commissario tecnico Franceschini hanno dominato la partita grazie alle reti di Croci e alla doppietta di Landi. Domenica l'Italia affronterà la Spagna nell'atto conclusivo del torneo, inseguendo il primo titolo mondiale giovanile della propria storia.",
+     "why": "Cette qualification historique pour la finale mondiale témoigne de la vitalité de la formation des jeunes footballeurs italiens.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 24,
+  "of": 29,
+  "items": 229,
+  "skipped": [
+   "Reuters (FR)",
+   "AFP (FR): HTTP 429",
+   "Euronews (FR): HTTP 406",
+   "WSJ (EN): HTTP 429",
+   "CFR (EN): HTTP 429"
+  ]
+ },
+ "words": 4093,
+ "readMin": 20,
+ "storyCount": 25
+}
