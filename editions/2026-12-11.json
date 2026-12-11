@@ -1,0 +1,405 @@
+{
+ "date": "2026-12-11",
+ "kind": "daily",
+ "heat": 0.85,
+ "oneThing": "Gadi Eisenkot was sworn in as Israel's prime minister, ending Benjamin Netanyahu's 19-year political era amid a major coalition shift.",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Transition politique en Israël",
+   "change": "Gadi Eisenkot a pris ses fonctions de Premier ministre après l'éviction de Benyamin Nétanyahou, annonçant un renforcement militaire et le retour des détentions administratives."
+  },
+  {
+   "n": "02",
+   "thread": "Guerre en Ukraine et diplomatie",
+   "change": "Donald Trump affirme que Vladimir Poutine a accepté deux trêves hivernales, alors que des frappes meurtrières et un attentat à la voiture piégée frappent l'Ukraine."
+  },
+  {
+   "n": "03",
+   "thread": "Situation politique en Allemagne",
+   "change": "En Saxe-Anhalt, le nouveau ministre-président AfD décrète un gel budgétaire, tandis que Lars Klingbeil renonce à la présidence du SPD."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "Proche-Orient",
+   "source": "AP News",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5",
+   "headline": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+   "headlineEn": "Gadi Eisenkot remporte le vote pour devenir premier ministre d'Israël, évinçant Benyamin Nétanyahou",
+   "contested": "",
+   "why": "L'éviction de Benyamin Nétanyahou et l'arrivée de Gadi Eisenkot redessinent la scène politique israélienne et ses relations avec Washington.",
+   "stat": "19",
+   "statLabel": "ans cumulés au pouvoir par Benjamin Netanyahu avant son éviction",
+   "chart": null,
+   "paras": [
+    "Israel entered a historic political transition following a narrow parliamentary vote that elevated former military chief Gadi Eisenkot to the position of prime minister. This pivotal vote successfully unseated Benjamin Netanyahu after almost two decades of cumulative leadership. The incoming leader quickly promised to initiate a new chapter for the nation while acknowledging the profound internal divisions currently straining Israeli political life. Eisenkot now heads a remarkably broad and heterogeneous coalition that brings together centrist factions, left-wing parties, Arab representatives, and religious elements. Establishing executive unity across this diverse alignment will present an immediate challenge.",
+    "On his very first day in power, Prime Minister Eisenkot convened key leaders and met directly with Netanyahu to manage the immediate administrative transition. The new defense leadership promptly announced plans to boost military readiness while reinstating critical security mechanisms, including administrative detentions targeting extremist settlers in the West Bank. This move signals a deliberate pivot from the policies enforced by the previous conservative cabinet. Eisenkot stressed that restoring domestic stability and rebuilding international trust are among his government's top priorities. However, political analysts emphasize that structural policy shifts will require substantial time and patience given the fragile parliamentary majority backing his platform.",
+    "International reaction to the leadership change was swift, with key world leaders extending formal congratulations to the new Israeli administration. United States President Donald Trump issued an official invitation to Eisenkot for a bilateral meeting at the White House in Washington. Both administrations expressed strong interest in repairing and reinforcing their historic strategic partnership, which had experienced notable friction during Netanyahu's final months in office. Diplomats view the upcoming bilateral talks as an opportunity to realign diplomatic strategy regarding regional security, the ongoing situation in Gaza, and long-term stabilization efforts across the broader Middle East region.",
+    "The departure of Netanyahu marks the end of an era defined by deeply conservative policies and controversial judicial reforms. The former prime minister, who dominated national politics for decades, firmly pledged to continue his political battle from the opposition benches. Netanyahu condemned the newly formed governing coalition, sharply criticizing the inclusion of Arab political parties and predicting that the heterogeneous alliance would soon collapse under internal policy disagreements. Observers expect an aggressive opposition campaign designed to exploit ideological fractures within Eisenkot’s coalition, particularly regarding defense policy, domestic tax structure, and territorial administration in the West Bank.",
+    "Rebuilding domestic unity remains an exceptionally difficult endeavor for the new administration as public sentiment across Israel stays deeply polarized. The coalition’s immediate agenda includes addressing ongoing economic strain, revising national budget allocations, and restoring public trust in democratic institutions following years of heated political polarization. Moreover, regional security developments demand continuous operational vigilance. Eisenkot’s extensive background as a former military general gives him significant credibility on defense matters, yet navigating complex diplomatic negotiations without alienating political partners will test his leadership capacity from the start. His ministers face pressure to show immediate operational results.",
+    "Financial markets and international partners are watching the political transition closely to assess its potential impact on regional economic stability. Following news of the leadership change and shifting regional expectations, global oil benchmarks registered noticeable declines. Analysts attribute this market reaction to renewed hopes for diplomatic engagement and reduced geopolitical tension. As Eisenkot assumes control of state operations, his government must balance urgent military requirements with delicate economic management. The coming weeks will demonstrate whether this broad coalition can maintain structural cohesion while navigating severe domestic pressures and intricate international diplomatic expectations."
+   ]
+  },
+  {
+   "desk": "Europe / Ukraine",
+   "source": "AP News",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZXhRZjd3U29KTHlxVnpLVXpTXzFwT1JhN1pDQlJjTmdLRWlKd1JKQnREaDZVWTNBN21mcHZBYUpreDdsYlVjeXp3RTNzeWZnMTZJVWtsZnBtS0haMWFrNE1paGNDTUsyc0lKVmRtVEU5TWE0bHM1a3JscHBlcUhKRk5HNHdqNHFtdXFZU3ZoLTdZUQ?oc=5",
+   "headline": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+   "headlineEn": "Trump affirme que Poutine a accepté deux trêves hivernales en Ukraine et un échange de prisonniers",
+   "contested": "Les bilans des récents bombardements et de l'attentat à Kiev varient légèrement selon les sources : l'AP et Le Monde font état de quatre militaires tués dans l'attentat à la voiture piégée à Kiev, tandis que la BBC évoque trois figures militaires mortes à Kiev et 25 personnes tuées dans une attaque contre un bus.",
+   "why": "L'annonce d'une trêve pour les fêtes intervient en pleine escalade des frappes russes et d'attentats ciblés à Kiev.",
+   "stat": "20",
+   "statLabel": "morts au moins dans l'attaque contre un bus en Ukraine",
+   "chart": null,
+   "paras": [
+    "United States President Donald Trump announced that Russian President Vladimir Putin has agreed to temporary holiday ceasefires in Ukraine alongside a comprehensive prisoner exchange. According to statement details shared by the American administration, the proposed pause in active fighting spans two separate periods surrounding the New Year and Orthodox Christmas holidays. Ukrainian President Volodymyr Zelensky confirmed his support for the temporary truce following direct telephone consultations with Washington. The agreement represents the first coordinated multi-day pause in combat operations in months, raising cautious international interest regarding potential diplomatic momentum for broader negotiations.",
+    "Despite the high-level announcement of holiday ceasefires, violence on the ground in Ukraine escalated sharply in the hours following the diplomatic calls. Russian military forces launched extensive missile strikes targeting several urban centers, including the strategic cities of Odesa, Dnipro, and Zaporizhzhia. A devastating aerial attack on a civilian bus in southeastern Ukraine resulted in heavy casualties, leaving at least twenty people dead and injuring dozens more. Firefighters and emergency responders battled severe blazes across multiple residential sectors and commercial districts as municipal authorities condemned the continued heavy bombardment of non-military infrastructure.",
+    "Simultaneously, an unprecedented car bomb explosion struck central Kyiv, destroying a military vehicle and killing senior Ukrainian defence personnel. Official reports confirmed the deaths of four military officers, including a prominent brigade general, in what local intelligence services described as a targeted Russian sabotage operation. Russian commentary characterized the explosion as a long-overdue response to previous Ukrainian operational strikes. The rare targeted assassination inside the heavily guarded national capital caused profound alarm among security officials and highlighted the persistent security vulnerabilities confronting urban centers even as diplomatic discussions progress at executive levels.",
+    "European diplomats and military analysts maintain a highly skeptical stance regarding the operational durability of the proposed holiday ceasefires. European Union envoys recently finalized a fresh round of economic and targeted sanctions against Moscow, explicitly barring Russian combatants and athletes from international engagements. Meanwhile, European leaders face internal friction over long-term funding commitments for Kyiv as multi-year budget negotiations encounter repeated political delays. Observers point out that previous localized truces were frequently undermined by artillery exchanges and tactical advances, leaving front-line military commanders uncertain about practical enforcement on the battlefield.",
+    "Former Ukrainian military leaders have issued urgent warnings to Western governments regarding the long-term defense posture of democratic nations. Senior military figures cautioned that European allies are failing to accelerate their industrial defense production rapidly enough to counter Russian military expansion. Intelligence reports shared by Kyiv indicate that Moscow is currently consolidating troop numbers and military hardware near sensitive border zones, including the Kaliningrad exclave situated between Poland and Lithuania. Defense experts emphasize that temporary combat pauses must not distract international partners from delivering essential defensive weapons and long-range air defense systems to Ukraine.",
+    "The convergence of diplomatic ceasefire announcements and escalating battlefield strikes underscores the complex reality of the ongoing war. While the agreement to exchange thousands of prisoners of war next week offers tangible relief to hundreds of affected families, the structural drivers of the conflict remain unresolved. Both military forces continue active operations along the extensive front lines in eastern Ukraine, where ground control remains fiercely contested. The upcoming holiday periods will serve as a crucial test of whether high-level diplomatic agreements can effectively translate into temporary operational stability."
+   ]
+  },
+  {
+   "desk": "Allemagne",
+   "source": "Süddeutsche Zeitung",
+   "lang": "DE",
+   "paywalled": true,
+   "url": "https://www.sueddeutsche.de/politik/ulrich-siegmund-sachsen-anhalt-afd-haushaltssperre-ministerpraesident-li.3594698",
+   "headline": "Sachsen-Anhalt: Siegmund trifft auf den Regierungsalltag",
+   "headlineEn": "Saxony-Anhalt: Siegmund faces the reality of governing",
+   "contested": "",
+   "why": "Le premier gouvernement dirigé par l'AfD en Saxe-Anhalt instaure un gel budgétaire et accentue la crise politique au sein du SPD.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "Nach seiner Wahl zum ersten AfD-Ministerpräsidenten in der Bundesrepublik Deutschland sieht sich Ulrich Siegmund in Sachsen-Anhalt mit den harten Realitäten des Regierungsalltags konfrontiert. Direkt nach den ersten Treffen mit den Regierungschefs der Länder und dem Bundeskanzler kehrte der neue Landeschef nach Magdeburg zurück. Als erste Amtshandlung verhängte sein Finanzminister Peter Kurth eine umfassende Haushaltssperre für das gesamte Bundesland. Gleichzeitig musste Siegmund bereits erste personelle Rückschläge hinnehmen, da eine geplante Staatssekretärin ihr Amt wegen einer privaten Unternehmensbeteiligung nicht antrat. Die Landesregierung kündigte daraufhin an, die Stelle vorerst komplett einzusparen.",
+    "Die politische Wende in Magdeburg löste umgehend erhebliche gesellschaftliche Proteste und heftige Reaktionen im gesamten Bundesgebiet aus. Auf dem Geschwister-Scholl-Platz vor der Ludwig-Maximilians-Universität in München versammelten sich deutlich mehr Demonstranten als ursprünglich angemeldet, um ein Zeichen gegen Rechtsextremismus zu setzen. Unter dem Motto einer leuchtenden Demokratie protestierten Tausende Bürger gegen den Machtantritt der rechtspopulistischen Partei in einer Landesregierung. Gleichzeitig entbrannte unter Historikern und Politologen eine debattenreiche Diskussion über die historische Einordnung dieser Wahl. Politische Experten diskutieren intensiv über das endgültige Scheitern der bisherigen Brandmauer-Strategie etablierter Parteien gegenüber der AfD.",
+    "Parallel zu den Ereignissen in Sachsen-Anhalt geriet die Sozialdemokratische Partei Deutschlands auf Bundesebene in schwere politische Turbulenzen. Parteichef Lars Klingbeil kündigte überraschend an, nicht mehr für den SPD-Parteivorsitz zu kandidieren. Klingbeil zog damit die Konsequenzen aus internen Machtkämpfen und dem Widerstand gegen seinen pragmatischen Reformkurs. Sein geplanter Kurs zur Neuausrichtung der Partei fand in den eigenen Reihen letztlich keine ausreichende Mehrheit. Der Rückzug hinterlässt eine personelle Lücke an der Parteispitze neben Manuela Schwesig, während der künftige inhaltliche Kurs der Regierungspartei vor den kommenden Herausforderungen völlig offenbleibt.",
+    "In Magdeburg treibt die neue Landesregierung unterdessen umstrittene Medien- und Medienpolitikvorhaben mit Nachdruck voran. Die AfD-Fraktion beantragte bereits die Kündigung der bestehenden Medienstaatsverträge, um den öffentlich-rechtlichen Rundfunk in Sachsen-Anhalt grundlegend umzustrukturieren. Dieser Schritt löste bei Rundfunkanstalten und Verfassungsrechtlern massive Bedenken hinsichtlich der Pressefreiheit und der rechtlichen Umsetzbarkeit aus. Juristen weisen darauf hin, dass ein einseitiger Austritt aus den Staatsverträgen mit komplizierten rechtlichen Hürden verbunden ist. Nichtsdestotrotz nutzt die neue Landesführung das Thema gezielt, um ihre politische Agenda gegenüber ihren Wählern zu demonstrieren.",
+    "Auch im Bereich der inneren Sicherheit sorgt die neue Führung in Magdeburg für erhebliche Spannungen. Der neu eingesetzte Innenminister Matthias Büttner forderte umgehend sämtliche Akten des Verfassungsschutzes an, die über die AfD geführt wurden. Dieser Vorgang stieß bei Oppositionsparteien und Rechtsstaatsexperten auf scharfe Kritik, da ein schwerwiegender Interessenskonflikt befürchtet wird. Kritiker werfen der Landesregierung vor, staatliche Institutionen zur eigenen politischen Schutz- und Informationsbeschaffung zu instrumentalisieren. Die Entwicklungen in Sachsen-Anhalt werden von den übrigen Bundesländern und der Bundesregierung mit größter Sorge verfolgt.",
+    "Die wirtschaftlichen Rahmenbedingungen erschweren den Handlungsspielraum der neuen Landesregierung zusätzlich. Während die deutsche Autoindustrie und der Industriesektor bundesweit unter massivem Stellenabbau und strukturellen Krisen leiden, schränken die verhängten Haushaltssperren geplante Investitionen in Sachsen-Anhalt stark ein. Siegmund muss viele seiner im Wahlkampf abgegebenen Versprechen vorerst auf unbestimmte Zeit verschieben. Der Konflikt zwischen den versprochenen Entlastungen und der finanziellen Realität zeigt die verfassungsrechtlichen und fiskalischen Grenzen der Landespolitik auf. Die kommenden Monate werden zeigen, wie stabil die AfD-geführte Regierung in der Praxis bleibt."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdjNaSGg3bnRoWVVvLXg2RERXN2ZMVGlDVnFBSGdjcFFQanRXaldvOElwMEk2Zm5Mc3czRE9LX3lNRE9KeVdhdWZXQTg1WkJBRnBOb3FFdWNpeV94VDR4akNiNXVmR3paY2hUdEdCYVRRNUJrWURVRE5LNENndjBtLWFSMkVDSU1kSlZwQlRHb1o3RVJSQ2EtNlctbjJxdXhUSG1VN1MwWlgyY0FCSHJzeFpPbw?oc=5",
+     "headline": "Luxemburg modernisiert seine digitale Mobilitätsplattform",
+     "headlineEn": "Luxembourg modernizes its digital mobility platform",
+     "summary": "Die luxemburgische Regierung treibt die Digitalisierung des öffentlichen Transports sowie der gesamten mobilen Verkehrsnetzwerke im Land weiter voran. Die bestehende digitale Mobilitätsplattform wird umfassend modernisiert, um Fahrgästen im gesamten Großherzogtum künftig präzisere Echtzeitdaten, optimierte Routenplanungen und einheitlichere Ticketoptionen auf einer zentralen Benutzeroberfläche anzubieten. Mit dieser verkehrspolitischen Initiative soll der Umstieg auf den öffentlichen Nahverkehr nachhaltig attraktiv gestaltet und die alltägliche Verkehrsbelastung auf den stark frequentierten Hauptachsen spürbar entlastet werden. Die technischen Anpassungen umfassen die umfassende Einbindung von Bus- und Bahnverbindungen für Tausende tägliche Pendler aus dem In- und Ausland.",
+     "why": "Cette modernisation vise à simplifier la mobilité multimodale des résidents et des frontaliers au Luxembourg.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON3luQWdSTWpJdWVXUTFydUc1b1o3U2JCZXpwLTR0RFFXNS03elp2em5DZzRjeC1DMFhZVXNRNTk0d0FUQWhwRmFrbEcyRm5SblZBbWF0aDBoZHRwSWQ1VVU5ZUNaUmlQYjZrRy1MS0t1RWZEbUctSENNXzg3d043S0M5Y3ZKdnhCMWFQYnVPRC1yaG41MnM3T1dGdUk5VzFGU3c?oc=5",
+     "headline": "Chaos, Gewalt, Rebellion: Hat die Unisec die Wende geschafft?",
+     "headlineEn": "Chaos, violence, rebellion: Has Unisec turned the corner?",
+     "summary": "Die geschlossene Erziehungseinrichtung Unisec in Dreiborn stand in der Vergangenheit aufgrund von gravierenden Sicherheitsmängeln, wiederholten Unruhen und Gewaltvorfällen regelmäßig im Blickpunkt der öffentlichen Debatte. Nach mehreren politischen Reformversuchen stellt sich nun die Frage, ob die eingeleiteten strukturellen Maßnahmen Wirkung zeigen und eine nachhaltige Beruhigung des Betriebs erreicht werden konnte. Experten und pädagogische Verantwortliche analysieren den aktuellen Stand der Betreuungsstandards sowie der Sicherheitskonzepte für die dort untergebrachten Jugendlichen. Die staatliche Einrichtung verfolgt das Ziel, straffällig gewordene Minderjährige geschützt unterzubringen und gleichzeitig durch gezielte Programme erfolgreich zu resozialisieren.",
+     "why": "La réorganisation de la structure d'accueil socio-éducative pour mineurs reste un sujet sensible pour la politique sociale et judiciaire du pays.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZHlLbEJPTGE1Rjk1dllDc25xMjZQZ3Q4WF9vZlVhN0x6Wk5oWFZqeEV6TVdFa2dUR3pFZVlYMkowN0BfcEdoX3ZOdm9FRVpmQkljck8tTENWQnFVTVdDYkJTalIydFlVTWlmaTJib1gwLUhkSU5obzZsOVhwZ2FZOVoxbmJUUGFoVG1iRGVHUkg3S2o1dGU5dFZfSEpCNXRSUzh0ZUxyZ2ZRZnNsY3lVa2NHQzdBTS1QQlhUNGtfNTZxNUFwMUlrMEpn?oc=5",
+     "headline": "Vidéo TikTok: Un signalement du FBI à l'origine d'un procès pour menaces terroristes au Luxembourg",
+     "headlineEn": "TikTok video: FBI alert leads to trial for terrorist threats in Luxembourg",
+     "summary": "Un procès pour menaces à caractère terroriste s'est ouvert devant le tribunal correctionnel du Luxembourg à la suite d'une alerte urgente transmise par le FBI américain. Les autorités fédérales des États-Unis avaient détecté une séquence vidéo particulièrement inquiétante publiée sur le réseau social TikTok, dans laquelle des propos violents et menaçants étaient explicitement tenus. Ce signalement international a rapidement permis aux services de police grand-ducaux d'identifier le suspect résidant sur le territoire luxembourgeois et de procéder à son interpellation. Cette affaire judiciaire met en relief la coopération étroite entre agences internationales et magistrature locale face aux menaces virtuelles émergentes.",
+     "why": "Elle illustre la vigilance des agences internationales et la réponse pénale luxembourgeoise face aux radicalisations virtuelles.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "DW",
+     "lang": "en",
+     "url": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-world-4025-rdf",
+     "headline": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
+     "headlineEn": "Le report des négociations budgétaires de l'UE laisse le soutien à l'Ukraine dans l'incertitude",
+     "summary": "European Union leaders have once again postponed crucial decisions regarding the bloc's long-term budget framework, pushing complex negotiations into early next year. This impasse has cast renewed uncertainty over future financial commitments, leaving essential funding channels and long-term aid packages for Ukraine in a state of limbo. Member states remain sharply divided over spending priorities, fiscal discipline, and how to structure joint funding mechanisms amid growing domestic economic pressures. European diplomats warn that failing to reach a timely consensus risks damaging the Union's strategic unity and delaying vital support pipelines for partner nations.",
+     "why": "Le blocage du budget européen entrave la planification financière à long terme et l'aide européenne à Kiev.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+     "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+     "headlineEn": "Zelensky condamne une frappe russe \"insensée\" contre un bus alors que les attaques font 29 morts en Ukraine",
+     "summary": "Ukrainian President Volodymyr Zelensky has strongly condemned a series of heavy Russian strikes across the country, including a devastating missile attack on a passenger bus that left at least 25 civilians dead. The widespread bombardment resulted in a total of at least 29 fatalities across multiple regions in a single day. Meanwhile, a lethal car bomb explosion in central Kyiv killed senior Ukrainian military commanders, marking a rare and targeted assassination inside the heavily guarded capital. Security officials in Kyiv attributed the sophisticated car bombing directly to covert operations conducted by Russian intelligence services.",
+     "why": "Ces attaques sanglantes et cet attentat ciblé à Kiev soulignent l'intensification des frappes russes.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/international/article/2026/12/11/a-lisbonne-les-nouvelles-generations-consacrent-80-de-leurs-revenus-a-la-location-le-portugal-englue-dans-la-crise-du-logement_6820756_3210.html",
+     "headline": "« A Lisbonne, les nouvelles générations consacrent 80 % de leurs revenus à la location » : le Portugal englué dans la crise du logement",
+     "headlineEn": "\"In Lisbon, young generations spend 80% of their income on rent\": Portugal mired in housing crisis",
+     "summary": "Le Portugal traverse une crise immobilière d'une gravité exceptionnelle, illustrée par une hausse vertigineuse des prix du logement de 180 % enregistrée entre 2015 et 2025. À Lisbonne, la jeune génération est désormais contrainte de consacrer jusqu'à 80 % de ses revenus mensuels au paiement de son loyer dans le secteur privé. Cette pénurie aiguë de logements abordables alimente un mécontentement social massif et fragilise le pouvoir d'achat des ménages urbains. Un projet de loi assouplissant les règles en faveur des propriétaires suscite de vives inquiétudes et une forte mobilisation citoyenne à l'approche de nouvelles manifestations nationales.",
+     "why": "La crise du logement touche de nombreux pays européens et devient un facteur majeur d'instabilité sociale.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss",
+     "headline": "Why India’s Modi visit to Canada is dividing the diaspora",
+     "headlineEn": "Pourquoi la visite de Modi au Canada divise la diaspora indienne",
+     "summary": "Indian Prime Minister Narendra Modi’s diplomatic visit to Canada has sparked contrasting reactions and visible polarization among the country's extensive South Asian diaspora. While several prominent community organizations welcomed the bilateral meeting aimed at rebuilding economic ties, advocacy groups and political dissidents staged protest demonstrations against his administration. The high-level trip follows months of severe diplomatic friction between Ottawa and New Delhi concerning foreign interference allegations and national security issues. Diaspora leaders remain divided over whether high-level engagement will resolve underlying political tensions or deepen existing ideological fractures within local communities.",
+     "why": "La visite de Modi tente d'apaiser des relations diplomatiques tendues tout en cristallisant les divisions au sein de la diaspora.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261211-aux-%C3%A9tats-unis-une-fusillade-fait-plusieurs-victimes-dans-un-centre-islamique-de-milwaukee",
+     "headline": "Aux États-Unis, une fusillade mortelle dans un centre islamique de Milwaukee",
+     "headlineEn": "US: Fatal shooting at Milwaukee Islamic center",
+     "summary": "Une fusillade tragique s'est déroulée au Centre islamique Dawa de Milwaukee, dans l'État du Wisconsin, causant la mort d'au moins deux personnes, dont le tireur présumé. Les forces de police locales ainsi que des agents spécialisés du FBI ont rapidement été déployés sur les lieux pour sécuriser la zone et entamer les premières constatations. Les motivations exactes de l'auteur des coups de feu restent pour l'heure inconnues, alors que les enquêteurs procèdent à l'audition des témoins et à l'analyse des indices matériels. Cet évènement tragique suscite une profonde inquiétude et une vive émotion parmi les membres de la communauté musulmane locale.",
+     "why": "Cet incident armé soulève de nouvelles inquiétudes sécuritaires autour des lieux de culte aux États-Unis.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "NPR",
+     "lang": "en",
+     "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+     "headline": "Indonesia elects new vice president as authorities probe alleged plot",
+     "headlineEn": "L'Indonésie élit un nouveau vice-président sur fond d'enquête pour complot",
+     "summary": "Indonesia has elected a new vice president as President Prabowo Subianto moves decisively to consolidate political and executive control across key national institutions. This major administrative realignment coincides with high-profile criminal investigations into an alleged wiretapping network that targeted senior government members. Authorities are currently examining the actions of several close associates of former President Joko Widodo over claims of unauthorized surveillance on official communications. Political analysts and civil rights groups warn that these swift structural changes and judicial probes could weaken democratic oversight and institutional independence in the country.",
+     "why": "Les manœuvres politiques à Jakarta révèlent de vives tensions au sein de l'élite indonésienne sous la présidence de Prabowo.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Euronews",
+     "lang": "en",
+     "url": "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
+     "headline": "US military kills two in Pacific strike on suspected drug boat",
+     "headlineEn": "L'armée américaine tue deux personnes lors d'une frappe dans le Pacifique contre un bateau suspecté de narcotrafic",
+     "summary": "A military strike conducted by US forces targeting a boat suspected of drug smuggling in Pacific waters resulted in two fatalities. The operation is part of an expanded maritime campaign by the United States against suspected Latin American narcotics trafficking networks. Official counts indicate that total deaths resulting from these armed maritime interventions have now reached at least 250 people across the region. The escalating military actions have drawn increasing scrutiny from legal experts and human rights organizations regarding international maritime law and operational oversight.",
+     "why": "L'extension des opérations militaires américaines contre les réseaux de narcotrafic suscite un débat juridique croissant.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Foreign Affairs",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNGVtMHk5cTQzLWszNXVuQThIQU1XZFNEWlViTUhScVhFZzJIczZjMG45UDdrRTdxYU9NRDV1X0MzeVdZS1pzM2ExcmRVX2ExeC1CWldzd0dRZGlDNUtYZ25kWXpyTnlMem1zT3ZaSWlBOURiTVBZSEo2aDltWElPRGJmZlFRam5Kd3Rn?oc=5",
+     "headline": "Israel’s New Foreign Policy Should Start in Syria: How Eisenkot Can Make a Deal With Damascus",
+     "headlineEn": "La nouvelle politique étrangère d'Israël devrait commencer en Syrie : comment bâtir un accord avec Damas",
+     "summary": "An analytical essay in Foreign Affairs examines strategic policy options for Israel following recent domestic political shifts in Jerusalem. The publication argues that Israeli national security officials should prioritize renewed diplomatic and strategic engagement with Syria to stabilize turbulent northern borders. By pursuing pragmatic agreements with Damascus, Israel could systematically reduce border volatility, counter hostile proxy influence, and establish clearer regional security parameters. The author emphasizes that a calibrated diplomatic posture toward Syria offers a vital framework for long-term strategic balance across the Middle East.",
+     "why": "Cette analyse de Foreign Affairs met en lumière les leviers stratégiques nécessaires pour redéfinir la sécurité au Moyen-Orient.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "DW [EN]",
+     "lang": "EN",
+     "url": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-world-4025-rdf",
+     "headline": "Ursula von der Leyen rules out third term as EU chief",
+     "headlineEn": "Ursula von der Leyen exclut un troisième mandat à la tête de l'UE",
+     "summary": "European Commission President Ursula von der Leyen has announced that she will not seek a third term at the helm of the European Union when her current mandate ends in 2029. Speaking about her future plans, von der Leyen emphasized her desire to spend more time with her family after completing a decade leading the EU executive branch. Her decision sets an eventual timeline for leadership transition within the bloc's institutions. During her tenure, she has overseen major policy initiatives including green transition programs, defense cooperation efforts, and crisis management responses across member states.",
+     "why": "Cette annonce fixe une échéance claire pour la succession à la tête de la Commission européenne.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters [EN]",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkJyNnRVb005U0VaZVc2ZUJvWWtoNGlBSlhRbkVIZnpqYXdzcndqa0Rvd2hQYlB6enJjbXRuQ0F1aERqRmRhb2MzaWdnS2VfNXVJUXhHeHpicFNRaXViVEpHWndfVldqSkhvcnVxcU9nbnZOV3NDd18tMldqdGhISXktdTZsMHlzUi1TRjBueWx0OC1uRm1qSG55T2c5N18xczhnQ0t1S3I2WTZINmtmSEZBLW4?oc=5",
+     "headline": "EU envoys agree new Russia sanctions, banning Russian combatants and athletes",
+     "headlineEn": "Les ambassadeurs de l'UE s'accordent sur de nouvelles sanctions contre la Russie, bannissant combattants et athlètes",
+     "summary": "European Union ambassadors have reached an agreement on a new package of sanctions targeting Russia in response to its ongoing aggression in Ukraine. The latest measures introduce targeted restrictions that specifically ban Russian military combatants and athletes from entering the European bloc or participating in various international events hosted within EU member states. This decision reflects the EU's continued commitment to tightening economic and diplomatic pressure on Moscow. Diplomatic envoys emphasized that these sanctions aim to address both military personnel and high-profile public representatives of the Russian regime while ensuring broader compliance with international law.",
+     "why": "L'UE renforce sa pression diplomatique et symbolique en élargissant le périmètre des sanctions ciblées contre la Russie.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Euronews [EN]",
+     "lang": "EN",
+     "url": "https://www.euronews.com/2026/12/11/macron-embarks-on-farewell-tour-as-melenchon-and-le-pen-vie-for-overseas-votes",
+     "headline": "Macron embarks on farewell tour as Mélenchon and Le Pen vie for overseas votes",
+     "headlineEn": "Macron entame une tournée d'adieu tandis que Mélenchon et Le Pen se disputent les voix d'outre-mer",
+     "summary": "French President Emmanuel Macron has begun a farewell tour in the French Caribbean to review his presidential legacy ahead of the upcoming 2027 election. At the same time, opposition leaders Jean-Luc Mélenchon and Marine Le Pen are actively campaigning across overseas territories to secure potentially decisive votes for the next presidential ballot. Mélenchon has focused his efforts on visiting Martinique and Guadeloupe, while Le Pen is campaigning across territories in the Indian Ocean. This simultaneous political activity underscores the strategic importance of France's overseas departments in shaping future national election outcomes as Macron's final presidential mandate draws closer to its conclusion.",
+     "why": "La bataille politique pour l'élection présidentielle française de 2027 s'intensifie déjà dans les territoires d'outre-mer.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "FT [EN]",
+     "lang": "EN",
+     "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
+     "headline": "Oil tumbles to four-month low over Iran peace hopes",
+     "headlineEn": "Le pétrole chute à son plus bas niveau en quatre mois face aux espoirs de paix avec l'Iran",
+     "summary": "Brent crude oil prices dropped by up to 7.1 percent, falling to their lowest level in four months following political developments in the Middle East and legislative steps in Washington. The market sharp decline was triggered by rising expectations of reduced regional conflict after changes in Israeli leadership and a US House resolution aimed at restricting military involvement in Iran. The slump in energy prices provided immediate relief to global financial markets, helping to stabilize equity indices after recent volatility. Market analysts note that lower crude prices could ease broader inflationary pressures if energy market stabilization persists in the coming weeks.",
+     "why": "La baisse brutale des prix du pétrole atténue les craintes d'inflation et réconforte temporairement les marchés mondiaux.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW [EN]",
+     "lang": "EN",
+     "url": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-rdf",
+     "headline": "EU reaches key agreement on digital euro",
+     "headlineEn": "L'UE parvient à un accord clé sur l'euro numérique",
+     "summary": "European Union negotiators have reached a landmark agreement on the creation and regulatory framework of the digital euro. Designed as a digital extension of physical banknotes and coins, the central bank digital currency aims to complement cash while providing European citizens with a sovereign payment alternative. European policymakers stressed that the digital euro is intended to reduce the continent's growing dependence on dominant American payment networks such as Visa and Mastercard. The initiative is expected to enhance payment resilience across eurozone member states, lower transaction costs for retailers, and ensure privacy protections for everyday consumers across the monetary union.",
+     "why": "L'accord pose les bases d'une souveraineté européenne renforcée face aux géants américains du paiement par carte.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde [FR]",
+     "lang": "FR",
+     "url": "https://www.lemonde.fr/international/article/2026/12/11/a-lisbonne-les-nouvelles-generations-consacrent-80-de-leurs-revenus-a-la-location-le-portugal-englue-dans-la-crise-du-logement_6820756_3210.html",
+     "headline": "« A Lisbonne, les nouvelles générations consacrent 80 % de leurs revenus à la location » : le Portugal englué dans la crise du logement",
+     "headlineEn": "\"In Lisbon, young generations spend 80% of their income on rent\": Portugal stuck in housing crisis",
+     "summary": "Le Portugal traverse une crise immobilière majeure, illustrée par une hausse de 180 % des prix des logements entre 2015 et 2025. À Lisbonne, les jeunes générations doivent désormais consacrer en moyenne 80 % de leurs revenus au paiement de leur loyer. Cette situation place le pays parmi les États européens les plus durement touchés par la pénurie d'habitations abordables. Un projet de loi favorisant les propriétaires, actuellement examiné par le Parlement portugais, suscite de vives réactions de colère au sein de la population. De nouvelles manifestations citoyennes sont organisées dans tout le pays pour protester contre l'explosion du coût de la vie et de l'immobilier.",
+     "why": "La crise de l'immobilier au Portugal reflète les tensions sociales croissantes liées à la hausse du coût du logement en Europe.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "Reuters [EN]",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+     "headline": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+     "headlineEn": "OpenAI dévoile GPT-6.3 Astra pour maintenir la cadence face à Anthropic",
+     "summary": "Artificial intelligence firm OpenAI has officially launched its newest flagship model, GPT-6.3 Astra, aimed at strengthening its market position against competitor Anthropic. The release comes after public criticism and technical challenges surrounding earlier software updates. GPT-6.3 Astra introduces enhanced reasoning abilities, faster processing speeds, and refined guardrails designed to improve response reliability across complex enterprise workflows. OpenAI leadership emphasized that Astra reflects significant architectural optimizations aimed at curbing hallucination rates. Industry analysts view this launch as a pivotal move by OpenAI to retain developer engagement and corporate clients in an increasingly competitive frontier AI ecosystem.",
+     "why": "Ce nouveau modèle illustre l'intensité de la compétition entre géants de l'IA pour imposer leurs standards industriels.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "France 24 [FR]",
+     "lang": "FR",
+     "url": "https://www.france24.com/fr/asie-pacifique/20261211-cyberattaques-australie",
+     "headline": "L'Australie victime d'une vague inédite de cyberattaques amplifiées par l'IA",
+     "headlineEn": "Australia hit by unprecedented wave of AI-amplified cyberattacks",
+     "summary": "L'Australie subit depuis plusieurs jours une vague de cyberattaques d'une ampleur sans précédent ciblant des infrastructures critiques et des entreprises. Les autorités australiennes soulignent que l'utilisation croissante de l'intelligence artificielle par les cybercriminels a considérablement accéléré la fréquence et la sophistication de ces assauts informatiques. Cette crise met en évidence des défaillances persistantes dans les systèmes de cybersécurité du pays ainsi que dans la protection des données personnelles. Face à l'urgence, le gouvernement appelle les organismes publics et privés à renforcer immédiatement leurs protocoles de défense numérique afin d'endiguer la propagation des intrusions informatiques.",
+     "why": "L'utilisation de l'IA par les cybercriminels représente une menace grandissante pour les infrastructures nationales critiques.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW [DE]",
+     "lang": "DE",
+     "url": "https://www.dw.com/de/seltener-zwillings-zyklon-stürmt-im-urlaubsparadies-malediven/a-80202460?maca=de-rss-de-all-1119-rdf",
+     "headline": "Seltener Zwillings-Zyklon stürmt im Urlaubsparadies Malediven",
+     "headlineEn": "Rare twin cyclone batters paradise resort islands of the Maldives",
+     "summary": "Der seltene Tropensturm \"Kaani\" hat auf den Malediven schwere Schäden durch Sturmböen, sintflutartigen Regen und großflächige Überschwemmungen verursacht. Es ist das erste Mal seit fast 150 Jahren, dass ein Zyklon das Inselreich im Indischen Ozean direkt getroffen hat. Besonders außergewöhnlich war das zeitgleiche Auftreten als Zwillings-Zyklon, was die Wetterextreme zusätzlich verstärkte. Die Behörden der Malediven hatten im Vorfeld den nationalen Katastrophenfall ausgerufen und Notfallmaßnahmen eingeleitet. Nach dem Abzug des Sturms beginnen nun die Aufräumarbeiten, während Meteorologen den Einfluss ungewöhnlich hoher Meeresoberflächentemperaturen auf das seltene Naturereignis untersuchen.",
+     "why": "Cet événement météorologique exceptionnel confirme la hausse des risques climatiques extrêmes dans les zones insulaires vulnérables.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "France 24 [FR]",
+     "lang": "FR",
+     "url": "https://www.france24.com/fr/sports/20261211-mondial-2027-islande-jamaique-cameroun-football-feminin-bleues-bresil",
+     "headline": "Mondial 2027 : l'Islande, la Jamaïque et le Cameroun au menu des Bleues en phase de poules",
+     "headlineEn": "2027 World Cup: France drawn against Iceland, Jamaica and Cameroon",
+     "summary": "Le tirage au sort de la Coupe du monde féminine de football 2027 au Brésil a placé l'équipe de France dans le groupe F. Les joueuses entraînées par Laurent Bonadei affronteront l'Islande, la Jamaïque et le Cameroun lors de la phase de poules. Favorites de leur groupe, les Bleues espèrent enfin franchir l'obstacle des quarts de finale qui les bloque depuis plusieurs éditions internationales.",
+     "why": "L'équipe de France bénéficie d'un tirage favorable pour aborder le Mondial 2027 au Brésil.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "SZ [DE]",
+     "lang": "DE",
+     "url": "https://www.sueddeutsche.de/sport/schach-wm-sindarov-weltmeister-analyse-li.3594801",
+     "headline": "Schach-WM: „Der Herausforderer fand den einzigen Zug, mit dem er im Spiel bleibt“",
+     "headlineEn": "World Chess Championship: Sindarov secures title with decisive precision",
+     "summary": "Der 21-jährige usbekische Großmeister Javokhir Sindarov hat sich in der dreizehnten WM-Partie erfolgreich den Weltmeistertitel im Schach gesichert. In einer hochdramatischen und umkämpften Partie musste Sindarov lange um den Sieg ringen, fand jedoch unter extremem Druck den einzigen gewinnbringenden Zug. Mit dieser präzisen und souveränen Leistung setzte sich der junge Herausforderer durch und krönte seine herausragende Vorstellung bei diesem historischen Turnier.",
+     "why": "Sindarov devient le nouveau champion du monde d'échecs à seulement 21 ans.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 27,
+  "of": 29,
+  "items": 256,
+  "skipped": [
+   "Reuters (FR)",
+   "Euronews (FR): HTTP 406"
+  ]
+ },
+ "words": 4360,
+ "readMin": 22,
+ "storyCount": 25
+}
