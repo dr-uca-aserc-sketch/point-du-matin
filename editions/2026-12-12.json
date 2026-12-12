@@ -1,0 +1,405 @@
+{
+ "date": "2026-12-12",
+ "kind": "daily",
+ "heat": 0.85,
+ "oneThing": "A massive explosion at a Serbian explosives plant near Belgrade killed at least 11 people and injured over 1,700.",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Négociations de paix et trêve en Ukraine",
+   "change": "Washington et Moscou intensifient les contacts téléphoniques pour négocier des trêves de Noël et du Nouvel An ainsi qu'un échange de prisonniers."
+  },
+  {
+   "n": "02",
+   "thread": "Situation sécuritaire aux États-Unis",
+   "change": "Une fusillade ciblée dans une mosquée de Milwaukee fait un mort avant que l'assaillant, portant une swastika, ne soit abattu."
+  },
+  {
+   "n": "03",
+   "thread": "Préparatifs du sommet du G20 à Miami",
+   "change": "La Maison-Blanche confirme une rencontre et un dîner entre Donald Trump et Xi Jinping à l'issue du sommet."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "International",
+   "source": "AP News",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5",
+   "headline": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring more than 1,770",
+   "headlineEn": "Une énorme explosion détruit une usine d'explosifs en Serbie, faisant au moins 11 morts et plus de 1 770 blessés",
+   "contested": "Les bilans exacts des blessés varient légèrement selon les sources, allant de 1 600 à plus de 1 770 personnes secourues, tandis que le gouvernement n'exclut pas l'hypothèse d'un sabotage.",
+   "why": "Cet accident majeur frappe le cœur de l'industrie de défense serbe et provoque une crise humanitaire locale sans précédent près de Belgrade.",
+   "stat": "1770",
+   "statLabel": "nombre de blessés répertoriés après les explosions à Barič",
+   "chart": null,
+   "paras": [
+    "A catastrophic series of massive explosions rocked the Prva Iskra armaments and explosives facility located in Barič near Belgrade overnight, destroying the manufacturing plant and causing immense devastation across the surrounding residential neighborhoods. Emergency rescue teams rushed to the scene as flames engulfed nearby homes and multi-story residential structures. Local health authorities confirmed that at least eleven individuals lost their lives during the terrifying ordeal, while more than seventeen hundred people sought immediate medical assistance for blast injuries, severe burns, and trauma caused by flying debris and shattered window glass.",
+    "The national Seismological Survey registered more than ten distinct detonations occurring within a brief fifteen-minute timeframe, sending shockwaves across the region that were clearly felt several kilometers away. Residents described waking up in complete darkness to deafening rumbles, shattered windows, and collapsing walls, initially mistaking the industrial disaster for a powerful earthquake or a military strike. The sheer force of the main blast reduced several factory buildings entirely to rubble, scattering heavy metal fragments across agricultural fields and forcing emergency personnel to establish a widespread cordon to search for trapped survivors.",
+    "Local hospitals in Belgrade and neighboring municipalities quickly found themselves overwhelmed by the sudden influx of injured citizens requiring urgent surgical interventions and intensive treatment. Caretaker Prime Minister Djuro Macut personally visited the disaster site alongside senior defense officials, announcing that the government had declared three official days of national mourning across the country. Specialized hazardous materials units and military engineers were dispatched to secure the perimeter and prevent secondary chemical fires or additional unexploded materials from detonating, while municipal authorities organized emergency shelters for hundreds of displaced residents.",
+    "Investigators have initiated a comprehensive forensic inquiry to determine the exact origin of the disaster, examining whether technical failure, safety non-compliance, or deliberate human intervention triggered the initial ignition. Serbian Defense Minister Bratislav Gašić publicly stated that investigators were keeping all potential hypotheses open, explicitly acknowledging that the possibility of targeted foreign or domestic sabotage could not be ruled out at this stage. The Prva Iskra plant represents a pivotal manufacturing hub within Serbia's defense sector, producing specialized military-grade explosives and energetic compounds for both national forces and international export markets.",
+    "The economic consequences of the destruction are expected to reverberate throughout the Western Balkans, where Serbia has long maintained its position as the primary industrial powerhouse for military hardware and ammunition. The total destruction of this key infrastructure disrupts supply contracts and raises pressing questions regarding workplace safety regulations in high-risk chemical facilities. Environmental monitoring agencies have begun testing ambient air quality and local water sources to evaluate potential toxic contamination resulting from combusted chemical agents, reassuring fearful local communities that containment efforts remain fully active around the perimeter.",
+    "As search operations continue through the wreckage, emergency responders remain cautious about finding additional victims under heavy concrete slabs that once formed the core facility. International partners and neighboring European nations have offered humanitarian assistance and technical expertise to aid Serbian emergency services in handling the crisis. Local community groups have organized blood donation drives and relief centers to support affected families who lost their homes. Serbia faces a long recovery process as it mourns the victims and seeks definitive answers regarding this unprecedented industrial tragedy."
+   ]
+  },
+  {
+   "desk": "Europe",
+   "source": "Reuters",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ?oc=5",
+   "headline": "Belgium in crisis as government collapses amid months-long budget spat",
+   "headlineEn": "La Belgique en crise après l'effondrement du gouvernement sur fond de différend budgétaire",
+   "contested": "",
+   "why": "La chute du gouvernement belge à Bruxelles plonge un pays voisin clé et le siège des institutions européennes dans une nouvelle instabilité politique.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "Belgium was plunged into deep political uncertainty once again after Prime Minister Bart De Wever tendered his formal resignation to King Philippe, marking the definitive collapse of his coalition government following months of bitter budget negotiations. The five-party ruling coalition, which took months of arduous bargaining to assemble, proved unable to bridge fundamental ideological divides regarding national spending priorities, tax reforms, and fiscal consolidation plans. King Philippe officially accepted the prime minister's resignation after final emergency talks failed to yield a workable compromise, leaving the federal administration in a caretaker capacity.",
+    "The central point of contention revolved around strict deficit reduction measures required to comply with European Union fiscal rules, alongside controversial proposals to adjust public spending. Coalition partners from opposing political spectrums clashed repeatedly over structural labor reforms, healthcare funding cuts, and proposed increases in corporate taxation. Financial markets reacted nervously to the announcement, with analysts expressing concern over Belgium's elevated public debt levels and the absence of a ratified budget for the upcoming fiscal year. The impasse highlights deep-seated structural divisions that continue to challenge Belgian governance.",
+    "Bart De Wever expressed profound disappointment during a brief press conference, stating that his cabinet had exhausted every possible avenue to maintain political stability and achieve financial discipline. Opposing political factions blamed one another for the breakdown, with progressive coalition partners arguing that proposed austerity measures placed an unfair burden on working families, while conservative members insisted that structural spending cuts were essential to secure economic stability. The political paralysis threatens to delay critical national infrastructure projects and federal policy initiatives that required urgent legislative approval before year-end.",
+    "This latest crisis underscores the inherent fragility of Belgium's complex federal political system, which frequently requires coalition agreements among multiple distinct parties representing different linguistic and regional interests. Legal scholars note that the caretaker administration will operate with strictly limited executive powers, restricted primarily to managing routine government affairs and maintaining basic public services until a solution is found. European Union officials expressed hope for a swift resolution, noting that political stability in Brussels is vital as the bloc faces broader economic and security challenges across the continent.",
+    "King Philippe is expected to initiate a round of consultations with political leaders from across the Parliamentary spectrum to evaluate whether an alternative coalition can be formed without calling snap federal elections. However, key political commentators remain skeptical about the prospects of assembling a stable majority, given the deeply entrenched positions of the main political parties. If negotiations remain stalled, Belgian citizens may be called back to the polls early next year, further prolonging national administrative uncertainty and frustrating business leaders who demand long-term fiscal clarity.",
+    "The collapse comes at an inconvenient moment for European partners who rely on Belgian leadership on key cross-border energy, transport, and defense files. Trade unions and business federations have called on political leaders to set aside partisan differences and restore functional executive governance to prevent economic stagnation. As the country navigates this latest institutional setback, public attention remains focused on how caretaker ministers will manage pressing fiscal deadlines without an approved legislative budget, leaving Belgian governance in a state of prolonged constitutional limbo."
+   ]
+  },
+  {
+   "desk": "Europe",
+   "source": "France 24",
+   "lang": "FR",
+   "paywalled": false,
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-de-retour-en-espagne-puigdemont-appelle-%C3%A0-relancer-le-mouvement-ind%C3%A9pendantiste-catalan",
+   "headline": "De retour en Espagne, Puigdemont appelle à relancer le mouvement indépendantiste catalan",
+   "headlineEn": "Returning to Spain, Puigdemont calls to restart Catalan independence movement",
+   "contested": "",
+   "why": "Le retour de l'ancien président catalan après neuf ans d'exil bouscule la scène politique espagnole et teste la portée de la récente loi d'amnistie.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "Après neuf années d'exil volontaire en Belgique pour échapper aux poursuites de la justice espagnole, l'ancien président indépendantiste catalan Carles Puigdemont a effectué un retour remarqué à Barcelone. Son retour a été rendu possible après le retrait du mandat d'arrêt qui pesait contre lui et l'application d'une loi d'amnistie controversée votée par le Parlement espagnol. Devant une foule de partisans rassemblés dans la capitale catalane, le dirigeant séparatiste a prononcé un discours pugnace, affirmant sa volonté inébranlable de poursuivre le combat pour l'autodétermination de la région.",
+    "Le retour de cette figure emblématique du mouvement indépendantiste intervient toutefois dans un contexte politique profondément métamorphosé par rapport à l'année 2017. Les divisions internes entre les formations séparatistes se sont accentuées au fil des ans, tandis que le Parti socialiste dirige désormais l'exécutif régional catalan. De plus, l'émergence de nouvelles forces politiques, notamment des mouvements d'extrême droite catalans, fragilise la position de Junts per Catalunya, le parti conservateur dirigé par Carles Puigdemont, qui peine à remobiliser un électorat indépendantiste parfois désillusionné par les échecs passés.",
+    "Lors de sa prise de parole devant le parlement régional, Carles Puigdemont a réitéré son appel à la jeunesse catalane pour réactiver la dynamique souverainiste. Il a soutenu que la quête d'indépendance restait la seule voie légitime pour garantir l'avenir économique et culturel de la Catalogne face au pouvoir central de Madrid. Cependant, les observateurs politiques soulignent que l'enthousiasme populaire s'est nettement émoussé par rapport à la ferveur observée lors du référendum unilatéral de 2017, la population privilégiant aujourd'hui la stabilité institutionnelle et le développement économique.",
+    "À Madrid, le retour du chef indépendantiste suscite de vives réactions au sein de l'opposition conservatrice et de l'extrême droite espagnole, qui dénoncent l'amnistie accordée par le gouvernement central. Les détracteurs de la mesure estiment que cette décision fragilise l'État de droit et récompense les auteurs d'une tentative de sécession anticonstitutionnelle. Pour le gouvernement espagnol, l'objectif affiché reste au contraire d'apaiser définitivement les tensions en Catalogne et d'intégrer à nouveau les forces indépendantistes dans le cadre du dialogue politique institutionnel et de la légalité républicaine.",
+    "Les défis pour Carles Puigdemont s'annoncent particulièrement complexes sur le plan électoral et stratégique. Son parti doit faire face à une fragmentation du paysage politique indépendantiste et à la concurrence directe d'autres mouvements régionaux. La capacité de l'ancien président à rassembler les différentes tendances séparatistes autour d'un projet commun demeure incertaine. De nombreux analystes s'interrogent sur sa capacité à transformer l'impact symbolique de son retour en un véritable levier politique susceptible de bousculer la majorité socialiste actuellement aux commandes de la région.",
+    "Malgré les obstacles politiques et les critiques formulées par ses opposants à Madrid, Carles Puigdemont entend s'installer durablement dans le paysage politique catalan. Son retour marque une étape importante dans l'histoire récente de l'Espagne et ouvre un nouveau chapitre pour le mouvement indépendantiste. Reste à savoir si cette présence physique sur le sol espagnol permettra de redonner du souffle à une cause qui a perdu de son élan ces dernières années, ou si elle entérinera la fin d'un cycle politique ouvert lors de la crise constitutionnelle de 2017."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWFJxeFpONWM3cnFKbWE1azZONzBmX290WFJQOWJxNnJmbHMwbG1POXgyN0I5dGtEVmZlandRZ2xrM2hSTWc2ci1nTzJvbVpvaVNMVHJJMG9fWGpPNWFLRzAyQ2FpQzBNVVUwTnNNNDhzb1E4cDJpYy1QUG9wclpITmllMldTX3lOcXc1Zm1kUktMRUJpSTc3NXRYN0JyRGRHU3AxNjY4a204b00?oc=5",
+     "headline": "Regierungsrat gibt grünes Licht für die Vier-Tage-Arbeitswoche",
+     "headlineEn": "Government council gives green light for the four-day work week",
+     "summary": "Der luxemburgische Regierungsrat hat grünes Licht für die Einführung einer Vier-Tage-Arbeitswoche gegeben. Diese Initiative zielt darauf ab, die Flexibilität auf dem heimischen Arbeitsmarkt spürbar zu erhöhen und Arbeitnehmern eine bessere Vereinbarkeit von Berufs- und Privatleben zu ermöglichen. Im Rahmen des Vorhabens können Unternehmen ihren Beschäftigten flexible Arbeitszeitmodelle anbieten, ohne dass dabei gesetzliche Arbeitnehmerrechte beeinträchtigt werden. Die genauen rechtlichen Rahmenbedingungen sowie die praktischen Ausführungsbestimmungen für die Umsetzung in den Betriebsabläufen werden in den kommenden Wochen detailliert ausgearbeitet und dem Parlament vorgelegt. Damit setzt die Regierung ein zentrales Versprechen zur Modernisierung der Arbeitswelt im Großherzogtum um.",
+     "why": "Cette mesure vise à flexibiliser le marché du travail et améliorer l'équilibre vie pro-vie perso.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdXF4RXpRV0lsd2NkN2pneVdzeDNvWUlrcGlPSVl5anRNLVgtMmI2dk1YcEtNV1cxUVZMTk56ZGtvLW5YZzdER3RwVi1yNVNLVC1YdUU1MEJLcloxcHZuVmxLa3BsRXVXbldIQld2TmlZTkVvSTRhOU02dWtmaUcyT1k0dmtweG9haG5PLTVJcldMN0RES1dLR3J6R09MX281RHdodjVhbjBWWVEyWGZXa090aw?oc=5",
+     "headline": "Diese Luxemburger Gemeinden ziehen immer mehr Einwohner an",
+     "headlineEn": "These Luxembourg municipalities are attracting more and more residents",
+     "summary": "Neue demografische Analysen zeigen, dass bestimmte Gemeinden in Luxemburg ein besonders starkes Bevölkerungswachstum verzeichnen und immer mehr Einwohner anziehen. Dieser anhaltende Trend spiegelt die Attraktivität regionaler Zentren außerhalb der Hauptstadt wider, wo Wohnraum und Infrastruktur gezielt ausgebaut werden. Die Dynamik stellt viele Kommunen jedoch auch vor erhebliche Herausforderungen bei der Bereitstellung öffentlicher Dienstleistungen, von Schulen bis hin zur lokalen Wasser- und Energieversorgung. Experten betonen, dass eine nachhaltige Stadt- und Regionalplanung unverzichtbar ist, um den veränderten Wohnbedürfnissen gerecht zu werden und die Lebensqualität in den wachsenden Gemeinden langfristig zu sichern.",
+     "why": "L'essor démographique local accentue la pression sur l'aménagement du territoire et les services publics.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTE1GWnhCa2p4bENaRVVhN2tMWWREdGYtTGl1R2ZpaFA5Z2d5bHo5VkhjZU02eDVKaUVmTzBzV2R4NVZPQnFjemJDcUx2SnE3TUdVYTdycjVDU0ZnYjhvdEdzNlNhN3dicDZTd1lyU0p5TTBPOVZ6ZjlmWlFmajExSEkwLXJUSXg0dGdDUGdnU1c4Q29PNWxYLVVLNXgxUVZKWmxpZmctUlNFcTl0X0VEZVJlREp6dnZRRUtudGZ1RmVnYldxN2RHN0F5NGZwQQ?oc=5",
+     "headline": "Neue Fahrpläne: Das ändert sich ab diesem Wochenende im öffentlichen Verkehr",
+     "headlineEn": "New timetables: What changes in public transport starting this weekend",
+     "summary": "An diesem Wochenende tritt in Luxemburg der neue Fahrplan für den öffentlichen Personenverkehr in Kraft, der zahlreiche Anpassungen bei Zug- und Busverbindungen mit sich bringt. Ziel der Umstellung ist es, die Taktzeiten auf viel genutzten Strecken zu verbessern und die Anschlüsse zwischen den verschiedenen Verkehrsträgern im ganzen Land effizienter zu gestalten. Neben erweiterten Angeboten auf Hauptachsen gibt es auch geänderte Abfahrtszeiten auf regionalen Zubringern, um Pendlern den täglichen Weg zur Arbeit zu erleichtern. Fahrgäste werden gebeten, sich vor Antritt ihrer Reisen über die aktualisierten Verbindungen und möglichen Fahrzeitänderungen im Online-Portal zu informieren.",
+     "why": "Ces réajustements d'horaires cherchent à faciliter les trajets quotidiens des voyageurs et frontaliers.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5",
+     "headline": "Trump urges Zelenskiy to go to Moscow for peace talks, FT reports",
+     "headlineEn": "Trump presse Zelensky de se rendre à Moscou pour des pourparlers de paix, selon le FT",
+     "summary": "During a tense 50-minute phone call, US President Donald Trump urged Ukrainian President Volodymyr Zelensky to travel to Moscow for direct negotiations with Vladimir Putin. According to reports, Trump expressed frustration with Kyiv and accused the Ukrainian leadership of standing in the way of diplomatic efforts to end the conflict. While Zelensky reaffirmed Ukraine's commitment to protecting its sovereignty, both Moscow and Kyiv have signaled willingness to implement a temporary holiday ceasefire proposed during recent high-level discussions. The intense exchange underlines growing American pressure on Ukraine to reach a swift settlement before broader international summits.",
+     "why": "La Maison-Blanche intensifie la pression politique sur Kyiv pour accélérer des négociations directes.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Süddeutsche Zeitung",
+     "lang": "de",
+     "url": "https://www.sueddeutsche.de/politik/afd-proteste-ulrich-siegmund-sachsen-anhalt-verbotsverfahren-li.3595171",
+     "headline": "Bundesweite Proteste: Dutzende Demos gegen die AfD und für die Prüfung eines Verbotsverfahrens",
+     "headlineEn": "Nationwide protests: Dozens of demonstrations against the AfD and in favor of checking prohibition proceedings",
+     "summary": "In zahlreichen deutschen Städten haben zehntausende Menschen gegen die Machtübernahme der AfD in Sachsen-Anhalt und für die Einleitung eines Parteiverbotsverfahrens demonstriert. Anlass der bundesweiten Protestwelle ist die Wahl des AfD-Politikers Ulrich Siegmund zum Ministerpräsidenten im Magdeburger Landtag. Die Demonstranten werfen der Rechtspartei vor, die demokratische Grundordnung zu untergraben und gesellschaftliche Spaltungen gezielt zu schüren. Während Politiker verschiedener Parteien über verfassungsrechtliche Schritte diskutieren, fordern Bürgerrechtler ein geschlossenes Handeln aller demokratischen Kräfte gegen den rechtsextremen Einfluss in den Bundesländern.",
+     "why": "L'élection d'un exécutif AfD déclenche une mobilisation populaire majeure pour la défense des institutions.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Financial Times",
+     "lang": "en",
+     "url": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1",
+     "headline": "Meloni scuppers extension of EU carbon trading system",
+     "headlineEn": "Meloni fait échouer l'extension du système européen d'échange de quotas d'émission de carbone",
+     "summary": "Italian Prime Minister Giorgia Meloni has led a coalition of member states to block the proposed extension of the European Union's carbon trading system. The decision marks a significant setback for the bloc's ambitious climate agenda, which sought to broaden cap-and-trade mechanisms to cover additional economic sectors. Meloni argued that expanding carbon pricing would impose unbearable financial burdens on households and small businesses amid ongoing economic uncertainty. The impasse highlights deepening ideological divisions within European capitals over balancing environmental targets with industrial competitiveness and consumer protection.",
+     "why": "L'opposition italienne freine la mise en œuvre de nouvelles exigences climatiques européennes.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
+     "headline": "Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US",
+     "headlineEn": "Le Premier ministre israélien Eisenkot nomme le diplomate Ron Prosor comme prochain ambassadeur aux États-Unis",
+     "summary": "Israel's newly appointed Prime Minister Gadi Eisenkot has named veteran diplomat Ron Prosor as the country's next ambassador to the United States. Prosor, a seasoned foreign service official who previously served as ambassador to Germany, the United Kingdom, and the United Nations, replaces Yechiel Leiter following the recent political transition in Jerusalem. The strategic appointment comes as the new Israeli leadership seeks to reinforce bilateral ties with Washington and navigate complex regional security challenges. Observers view Prosor's diplomatic experience as crucial for managing relations with the Trump administration during a sensitive geopolitical period.",
+     "why": "Le changement d'émissaire traduit la volonté de la nouvelle direction israélienne de consolider son alliance avec Washington.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
+     "headline": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+     "headlineEn": "Des dizaines de morts dans une frappe saoudienne sur un centre de détention au Yémen, selon l'agence houthie",
+     "summary": "A military strike attributed to Saudi forces targeted a detention facility in Yemen, resulting in dozens of fatalities and severe casualties, according to reports from the Houthi-aligned news agency. The attack reportedly destroyed major portions of the compound, prompting local medical services to launch emergency rescue operations. The escalation follows a series of cross-border missile and drone strikes between Houthi forces and Saudi targets in recent days. International humanitarian organizations have expressed grave concern over the renewed surge in violence and its devastating impact on civilian infrastructure across the region.",
+     "why": "La reprise des frappes meurtrières détériore gravement la situation humanitaire et sécuritaire au Yémen.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYkZKTUlJOXFIdDNneG9RaXkwbVRYWUlnV0h3NkpJaWZ1VTF5WFlMcVM2R1JOY29BMFZUMUI3SnZScVJVaGJLY2Q2dmxUM3Z0Sk1TWTdyVDhqWU5KQzUxREVVdDhKclFGUkVpM3kyRlZoTy1lLXNFQkVuU1FkQTBSYUowM0JlQW5Ebklwb1dfTS1jS0hyUHhmbkxjVV9Pa1hxVFZEVlJsQW02bVk?oc=5",
+     "headline": "Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature",
+     "headlineEn": "Le Sénat adopte une loi de financement temporaire pour éviter le shutdown et l'envoie à Trump",
+     "summary": "The United States Senate has passed a short-term stopgap funding bill to avert an impending federal government shutdown ahead of the midnight deadline. The measure, which now heads to President Donald Trump's desk for final signature, extends current federal spending levels for three months to allow lawmakers additional time to negotiate a full fiscal budget. The legislative breakthrough prevents potential disruptions to federal agencies, national parks, and transportation hubs during the busy holiday travel season. However, political disagreements over long-term spending priorities remain unresolved, setting up another fiscal showdown early next year.",
+     "why": "Le texte de financement temporaire évite une paralysie administrative immédiate aux États-Unis.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
+     "headline": "Le Pérou a perdu près de 60 % de sa surface glacière en 62 ans en raison du réchauffement climatique, selon le ministère de l’environnement",
+     "headlineEn": "Peru has lost nearly 60% of its glacier area in 62 years due to global warming, environment ministry says",
+     "summary": "Le ministère de l'environnement du Pérou a publié des données alarmantes révélant que le pays a perdu près de 60 % de sa superficie glaciaire en 62 ans sous l'effet du réchauffement climatique. Entre 2020 et 2024 seulement, plus de 120 glaciers ont totalement disparu des massifs andins, accélérant la dégradation des écosystèmes de haute montagne. Les scientifiques soulignent que la fonte rapide des réserves d'eau douce menace directement l'approvisionnement des populations locales et l'irrigation agricole dans toute la région. Face à ce constat critique, les autorités péruviennes appellent à une action internationale urgente pour atténuer les effets des dérèglements climatiques globalisés.",
+     "why": "La fonte accélérée des glaciers andins menace les ressources en eau et l'agriculture de la région.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Council on Foreign Relations",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00dDd1Yjg1UzBYV2UzLVdzNnI1SzNuTEV6Z3Zldm5rQng3ZG45U2RkRkdoMHEwdDBBN05ISlJmajljUWtRMDdRU0xjNm1yamlVZzZ3YmtnMFgzeHVRa3RN?oc=5",
+     "headline": "What Does the Group of Twenty (G20) Do?",
+     "headlineEn": "Que fait le Groupe des Vingt (G20) ?",
+     "summary": "An analytical overview by the Council on Foreign Relations examines the evolving role of the Group of Twenty in navigating global economic governance and geopolitical crises. Established to foster international financial stability, the forum brings together developed and emerging economies to coordinate fiscal policies and trade frameworks. However, increasing geopolitical fragmentation and unilateral trade measures have tested the coalition's ability to reach consensus on pressing global issues. As leaders prepare for upcoming summits, experts analyze whether the G20 can maintain its relevance as an effective multilateral platform or if strategic rivalries will diminish its operational capacity.",
+     "why": "L'analyse évalue l'efficacité du G20 face aux divisions géopolitiques et au protectionnisme croissant.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "Süddeutsche Zeitung",
+     "lang": "de",
+     "url": "https://www.sueddeutsche.de/politik/afd-proteste-ulrich-siegmund-sachsen-anhalt-verbotsverfahren-li.3595171",
+     "headline": "Bundesweite Proteste: Dutzende Demos gegen die AfD und für die Prüfung eines Verbotsverfahrens",
+     "headlineEn": "Nationwide protests: Dozens of demonstrations against the AfD and in favor of checking a prohibition procedure",
+     "summary": "Nach der Wahl von Ulrich Siegmund zum ersten rechtsextremen Ministerpräsidenten in Sachsen-Anhalt sind bundesweit Zehntausende Menschen auf die Straße gegangen. In Städten wie Berlin, München und Frankfurt protestierten die Bürger friedlich gegen das Erstarken der AfD und forderten die Prüfung eines Parteiverbotsverfahrens. Die Demonstranten äußerten große Sorgen um die Zukunft der Demokratie sowie den Schutz von Minderheiten und Migranten. Politiker und zivilgesellschaftliche Gruppen betonten bei den Kundgebungen die dringende Notwendigkeit, der extremen Rechten klare Grenzen zu setzen und die freiheitlich-demokratische Grundordnung wirksam zu verteidigen.",
+     "why": "Ces mobilisations massives soulignent la fracture politique croissante en Allemagne après l'accession de l'AfD au pouvoir régional.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Financial Times",
+     "lang": "en",
+     "url": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1",
+     "headline": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+     "headlineEn": "Trump accuse Zelensky d'entraver les efforts de paix lors d'un appel tendu",
+     "summary": "During a tense 50-minute phone call, US President Donald Trump accused Ukrainian President Volodymyr Zelenskyy of obstructing peace initiatives to end the war with Russia. Trump strongly urged Zelenskyy to travel directly to Moscow for bilateral negotiations with Russian President Vladimir Putin. While Washington pressures Kyiv toward direct talks, both Ukraine and Russia have separately indicated potential support for a temporary holiday ceasefire proposed by the White House. Zelenskyy expressed continued concerns regarding long-term security guarantees for Ukraine if immediate territorial concessions or unconditioned negotiations are demanded by the United States.",
+     "why": "La pression directe de Washington pour des négociations directes à Moscou marque un tournant diplomatique sous haute tension pour Kyiv.",
+     "paywalled": true,
+     "contested": "Certains médias américains soulignent l'accord de principe pour une trêve hivernale, tandis que le FT met l'accent sur les vives tensions entre Trump et Zelensky lors de l'appel.",
+     "chart": null
+    },
+    {
+     "source": "Deutsche Welle",
+     "lang": "en",
+     "url": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-world-4025-rdf",
+     "headline": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
+     "headlineEn": "Le report du débat budgétaire de l'UE laisse le soutien à l'Ukraine dans l'incertitude",
+     "summary": "European Union leaders have once again postponed key negotiations over the bloc's upcoming long-term budget, raising serious concerns regarding future financial commitments. The delay leaves critical spending priorities, including ongoing military and economic assistance for Ukraine, in a state of political uncertainty. Member states remain deeply divided over national contribution levels, fiscal rules, and allocation frameworks amid rising economic pressures across Europe. European diplomats warn that failing to reach a timely consensus could compromise the EU's strategic autonomy and weaken its collective foreign policy response during a vital geopolitical period.",
+     "why": "L'absence d'accord budgétaire européen risque de paralyser l'aide financière à Kyiv à un moment stratégique critique.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "Associated Press",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYkZKTUlJOXFIdDNneG9RaXkwbVRYWUlnV0h3NkpJaWZ1VTF5WFlMcVM2R1JOY29BMFZUMUI3SnZScVJVaGJLY2Q2dmxUM3Z0Sk1TWTdyVDhqWU5KQzUxREVVdDhKclFGUkVpM3kyRlZoTy1lLXNFQkVuU1FkQTBSYUowM0JlQW5Ebklwb1dfTS1jS0hyUHhmbkxjVV9Pa1hxVFZEVlJsQW02bVk?oc=5",
+     "headline": "Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature",
+     "headlineEn": "Le Sénat adopte une loi de financement temporaire pour éviter le shutdown et l'envoie à Trump",
+     "summary": "The US Senate approved a short-term spending bill to prevent a federal government shutdown, sending the measure to President Donald Trump for final signature. The stopgap legislation maintains current funding levels for three months, avoiding widespread disruptions at federal agencies and airports during the busy holiday travel season. Lawmakers passed the measure after intense negotiations over fiscal priorities and border funding extensions. While the short-term deal provides temporary stability, Congress still faces contentious debates early next year regarding long-term federal appropriations, spending caps, and national debt limits.",
+     "why": "Ce compromis temporaire évite une paralysie administrative immédiate aux États-Unis juste avant les fêtes de fin d'année.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/12/avec-les-panda-bonds-le-bresil-emprunte-en-yuans-pour-reduire-sa-dependance-aux-etats-unis_6821188_3234.html",
+     "headline": "Avec les « Panda bonds », le Brésil emprunte en yuans pour réduire sa dépendance aux Etats-Unis",
+     "headlineEn": "With 'Panda bonds', Brazil borrows in yuan to reduce its dependence on the United States",
+     "summary": "Le Brésil a fait ses premiers pas sur le marché obligataire chinois en émettant des « Panda bonds » libellés en yuans. Cette initiative s'inscrit dans la stratégie du président Luiz Inácio Lula da Silva visant à diversifier les sources de financement du pays et à limiter sa dépendance au dollar américain. Alors que les États-Unis accentuent leurs pressions économiques sur les nations commerçant avec Pékin, Brasilia cherche à renforcer ses liens financiers avec son premier partenaire commercial. Cette émission permet également aux entreprises brésiliennes d'accéder à des liquidités chinoises à des taux d'intérêt compétitifs.",
+     "why": "Le Brésil concrétise sa volonté de dédollarisation financière face aux pressions politiques de Washington.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Frankfurter Allgemeine Zeitung",
+     "lang": "de",
+     "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/markus-braun-schlussakt-fuer-mister-wirecard-201759977.html",
+     "headline": "Markus Braun: Schlussakt für Mister Wirecard",
+     "headlineEn": "Markus Braun: Final act for Mister Wirecard",
+     "summary": "Der langjährige Vorstandschef von Wirecard, Markus Braun, steht vor dem Abschluss seines Strafverfahrens im größten Betrugsfall der deutschen Nachkriegsgeschichte. Dem ehemaligen Dax-Manager wird vor Gericht geworfen, über Jahre hinweg Bilanzen gefälscht und Scheingeschäfte erfunden zu haben, um den Konzern künstlich aufzuwerten. Während die Staatsanwaltschaft eine mehrjährige Haftstrafe fordert, weist die Verteidigung die Hauptschuld weiterhin ab und stellt Braun als ein Opfer krimineller Rechensysteme dar. Das anstehende Urteil markiert das juristische Ende eines Skandals, der den Finanzplatz Deutschland nachhaltig erschüttert hat.",
+     "why": "Le verdict imminent conclut le plus grand scandale de fraude financière de l'histoire moderne de l'Allemagne.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
+     "headline": "Le Pérou a perdu près de 60 % de sa surface glacière en 62 ans en raison du réchauffement climatique, selon le ministère de l’environnement",
+     "headlineEn": "Peru has lost nearly 60% of its glacier surface in 62 years due to climate change, according to the environment ministry",
+     "summary": "Selon les données publiées par le ministère péruvien de l'environnement, le Pérou a perdu près de 60 % de la superficie de ses glaciers en 62 ans sous l'effet du réchauffement climatique. Rien qu'entre 2020 et 2024, la surface glaciaire s'est réduite de 70 kilomètres carrés, entraînant la disparition de 121 glaciers. Depuis 1962, plus de 1 630 glaciers ont définitivement disparu dans l'ensemble du pays. Les scientifiques alarment sur les conséquences désastreuses pour l'approvisionnement en eau douce de millions d'habitants et pour la stabilité des écosystèmes andins.",
+     "why": "La fonte accélérée des glaciers andins menace directement les réserves en eau douce et les écosystèmes de la région.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+     "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+     "headlineEn": "Ryanair et Jet2 touchées par une fuite de données concernant 575 000 passagers",
+     "summary": "European airlines Ryanair and Jet2 have confirmed significant cybersecurity breaches affecting personal information of roughly 575,000 passengers. Ryanair reported that approximately 500,000 customer records were exposed, while Jet2 stated that limited personal data for 75,000 travelers was impacted. Security teams identified unauthorized access to third-party customer support software utilized by both carriers. Data protection authorities in the UK and Europe have been notified, while both airlines urged passengers to remain vigilant against potential phishing attempts and unauthorized account activities.",
+     "why": "Cette cyberattaque massive rappelle les vulnérabilités liées aux prestataires informatiques tiers dans le secteur aérien.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-kenya-nairobi-pourrait-manquer-d-eau-d-ici-avril-2027",
+     "headline": "Kenya : Nairobi pourrait manquer d'eau d'ici avril 2027",
+     "headlineEn": "Kenya: Nairobi could run out of water by April 2027",
+     "summary": "La capitale du Kenya, Nairobi, fait face à une crise hydrique majeure causée par l'absence des pluies saisonnières habituelles de fin d'année. Le gouverneur Johnson Sakaja a appelé la population à rationner drastiquement sa consommation alors que le principal réservoir de la ville n'est rempli qu'à 47,5 %, contre 84 % l'an dernier. Sans changement significatif de consommation ou d'apports pluviométriques, les autorités préviennent que la métropole pourrait être privée d'eau d'ici avril 2027. Ce déficit dramatique illustre l'impact direct du dérèglement climatique et des phénomènes extrêmes en Afrique de l'Est.",
+     "why": "Le manque extrême de précipitations au Kenya met en péril l'approvisionnement en eau de millions d'habitants de la capitale.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "Euronews",
+     "lang": "en",
+     "url": "https://www.euronews.com/2026/12/12/anthony-joshua-beats-rival-tyson-fury-in-lackluster-bout-to-become-3-time-heavyweight-cham",
+     "headline": "Anthony Joshua beats rival Tyson Fury to become 3-time heavyweight champion in long-awaited fight",
+     "headlineEn": "Anthony Joshua bat son rival Tyson Fury et devient champion du monde poids lourds pour la troisième fois",
+     "summary": "British boxer Anthony Joshua defeated long-time rival Tyson Fury to claim the vacant WBA 'super' heavyweight title, becoming a three-time world champion. The highly anticipated bout in front of a packed stadium ended with Joshua securing a decisive victory on points after twelve rounds. This victory re-establishes the 37-year-old fighter at the summit of world boxing following years of intense speculation surrounding their rivalry.",
+     "why": "Anthony Joshua réaffirme son statut au sommet de la boxe mondiale en décrochant une troisième couronne mondiale.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Repubblica",
+     "lang": "it",
+     "url": "https://www.repubblica.it/sport/sci/2026/12/12/news/sofia_goggia_discesa_terza_beaver_creek_70_podio_in_carriera-425791373/",
+     "headline": "Sofia Goggia cresce ancora in discesa: è terza a Beaver Creek, 70° podio in carriera",
+     "headlineEn": "Sofia Goggia still growing in downhill: third in Beaver Creek, 70th career podium",
+     "summary": "La sciatrice bergamasca Sofia Goggia ha conquistato il terzo posto nella discesa libera di Beaver Creek, ottenendo il suo settantesimo podio in carriera in Coppa del Mondo. La gara è stata vinta dall'austriaca Cornelia Hütter. Nonostante una pista particolarmente impegnativa e condizioni meteo difficili, la campionessa italiana ha sfoderato una prestazione grintosa, confermando la sua straordinaria continuità al vertice dello sci alpino internazionale.",
+     "why": "Sofia Goggia franchit un cap historique avec son 70e podium en Coupe du monde de ski alpin.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 27,
+  "of": 29,
+  "items": 241,
+  "skipped": [
+   "Euronews (FR): HTTP 406",
+   "Foreign Affairs (EN)"
+  ]
+ },
+ "words": 4210,
+ "readMin": 21,
+ "storyCount": 25
+}
