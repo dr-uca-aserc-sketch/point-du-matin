@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-14",
+ "kind": "daily",
+ "heat": 0.8,
+ "oneThing": "The G20 summit opened in Florida under deep divisions over tariffs and Ukraine, as world leaders pushed back against virtual statements by Vladimir Putin.",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Explosions dans une usine d'explosifs en Serbie",
+   "change": "Les procureurs serbes ont ouvert une enquête visant à déterminer les causes du sinistre à Barič ayant fait 14 morts, sans exclure l'hypothèse d'un sabotage."
+  },
+  {
+   "n": "02",
+   "thread": "Séisme dans la province du Gansu en Chine",
+   "change": "Le bilan du tremblement de terre s'est alourdi à au moins 61 morts et 120 blessés, les secours affrontant des températures glaciales."
+  },
+  {
+   "n": "03",
+   "thread": "Adoption du budget et crise de la dette au Sénégal",
+   "change": "Le président Bassirou Diomaye Faye a promulgué le budget 2027 par décret afin de contourner l'Assemblée nationale et débloquer les crédits du FMI."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "Géoéconomie",
+   "source": "Reuters",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3RibGlMTGc1UEpsbVJobDRrcWFjRWF5ZlBZdlV0aGdLcW5qc3RQUFJSMnVlWmdEaTZKelN6YUpqbFVDWmQ1VlY0ajNGbXpnbDF1TV85M0E1OVFGODRzc1dRS2c5YzI4VHI1a1NSVTJYeTlxVnJ1X1VqNThYdldKc0lGaURlUWFCV0xBT0k0V1ZfMXdvZFpFSw?oc=5",
+   "headline": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
+   "headlineEn": "Xi et Trump divisés sur les tarifs douaniers avant les discussions commerciales au sommet du G20",
+   "contested": "Alors que Vladimir Poutine a affirmé lors du sommet que la Russie n'avait pas envahi l'Ukraine et s'est dit prêt à discuter de la paix tout en dénonçant les sanctions occidentales, les dirigeants européens comme Giorgia Meloni et Andy Burnham ont vivement rejeté ses propos et l'ont enjoint de mettre fin aux combats.",
+   "why": "Le sommet du G20 met en lumière les profondes tensions commerciales et géopolitiques entre Washington, Pékin et les capitales européennes.",
+   "stat": "76%",
+   "statLabel": "part des émissions mondiales de gaz à effet de serre représentée par les pays du G20",
+   "chart": null,
+   "paras": [
+    "The Group of Twenty summit opened in Miami under intense geopolitical friction as world leaders gathered at US President Donald Trump’s Florida resort. Disagreements quickly surfaced between major global powers over international trade policies, artificial intelligence regulation, and the ongoing war in Ukraine. While President Trump sought to highlight potential bilateral commercial deals, including negotiations with India and energy shipments to China, broader consensus remained elusive. Tensions were further amplified by the virtual participation of Russian President Vladimir Putin, whose address drew immediate pushback from several European heads of state present at the summit venue.",
+    "Trade discussions dominated the early sessions, with President Donald Trump and Chinese President Xi Jinping displaying sharp differences regarding tariff strategies. President Xi advocated for unfettered international commerce and cautioned European nations against attempting to exclude China from global supply chains, noting that current economic friction represented temporary challenges. Meanwhile, Washington promoted bilateral agreements, with reports indicating an impending trade deal with India and talks regarding American crude oil exports to China. However, European delegates expressed growing concern over rising protectionist measures, warning that escalating tariffs and economic fragmentation could undermine global market stability.",
+    "The diplomatic climate grew particularly tense when Russian President Vladimir Putin addressed the assembly via videoconference. In his remarks, Putin disputed characterizations of Russia’s military actions in Ukraine as an invasion and launched a vigorous critique against Western economic sanctions. He claimed Moscow remained open to pursuing a peaceful settlement involving Kyiv, Washington, and European partners. However, Russian Foreign Minister Sergey Lavrov represented the nation in person at the Florida gathering, though he was notably absent from the traditional official group photograph taken with other world leaders on Monday.",
+    "European leaders reacted with sharp disapproval to the statements delivered by the Russian leader during the summit proceedings. Italian Prime Minister Giorgia Meloni forcefully rejected Moscow’s rhetoric and urged President Putin to finally come to the negotiation table to end hostilities. Similarly, Greater Manchester Mayor Andy Burnham, attending as part of the British delegation, called directly on Russia to halt the killing immediately. The European representatives emphasized that any durable peace framework must respect Ukrainian sovereignty, rejecting attempts by Moscow to reframe the conflict while economic sanctions against Russia remain active.",
+    "Beyond security matters, global leaders grappled with emerging technological challenges, particularly regarding the governance and deployment of artificial intelligence. Finnish President Alexander Stubb issued a stark warning during summit sessions, cautioning attendees about potential catastrophic risks associated with unmanaged artificial intelligence development over the coming months. Discussions highlighted a deep divide among nations over regulatory frameworks, with some countries favoring strict oversight while others pushed for rapid industrial adoption. The debate underscored how rapidly advancing technology has become a central axis of international competition alongside traditional commercial and military concerns.",
+    "Notably absent from the Miami agenda was any formal discussion regarding global climate change and emissions reductions. Reports indicated that the host administration prohibited climate topics from international meetings, redirecting focus toward traditional energy production and commercial ties. This omission sparked criticism from environmental observers, who pointed out that G20 nations collectively account for seventy-six percent of global greenhouse gas emissions. As the two-day summit continues, the stark contrast between American priorities and those of European and international partners underscores a rapidly shifting landscape in multilateral diplomacy."
+   ]
+  },
+  {
+   "desk": "Environnement",
+   "source": "France 24",
+   "lang": "FR",
+   "paywalled": false,
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-raoni-l-embl%C3%A9matique-chef-indig%C3%A8ne-br%C3%A9silien-est-d%C3%A9c%C3%A9d%C3%A9",
+   "headline": "Le chef Raoni, fervent défenseur de l'Amazonie au Brésil, est décédé",
+   "headlineEn": "Chief Raoni, fierce defender of the Amazon in Brazil, has died",
+   "contested": "",
+   "why": "La mort du cacique kayapo marque la disparition d'une figure historique mondiale de la lutte pour la préservation de la forêt amazonienne.",
+   "stat": "94",
+   "statLabel": "âge du chef indigène kayapo Raoni Metuktire à son décès",
+   "chart": null,
+   "paras": [
+    "Le chef indigène kayapo Raoni Metuktire, figure emblématique de la défense de la forêt amazonienne et des droits des peuples autochtones du Brésil, s'est éteint à l'âge de 94 ans dans l'État du Mato Grosso. Le patriarche a passé ses derniers jours au sein de sa communauté à Peixoto de Azevedo, à environ mille cinq cents kilomètres au nord de la capitale Brasilia. Sa disparition survient seulement un mois après que le gouvernement brésilien a officiellement reconnu les droits territoriaux historiques de sa tribu sur leurs terres ancestrales.",
+    "Pendant plusieurs décennies, Raoni s'est imposé comme un porte-parole infatigable de la cause environnementale mondiale. Sa notoriété internationale a véritablement débuté à la fin des années 1970 avec la sortie d'un film documentaire marquant consacré à son combat pionnier contre la déforestation de l'Amazonie. Reconnaissable entre tous grâce à son grand plateau labial traditionnel et sa coiffe de plumes jaunes, le cacique a arpenté le monde pour sensibiliser l'opinion publique et les décideurs politiques à l'urgence de préserver la plus grande forêt tropicale de la planète.",
+    "En 1987, la campagne médiatique menée par Raoni a pris une dimension internationale majeure grâce à sa collaboration avec le chanteur britannique Sting. Ensemble, ils ont parcouru des dizaines de pays, rencontrant des chefs d'État, des souverains et des responsables d'organisations internationales pour solliciter des fonds et exiger la protection des terres indigènes. Cette tournée mondiale historique a permis de lever des moyens financiers considérables et de braquer les projecteurs des médias internationaux sur la destruction systématique du poumon vert de la Terre par les activités de déforestation.",
+    "Tout au long de son existence, le leader kayapo s'est opposé avec détermination aux projets d'infrastructures dévastateurs pour l'écosystème amazonien, tels que les barrages hydroélectriques et les fermes d'élevage extensif. Il dénonçait avec fermeté les invasions illégales de bûcherons, d'orpailleurs et de grands propriétaires terriens qui menacent quotidiennement la survie des peuples autochtones. Pour Raoni, la protection de la forêt brésilienne n'était pas seulement une question d'écologie régionale, mais un enjeu vital pour la régulation du climat mondial et l'avenir de l'humanité entière.",
+    "La mort de Raoni Metuktire suscite une immense vague d'émotion et d'hommages à travers le Brésil ainsi que dans la communauté internationale. De nombreux dirigeants politiques et mouvements écologistes saluent la mémoire d'un homme d'exception dont la fermeté morale et le charisme ont inspiré des générations de militants. Sa disparition laisse un vide immense au sein du mouvement indigène brésilien, alors que les pressions environnementales sur l'Amazonie demeurent particulièrement vives et que les droits des communautés locales restent fréquemment contestés par des intérêts économiques.",
+    "L'héritage laissé par le cacique Kayapo s'inscrit désormais durablement dans l'histoire de la protection de l'environnement et de la justice sociale. Son combat a permis de consolider la démarcation de millions d'hectares de forêts préservées au Brésil, constituant un rempart essentiel contre le réchauffement climatique. Les leaders indigènes émergents ont promis de poursuivre son œuvre et d'assurer la défense des territoires menacés. La mémoire de Raoni rappelle à la communauté internationale que la préservation des forêts tropicales demeure indissociable du respect des droits des peuples qui y vivent."
+   ]
+  },
+  {
+   "desk": "Moyen-Orient",
+   "source": "BBC",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+   "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+   "headlineEn": "Le nouveau cabinet israélien approuve une commission d'enquête sur l'attaque du 7 octobre 2023",
+   "contested": "",
+   "why": "Le nouveau gouvernement de Gadi Eisenkot entame un tournant politique majeur en ouvrant des enquêtes officielles sur les failles sécuritaires.",
+   "stat": "251",
+   "statLabel": "otages enlevés vers la bande de Gaza lors de l'attaque du 7 octobre 2023",
+   "chart": null,
+   "paras": [
+    "Israel’s new cabinet, led by Prime Minister Gadi Eisenkot, has officially approved the establishment of an independent commission of inquiry to investigate the state’s political and intelligence failures regarding the October 7, 2023 attack. This decision marks the first time Israeli authorities will launch a comprehensive official inquiry into the circumstances that enabled Hamas-led militants to breach border defenses. The move fulfills a central campaign pledge made by Eisenkot, who promised voters that high-ranking political and military leadership would be held accountable for the deadly security breakdown.",
+    "The investigation will focus on security flaws and operational misjudgments preceding the assault, which resulted in approximately 1,200 deaths and the abduction of 251 hostages into Gaza. Beyond examining border vulnerabilities, the commission’s mandate extends to analyzing the decision-making process of former Prime Minister Benjamin Netanyahu during his tenure. Investigators are expected to scrutinize sensitive intelligence assessments, military readiness protocols, and the subsequent high-level government handling of negotiations aimed at securing the release of Israeli captives, forty-three of whom died in captivity.",
+    "The announcement of the official probe has been eagerly anticipated for over three years by families of victims and hostages who repeatedly demanded transparency. Previous government officials had resisted launching a broad independent inquiry while active military operations were ongoing, drawing persistent public criticism. By initiating the investigation immediately upon taking office, Prime Minister Eisenkot aims to restore public trust in state institutions. However, political analysts note that the findings could trigger significant political fallout and reshape domestic perceptions of past leadership decisions.",
+    "Simultaneously, the new administration in Jerusalem is moving rapidly to recalibrate its diplomatic relations with international partners. Prime Minister Eisenkot has expressed strong commitment to strengthening the alliance with the United States, describing Washington as the central pillar of Israeli national security. Reports indicate that Eisenkot is already preparing to travel to Florida next week for high-level meetings with US President Donald Trump at Mar-a-Lago, signaling an effort to align strategic goals and repair diplomatic strains that developed under the previous government.",
+    "Despite these policy shifts, the new Israeli government faces immediate domestic challenges and ongoing social friction. Overnight demonstrations erupted in several cities, where thousands of protesters gathered to voice discontent with the new political coalition. While Eisenkot has pledged to heal internal political divisions and rebuild national unity, the rapid implementation of policy changes has underscored deep polarizations within Israeli society. Managing domestic dissent while conducting a politically sensitive investigation into state failures will test the coalition’s stability during its initial weeks.",
+    "On the international front, Western powers have closely observed the transition, viewing the new government’s actions as an opportunity to reset diplomatic ties. Analysts point out that Eisenkot’s approach toward regional security, including relations with Iran and neighbor states, emphasizes potential diplomatic avenues alongside traditional defense postures. By combining internal accountability through the October 7 inquiry with active international engagement, the new Israeli leadership attempts to project stability and strategic clarity both at home and across the broader Middle Eastern region."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "Luxemburger Wort",
+     "lang": "DE",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzhqUGF4NWVsbmRlMEVQS2tkcEkwNDBlUFFXS2Q0Z1lsdlB3bEMyVi1GZEFCWkRJV011WTNJUjA5Q0xqQjVSckNOYlpieWd0VzRSTGJEQnZPUGllS3ZnZ3VKcExfUnFBUk5VTXBhd2JUREpOZ0k3YXBUaUREVDVCLVNJdExRNTJJWGp3ZEVnTnRjVnVwcFBSYXh0RnlhMUU?oc=5",
+     "headline": "Wo Carole Hartmann bei den Staatsfinanzen ansetzen will",
+     "headlineEn": "Où Carole Hartmann souhaite intervenir concernant les finances publiques",
+     "summary": "In der anhaltenden Debatte über die künftige Orientierung der luxemburgischen Finanzpolitik hat die DP-Fraktionschefin Carole Hartmann detaillierte Schwerpunkte für eine nachhaltige Konsolidierung des nationalen Staatshaushalts vorgelegt. Sie betont dabei ausdrücklich die Notwendigkeit, das kontinuierliche Ausgabenwachstum in den öffentlichen Verwaltungen konsequenter zu steuern und gezielte Effizienzsteigerungen im gesamten Staatsapparat durchzusetzen. Zudem hebt Hartmann hervor, dass bestehende strukturelle Fehlanreize im Steuersystem schrittweise abgebaut werden müssen, um die internationale Wettbewerbsfähigkeit des Luxemburger Wirtschaftsstandorts dauerhaft zu garantieren. Während Vertreter der Opposition vor spürbaren Kürzungen im Sozialbereich warnen, verteidigt die parlamentarische Sprecherin diesen Kurs als unverzichtbare Voraussetzung zur Sicherung künftiger Investitionen.",
+     "why": "La gestion des finances publiques et les choix budgétaires au Luxembourg conditionnent directement la marge de manœuvre économique du gouvernement.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "FR",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQekNVdkZ6OGlzMk5Ea0ctWWp3RnM3WVN5bWs2Mnk2VDNKV202b0JEdGNBMjBtNUdoUV9rQmtaVnV3QjZWS0dybXJydDMtSFJLaG1kME1TTUVkWURlVlU0VXRicmlQYWlJUGI0WFFkeHczNjU3M1pabFpNWldfc1AwMlNVdjBBX3B6Y2hNQw?oc=5",
+     "headline": "Un temps classée, son classement fut annulée par la justice: La Villa Marx à Belair bientôt rasée",
+     "headlineEn": "Once listed, its historic status was annulled by court: Villa Marx in Belair soon to be demolished",
+     "summary": "Située dans le quartier résidentiel de Belair à Luxembourg, la célèbre Villa Marx s'apprête à être définitivement démolie après une longue bataille judiciaire. Un temps protégée par un classement aux monuments historiques, la bâtisse avait vu cette protection juridique annulée par les juridictions administratives à la suite d'un recours. Cette décision ouvre désormais la voie à la réalisation d'un projet immobilier moderne sur cette parcelle très convoitée de la capitale. La disparition imminente de cet édifice emblématique suscite de vives réactions parmi les riverains et les défenseurs du patrimoine local, qui déplorent l'érosion progressive du cadre bâtis.",
+     "why": "Le sort du patrimoine architectural face aux impératifs d'aménagement urbain et d'immobilier demeure un sujet de tension dans la capitale.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "DE",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbWlmZGJsMzgxRkxPM3hPdUFkM0xValJlamRveVEtMDYtSW1FUl9EdGl5XzlXVmcxaDZ2dnJfZV8tN201SWs1WkJsX25ha3o0Tm15NGdkN0lCc3ZCT0cwaUZVQlQzZWxnQmM2ODkyUC1qLVJtVTBhZUstUUtDXzgtdFRIRnJIYUREaktBNWFDTQ?oc=5",
+     "headline": "Tram-Ausbau nimmt nächste Hürde",
+     "headlineEn": "L'extension du réseau de tramway franchit une nouvelle étape",
+     "summary": "Das ambitionierte Großprojekt zum weiteren Ausbau des Luxemburger Straßenbahnnetzes hat am Montag eine entscheidende parlamentarische Etappe erfolgreich gemeistert. Die zuständigen Fachausschüsse der Abgeordnetenkammer gaben nach eingehender Prüfung der finanziellen und technischen Unterlagen einhellig grünes Licht für die nächsten Bauabschnitte. Diese geplanten Streckenerweiterungen sollen wichtige Wohn- und Gewerbegebiete im direkten Umfeld der Hauptstadt anbinden und das stark ausgelastete Bussystem spürbar entlasten. Trotz vereinzelter Kritik an den absehbaren Verkehrsbehinderungen während der Bauphase unterstrichen die Regierungsvertreter die zentrale Rolle der Tram für die künftige Mobilitätsstrategie des Landes vor der anstehenden Plenarabstimmung.",
+     "why": "Le développement du réseau de tramway constitue la clé de voûte de la politique de mobilité et de décongestion des transports au Luxembourg.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "BBC News",
+     "lang": "EN",
+     "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+     "headline": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+     "headlineEn": "La Russie confirme des trêves pour Noël et le Nouvel An en Ukraine",
+     "summary": "The Russian Ministry of Defence has formally confirmed three separate 48-hour ceasefires covering the upcoming Christmas and New Year holiday periods in Ukraine. According to Russian officials, military operations will be temporarily paused to allow for a brief respite along the frontline, provided Ukrainian forces reciprocate the gesture. Ukrainian leadership has expressed willingness to observe the temporary halt in fighting while remaining cautious about potential tactical repositioning by Russian troops. European leaders and international observers welcomed the announcement as a rare humanitarian opportunity, though they reiterated calls for a comprehensive and permanent end to the conflict.",
+     "why": "Ces trêves ponctuelles offrent un répit humanitaire temporaire sur le front, même si les perspectives d'un accord de paix durable restent incertaines.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcElOa001RzlkbEpuXzVGMzVrOTZwSEdjQlZnRVBBbGxvdHRYcV9tY2toSmQ0b1dVbjZGQktTRXJBb1BGWmRSQkJOSk1yOXg1NzhGY1lfbi1kOU4yNGZtMUJfOXRhaS1IQURRMFo4cUxMX1UwVTFKUTF1WExaZGxqUlcxYmE3M0ZKaW1ST3Y2ekRsNFB0bnFuRFA0VUtFV0Y4TlJKVUJwVWs2Yy04MktKSVpUSE1vX0w5cUFUZWx1SUJ1amp0SkVLS2pWcmZ2TnpuTHByWQ?oc=5",
+     "headline": "EU states agree on new sanctions against Russia, target Moscow's answer to Starlink",
+     "headlineEn": "L'UE s'accorde sur de nouvelles sanctions contre la Russie et vise le rival russe de Starlink",
+     "summary": "European Union member states have reached an agreement on a new package of sanctions aimed at further restricting Russia's economic and technological capabilities. The latest measures specifically target Moscow's satellite communications network, developed as a domestic alternative to Starlink, to disrupt military logistics and battlefield communications. Additionally, the package reinforces restrictions against third-country entities aiding Russia in evading existing trade embargos and energy price caps. European diplomats emphasized that these targeted sanctions demonstrate the bloc's unwavering determination to weaken the Kremlin's war machine while tightening enforcement across global supply chains.",
+     "why": "L'Union européenne renforce la pression économique et technologique sur Moscou pour entraver ses capacités de communication militaires et de contournement des sanctions.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "EN",
+     "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf",
+     "headline": "Serbian prosecutors probe deadly blast at explosives factory",
+     "headlineEn": "Le parquet serbe enquête sur l'explosion mortelle dans une usine d'explosifs",
+     "summary": "Criminal prosecutors in Serbia have formally launched a comprehensive investigation into the catastrophic explosions that devastated a major defense manufacturing plant near Belgrade. The disaster resulted in multiple fatalities, hundreds of injuries, and extensive destruction to surrounding residential neighborhoods, prompting the government to declare a national period of mourning. Defense officials stated that while technical failure or human error remain primary lines of inquiry, investigators are actively examining whether deliberate sabotage contributed to the blast. The incident has raised critical questions regarding industrial safety standards and security protocols across the region.",
+     "why": "Cet accident industriel majeur survenu chez le principal producteur d'armement des Balkans suscite des craintes quant à la sécurité des infrastructures et à de potentiels actes de sabotage.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera",
+     "lang": "EN",
+     "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
+     "headline": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+     "headlineEn": "La coalition au Yémen lance des dizaines d'attaques contre les Houthis sur le front de Taïz",
+     "summary": "Military forces supporting the pro-government coalition in Yemen have executed dozens of coordinated strikes targeting Houthi positions along the frontline surrounding the city of Taiz. The intense offensive aims to dismantle fortified artillery emplacements and break the prolonged blockade imposed by Houthi fighters on the strategic urban center. Local sources report heavy fighting and artillery exchanges, resulting in significant casualties on both sides and driving additional civilian displacement. Humanitarian organizations warned that the renewed surge in violence threatens to disrupt vital aid deliveries to trapped populations and further derail fragile diplomatic negotiations.",
+     "why": "L'escalade des affrontements autour de Taïz ravive les tensions militaires au Yémen et menace d'aggraver la crise humanitaire régionale.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcElOa001RzlkbEpuXzVGMzVrOTZwSEdjQlZnRVBBbGxvdHRYcV9tY2toSmQ0b1dVbjZGQktTRXJBb1BGWmRSQkJOSk1yOXg1NzhGY1lfbi1kOU4yNGZtMUJfOXRhaS1IQURRMFo4cUxMX1UwVTFKUTF1WExaZGxqUlcxYmE3M0ZKaW1ST3Y2ekRsNFB0bnFuRFA0VUtFV0Y4TlJKVUJwVWs2Yy04MktKSVpUSE1vX0w5cUFUZWx1SUJ1amp0SkVLS2pWcmZ2TnpuTHByWQ?oc=5",
+     "headline": "EU states agree on new sanctions against Russia, target Moscow's answer to Starlink",
+     "headlineEn": "L'UE approuve de nouvelles sanctions contre la Russie visant l'équivalent russe de Starlink",
+     "summary": "European Union member states have officially agreed on a fresh package of sanctions directed against Russia as Moscow continues its military operations in Ukraine. The latest measures specifically focus on targeting Russia's satellite communications network developed as an alternative to SpaceX's Starlink system. European diplomats stated that these targeted measures aim to disrupt critical battlefield communication channels and restrict technical equipment transfers to the Russian armed forces. The new sanctions package also introduces tighter trade restrictions on dual-use technology and adds several key defense sector entities to the EU blacklist.",
+     "why": "En ciblant les infrastructures de communication stratégiques de Moscou, l'UE cherche à restreindre les capacités technologiques et militaires russes.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "DE",
+     "url": "https://www.dw.com/de/der-internationale-strafgerichtshof-bekommt-den-sacharow-preis/a-80218028?maca=de-rss-de-all-1119-rdf",
+     "headline": "Der Internationale Strafgerichtshof bekommt den Sacharow-Preis",
+     "headlineEn": "International Criminal Court receives Sakharov Prize",
+     "summary": "Das Europäische Parlament hat den Internationalen Strafgerichtshof mit dem renommierten Sacharow-Preis für geistige Freiheit ausgezeichnet. Mit dieser Entscheidung würdigt die EU-Institution den unermüdlichen Einsatz des Gerichtshofs für globale Gerechtigkeit und die konsequente Ahndung von Völkerrechtsverbrechen auf internationaler Ebene. Die symbolträchtige Auszeichnung erfolgt zu einem kritischen Zeitpunkt, in dem das in Den Haag ansässige Tribunal unter erheblichem politischem Druck steht, insbesondere durch angekündigte Sanktionen seitens der Vereinigten Staaten. Europäische Abgeordnete hoben nachdrücklich hervor, dass die Unabhängigkeit und Handlungsfähigkeit der internationalen Justiz geschützt werden müssen, um Straflosigkeit bei schweren Verbrechen wirksam zu verhindern.",
+     "why": "Cette distinction souligne le soutien du Parlement européen au droit international face aux pressions politiques et aux sanctions américaines.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "FR",
+     "url": "https://www.lemonde.fr/international/article/2026/12/14/l-arrivee-au-pouvoir-de-la-droite-et-de-l-extreme-droite-en-espagne-bloque-plusieurs-reformes-en-europe_6821624_3210.html",
+     "headline": "L’arrivée au pouvoir de la droite et de l’extrême droite en Espagne bloque plusieurs réformes en Europe",
+     "headlineEn": "Right and far-right's rise to power in Spain blocks several European reforms",
+     "summary": "Contrairement aux usages politiques observés au sein des institutions communautaires, la nouvelle coalition entre la droite et l'extrême droite en Espagne utilise la période de transition du pouvoir pour geler plusieurs négociations législatives clés en Europe. Ce blocage tactique entrave l'avancement de réformes européennes d'envergure, notamment dans le domaine des réglementations environnementales. Cette situation inédite offre une opportunité stratégique à la première ministre italienne Giorgia Meloni pour accentuer sa pression sur les Vingt-Sept. L'Italie s'efforce ainsi de faire pencher les compromis environnementaux européens vers des positions nettement plus conservatrices et favorables aux industriels.",
+     "why": "Le basculement politique en Espagne modifie l'équilibre des forces au sein de l'UE et renforce les positions conservatrices sur les questions environnementales.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "Repubblica",
+     "lang": "IT",
+     "url": "https://www.repubblica.it/economia/2026/12/14/banconote_euro_bce_fiumi_uccelli_lagarde-425794971/",
+     "headline": "Bce, ecco come saranno le nuove banconote dell’euro: vince il tema Fiumi e uccelli",
+     "headlineEn": "ECB reveals new euro banknotes design featuring rivers and birds",
+     "summary": "La Banca Centrale Europea ha annunciato la scelta del nuovo design per le future banconote in euro, selezionando il tema incentrato su fiumi e uccelli. La decisione è giunta al termine di un'ampia consultazione pubblica avviata lo scorso luglio, che ha coinvolto quasi dieci milioni di cittadini residenti nella zona euro. Il pubblico ha preferito elementi naturali e ambientali rispetto all'ipotesi di raffigurare personaggi storici europei sui biglietti. La Presidente Christine Lagarde ha presentato la proposta vincente, precisando che le nuove banconote rinnovate entreranno ufficialmente in circolazione all'inizio degli anni Trenta.",
+     "why": "Ce changement de visuel pour les billets en euros marque une étape symbolique importante dans l'identité fiduciaire de la zone euro pour la prochaine décennie.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR3diUFU2Wl95T08yeFpGQXBwVmdiVFdtc2VyejMzTno2ZVI3VXYtU0VmV21iVElxLWhGMF9JaWZNX1FYVnkwcmktYUNVdWhKV0dwaHhzODVKUzk0M25JY0VLR0Z5YXZ1VGpNTm1PLW1Kem5JZzJPQnNlN3FVYWVXeEFDWVBjSjVEajU2THl6aDFKRnRUeVF0ZDJWWW9MVXA2UXFiMG1xUjNmUi16RE8xcmRERjNoVXJfQXR2b1lqbUJrZU85QktaRTJBSC1CZw?oc=5",
+     "headline": "Apollo's £5.7 billion easyJet bid set to win easy EU antitrust nod, European Commission filing indicates",
+     "headlineEn": "L'offre d'Apollo de 5,7 milliards de livres sur easyJet en passe d'obtenir le feu vert de l'UE",
+     "summary": "Private equity firm Apollo Global Management is on track to secure unconditional antitrust approval from the European Commission for its 5.7 billion pound takeover bid of British budget airline easyJet. According to regulatory filings published by the EU executive body, preliminary competition assessments revealed no significant market distortion risks. The proposed acquisition reflects growing private equity appetite for European aviation assets following post-pandemic restructuring. EU competition regulators are expected to deliver their formal decision by early next month, paving the way for one of the largest airline buyouts in recent European commercial aviation history.",
+     "why": "La concrétisation de ce rachat majeur par un fonds d'investissement privé pourrait restructurer le secteur aérien européen à bas coût.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "FAZ",
+     "lang": "DE",
+     "url": "https://www.faz.net/aktuell/finanzen/merkur-privatbank-braucht-hilfe-einlagensicherungsfonds-stuetzt-mit-175-millionen-euro-201773486.html",
+     "headline": "Merkur braucht Hilfe: Ein erster Warnschuss für Banken im Immobiliengeschäft",
+     "headlineEn": "Merkur Privatbank needs support: A first warning shot for real estate banking",
+     "summary": "Die deutsche Merkur Privatbank muss wegen schwere Belastungen im gewerblichen Immobiliengeschäft finanziell gestützt werden. Der Einlagensicherungsfonds des privaten Bankengewerbes stellt einen Betrag von 175 Millionen Euro bereit, um die Finanzinstitut abzusichern, während auch die Aktionäre frisches Kapital nachschießen. Die Turbulenzen bei dem Geldhaus verdeutlichen die wachsenden Risiken für Finanzinstitute, die stark auf dem schwächelnden Immobilienmarkt engagiert sind. Branchenbeobachter werten den Vorfall als deutlichen Warnschuss für den gesamten Bankensektor, da anhaltende Leerstände und gesunkene Objektbewertungen zunehmend auf die Bilanzen kleinerer und spezialisierter Kreditinstitute durchschlagen.",
+     "why": "Le sauvetage financier de Merkur Privatbank met en lumière la vulnérabilité croissante des banques exposées aux difficultés du marché immobilier allemand.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1ZEpVQ3ZhVF9zVy0taGR6dzh6TmFPeUZXTW5ob2hZNnBUb3NwTGttU1BIblc5TS1lMDg3YTdJWndRYk9SMA?oc=5",
+     "headline": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+     "headlineEn": "L'autorité britannique de la concurrence ordonne à Meta d'autoriser les agents d'IA concurrents sur WhatsApp",
+     "summary": "The United Kingdom's Competition and Markets Authority has issued a binding directive instructing Meta to allow third-party artificial intelligence agents onto its WhatsApp messaging platform. Regulators determined that Meta's practice of restricting access exclusively to its own proprietary AI assistants creates unfair competition and stifles technological innovation. Under the new ruling, Meta must establish interoperable technical standards enabling rival AI developers to offer their automated services to British users. Antitrust officials emphasized that dominant digital platforms cannot leverage ecosystem control to foreclose consumer choice in the rapidly emerging market for personal AI assistants.",
+     "why": "Cette décision réglementaire vise à empêcher le verrouillage des plateformes de messagerie par les géants technologiques au détriment de l'innovation d'IA tierce.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWlZaVFNyTkJWNU9ZNWpBemo1UFVyY0tmWnY2OWtaQTZJckl0aTQ0UUo3VXF3MXRtekVUQ2FQNGVjLXI2WW9ZcDZQTVVQeWNTSE9iZ1ZQaklFRXRZb1p2ZDFGeGE2OEZPUENvSWpmZjVVUk5wWV81X2RwaU1YQWdrN0RfZ2ZZd2pFUmFremM1ZkJvQU1rZW1RWDNYdUd5Ml9uaFVTSQ?oc=5",
+     "headline": "Google launches Gemini AI assistant to handle emails and errands",
+     "headlineEn": "Google lance l'assistant d'IA Gemini pour gérer les courriels et les tâches quotidiennes",
+     "summary": "Google has officially unveiled an enhanced version of its Gemini artificial intelligence assistant, designed to autonomously manage user communications and daily personal errands. The updated system integrates deeply with Google Workspace applications, allowing the AI agent to draft complex emails, organize calendar schedules, and perform multi-step digital tasks on behalf of users. Company executives demonstrated how Gemini processes natural language commands to summarize inbox threads and coordinate logistics across various consumer web applications. The launch represents Google's strategic push to stay competitive against rivals like OpenAI and Anthropic in deploying functional AI agents.",
+     "why": "L'automatisation des tâches quotidiennes par l'IA marque un tournant direct dans l'intégration des agents autonomes au sein des outils grand public.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "DE",
+     "url": "https://www.dw.com/de/ecuador-ruft-wegen-el-niño-den-nationalen-notstand-aus/a-80220552?maca=de-rss-de-all-1119-rdf",
+     "headline": "Ecuador ruft wegen El Niño den nationalen Notstand aus",
+     "headlineEn": "Ecuador declares national emergency due to El Niño",
+     "summary": "Die Regierung von Ecuador hat angesichts extremer Wetterereignisse im Zusammenhang mit dem Klimaphänomen El Niño den nationalen Notstand ausgerufen. Nach Angaben von Meeres- und Klimaforschern fällt die aktuelle Phase von El Niño in diesem Jahr so außergewöhnlich intensiv aus, dass bisherige Messskalen überschritten werden. Die extremen Regenfälle und Überschwemmungen haben bereits massive Schäden an der Infrastruktur und in der Landwirtschaft des südamerikanischen Landes verursacht. Der Ausnahmezustand ermöglicht es der Staatsführung, Notfallkredite freizugeben und Rettungskräfte sowie das Militär in den am stärksten betroffenen Regionen für Sofortmaßnahmen und den Katastrophenschutz einzusetzen.",
+     "why": "La sévérité exceptionnelle des phénomènes climatiques impose des mesures d'urgence face aux dégâts écologiques et économiques dévastateurs.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "Repubblica",
+     "lang": "IT",
+     "url": "https://www.repubblica.it/sport/calcio/2026/12/14/news/francesco_acerbi_annuncio_ritiro-425795581/",
+     "headline": "Francesco Acerbi si ritira: “Il mio traguardo più grande è stato non aver mai smesso di lottare”",
+     "headlineEn": "Francesco Acerbi retires: 'My greatest achievement was never giving up'",
+     "summary": "L’esperto difensore italiano Francesco Acerbi ha annunciato ufficialmente il suo ritiro dal calcio giocato attraverso una lettera aperta. Nel corso della sua carriera ha vestito le maglie di Inter, Lazio e Milan, conquistando importanti trofei e difendendo i colori della Nazionale. Acerbi ha ricordato con emozione anche la sua personale e vinta battaglia contro il tumore, confermando l'intenzione di voler rimanere attivo all'interno del mondo del pallone con nuove funzioni dirigenziali o tecniche.",
+     "why": "Le départ à la retraite d'un défenseur emblématique marque la fin d'un parcours personnel et sportif inspirant au sommet du football italien.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkZLcmhFN2dhMFZoM1J5czdFaHFraWo3OU54ejBBYUpESXhmTC1uWUpJRXpJeTVHQkRCMGlrOUNOM1JIM3h4OC16VkFkbVdmaGM5Zi1idXJPM0swTjk0c184ekxsNThKd2JuRDJmQlF4M3FOalRpYUpiX2x1Q3ZhZV80V0oyTXJpOU54WV8wY1ZMalhFbGtJVjRBX2kwSXdPbmc?oc=5",
+     "headline": "Olympic figure skating champion Alysa Liu is voted AP Female Athlete of the Year",
+     "headlineEn": "La championne olympique de patinage artistique Alysa Liu élue athlète féminine de l'année par l'AP",
+     "summary": "Olympic figure skating champion Alysa Liu has been selected as the Associated Press Female Athlete of the Year following a remarkable season on the international ice. Members of the news organization voted Liu for the prestigious annual award in recognition of her historic performances and championship victories. The accolade highlights Liu's triumphant return to elite international competition, where her technical precision and artistic execution earned top honors across major global skating events.",
+     "why": "Cette reconnaissance souligne les performances d'une athlète d'exception au sommet de la scène internationale de patinage artistique.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 27,
+  "of": 29,
+  "items": 253,
+  "skipped": [
+   "Reuters (FR)",
+   "Euronews (FR): HTTP 406"
+  ]
+ },
+ "words": 3856,
+ "readMin": 19,
+ "storyCount": 21
+}
