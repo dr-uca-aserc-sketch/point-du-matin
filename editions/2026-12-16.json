@@ -1,0 +1,404 @@
+{
+ "date": "2026-12-16",
+ "kind": "daily",
+ "heat": 0.85,
+ "oneThing": "Russia and Ukraine began their largest prisoner exchange of the war, swapping 1,000 soldiers in a first phase brokered by international mediators.",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Échange de prisonniers entre la Russie et l'Ukraine",
+   "change": "La première phase d'un échange massif de 1 000 prisonniers s'est déroulée en Biélorussie, ouvrant la voie au transfert de plus de 3 000 captifs."
+  },
+  {
+   "n": "02",
+   "thread": "Sommet du G20 à Miami",
+   "change": "Le sommet s'est achevé sur la Déclaration de Doral sans mention de la guerre en Ukraine, tandis que Donald Trump a rejeté toute régulation mondiale de l'IA."
+  },
+  {
+   "n": "03",
+   "thread": "Politique régionale en Allemagne",
+   "change": "Ulrich Siegmund (AfD) a prononcé sa première déclaration de gouvernement en Saxe-Anhalt, annonçant un service de 'remigration' sous les protestations de l'opposition."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "Europe & International",
+   "source": "France 24",
+   "lang": "FR",
+   "paywalled": false,
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-ukraine-russie-le-plus-grand-%C3%A9change-de-prisonniers-depuis-le-d%C3%A9but-de-la-guerre",
+   "headline": "Ukraine-Russie : le plus grand échange de prisonniers depuis le début de la guerre",
+   "headlineEn": "Ukraine-Russia: largest prisoner exchange since the start of the war",
+   "contested": "",
+   "why": "Il s'agit du plus important transfert humanitaire de combattants capturés depuis le début de l'invasion russe en 2022.",
+   "stat": "3 000",
+   "statLabel": "prisonniers de guerre russes et ukrainiens devant être libérés lors de cet échange",
+   "chart": null,
+   "paras": [
+    "La Russie et l'Ukraine ont entamé mardi un vaste échange de prisonniers de guerre à la frontière biélorusse. Cette opération inédite par son ampleur a été négociée sous l'égide de discussions diplomatiques préalables menées aux Émirats arabes unis ainsi qu'avec une médiation américaine. Dès les premières heures de la journée, les premiers contingents de combattants capturés de part et d'autre ont pu traverser le poste frontière pour regagner leurs pays respectifs. Cet événement suscite une immense émotion parmi les familles des soldats retenus en captivité parfois depuis le début du conflit armé.",
+    "Lors de cette première phase menée au nord de l'Ukraine et en Biélorussie, cinq cents militaires ukrainiens et cinq cents soldats russes ont recouvré la liberté. Les autobus transportant les détenus sont arrivés sous les acclamations des proches rassemblés pour accueillir les leurs après de longues années de séparation. Pour beaucoup de familles, l'angoisse a laissé place à des scènes d'allégresse intense et d'embrassades fraternelles. Certains proches affirment n'avoir eu aucune nouvelle directe de leurs maris ou de leurs fils pendant près de quatre ans consécutifs.",
+    "Le processus global prévoit le retour de plus de trois mille prisonniers au cours des quarante-huit heures de cette opération humanitaire majeure. Les autorités des deux nations belligérantes ont confirmé que les transferts se poursuivront activement mercredi pour finaliser cet accord historique. Chaque soldat libéré fait l'objet d'un suivi médical immédiat afin d'évaluer son état de santé physique et psychologique après des mois passés dans des centres de détention. Cette logistique d'envergure nécessite une coordination constante entre les délégués militaires et les observateurs internationaux postés à la frontière.",
+    "Cette initiative conjointe constitue le plus grand échange de captifs enregistré depuis l'invasion russe de février 2022. Bien que les combats fassent toujours rage sur le front et que des attaques de missiles continuent de frapper les infrastructures urbaines, cet accord prouve que des canaux de négociation pragmatiques demeurent opérationnels entre Moscou et Kiev. Les diplomates soulignent que l'aboutissement de ces pourparlers délicats démontre la possibilité d'arrangements ponctuels fructueux, même si les perspectives d'un cessez-le-feu général ou d'un règlement politique global restent particulièrement incertaines et complexes à ce stade.",
+    "Pour les gouvernements impliqués, la réussite de ce transfert massif représente un enjeu politique et moral considérable. En Ukraine, l'opinion publique réclamait sans cesse le retour des combattants capturés lors des batailles territoriales majeures. Du côté russe, la restitution des soldats capturés permet également de répondre aux attentes vives des familles et de la société civile. Les organisations humanitaires internationales saluent une avancée majeure qui apporte un soulagement concret à des milliers de foyers éprouvés par des années de souffrances et d'incertitude permanente quant au sort réservé aux captifs.",
+    "Alors que le deuxième volet des libérations doit s'achever mercredi, les observateurs s'interrogent sur les répercussions de cet événement sur l'évolution globale de la diplomatie régionale. La tenue réussie de ces échanges montre que des compromis ciblés sont réalisables lorsque les intérêts humanitaires fondamentaux sont placés au centre des discussions diplomatiques. Malgré l'extrême tension politique subsistante et la poursuite des bombardements meurtriers contre les zones civiles, la concrétisation de cet accord offre une lueur d'espoir pour les nombreux autres détenus espérant bénéficier de futures sessions d'échange."
+   ]
+  },
+  {
+   "desk": "Politique européenne",
+   "source": "DW",
+   "lang": "DE",
+   "paywalled": false,
+   "url": "https://www.dw.com/de/afd-regierungschef-siegmund-lassen-sie-es-uns-gemeinsam-machen/a-80230123?maca=de-rss-de-all-1119-rdf",
+   "headline": "AfD-Regierungschef Siegmund: \"Lassen Sie es uns gemeinsam machen\"",
+   "headlineEn": "AfD premier Siegmund: \"Let us do it together\"",
+   "contested": "",
+   "why": "Cette première prise de parole marque l'installation inédite d'un chef de gouvernement régional issu de l'extrême droite en Allemagne.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "In Sachsen-Anhalt hat der neue Ministerpräsident Ulrich Siegmund von der Alternative für Deutschland seine erste Regierungserklärung im Landtag abgegeben. Der Auftritt des Politikers markiert einen historischen Wendepunkt in der deutschen Nachkriegsgeschichte, da erstmals ein Vertreter der rechtspopulistischen Partei die Führung eines Bundeslandes übernommen hat. In seiner Rede versuchte Siegmund überraschend versöhnliche Töne anzuschlagen und warb explizit um eine konstruktive Zusammenarbeit mit den Oppositionsfraktionen. Er betonte, dass die anstehenden Herausforderungen des Landes nur durch ein gemeinsames Handeln aller politischen Kräfte im Parlament erfolgreich bewältigt werden können.",
+    "Trotz der verbindlichen Rhetorik sorgten die konkreten politischen Pläne der neuen Landesregierung für heftige Kontroversen und lautstarken Protest im Plenarsaal. Siegmund kündigte unter anderem die Schaffung einer speziellen Dienststelle an, die gezielt Maßnahmen zur sogenannten Remigration von Zuwanderern koordinieren soll. Diese Ankündigung führte zu Empörung bei den Abgeordneten der Opposition, welche die Pläne scharf als verfassungswidrig und diskriminierend zurückwiesen. Einzelne Parlamentarier unterbrachen die Rede des Ministerpräsidenten mit Zwischenrufen und zogen historische Vergleiche mit dunkelsten Kapiteln der deutschen Geschichte, um vor einer Gefährdung der demokratischen Grundordnung zu warnen.",
+    "Neben der Migrationspolitik bildet die Medienpolitik einen zentralen Schwerpunkt der neuen Landesregierung in Magdeburg. Zusammen mit dem Bündnis Sahra Wagenknecht plant die AfD-geführte Koalition die Kündigung der bestehenden Rundfunkstaatsverträge. Dieser Schritt richtet sich direkt gegen die Finanzierung des öffentlich-rechtlichen Rundfunks in Deutschland und stößt auf entschiedenen Widerstand der Senderchefs. Die Arbeitsgemeinschaft der Rundfunkanstalten sieht in diesem Vorhaben einen beispiellosen Angriff auf die gesamte Medienordnung und die freie Berichterstattung im Land. Die rechtlichen Hürden für eine derartige Kündigung gelten jedoch als extrem hoch und dürften Gerichte beschäftigen.",
+    "Der Verfassungsschutz beobachtet die Entwicklung in Sachsen-Anhalt mit großer Sorge und stuft Teile der Partei weiterhin als gesichert rechtsextremistisch ein. In aktuellen Schriftsätzen warnen die Verfassungsschützer davor, dass die Gruppierung immer aggressiver gegen die freiheitlich-demokratische Grundordnung vorgehe. Der Name des neuen Ministerpräsidenten taucht selbst in den entsprechenden Berichten der Sicherheitsbehörden auf, was die politische Debatte über die Rechtmäßigkeit seiner Regierungsführung zusätzlich anheizt. Kritiker sehen in den angekündigten Maßnahmen zur Migrationssteuerung eine Bestätigung dafür, dass radikale Positionen nun direkt in das staatliche Handeln des Bundeslandes einfließen sollen.",
+    "Die Reaktion der Zivilgesellschaft und der Oppositionsfragen fiel entsprechend vehement aus. Während Siegmund in seiner Ansprache betonte, die Spaltung der Gesellschaft überwinden zu wollen, sehen Kritiker in seiner Politik eine weitere Verschärfung der gesellschaftlichen Konflikte. Die Opposition kündigte an, jeden Gesetzentwurf der neuen Regierung genauestens auf seine Verfassungsmäßigkeit zu überprüfen und gegebenenfalls den Klageweg vor dem Bundesverfassungsgericht zu beschreiten. Auch Vertreter der Wirtschaft warnen vor den negativen Folgen dieser Politik für den Wirtschaftsstandort Sachsen-Anhalt, da die Ausgrenzung von ausländischen Arbeitskräften den bestehenden Fachkräftemangel in der Region erheblich verschärfen könnte.",
+    "Die politische Konstellation in Magdeburg stellt das gesamte Föderalismusmodell der Bundesrepublik Deutschland vor eine Zerreißprobe. Bislang galt die Übernahme eines Ministerpräsidentenamtes durch die AfD auf Landesebene als politische Rotlinie für die etablierten Parteien. Nun muss sich zeigen, wie die Institutionen des Bundes und der anderen Länder mit der neuen Landesregierung zusammenarbeiten werden. Während die Landesregierung ihre Handlungsfähigkeit unter Beweis stellen möchte, befürchten Verfassungsexperten eine zunehmende Etablierung rechtsextremer Inhalte in der Verwaltungspraxis. Die kommenden Monate werden zeigen, inwieweit die demokratischen Kontrollmechanismen der Verfassung diese beispiellose politische Herausforderung abfedern können."
+   ]
+  },
+  {
+   "desk": "Technologie & Géopolitique",
+   "source": "France 24",
+   "lang": "FR",
+   "paywalled": false,
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261215-g20-donald-trump-rejette-cat%C3%A9goriquement-toute-forme-de-r%C3%A9gulation-mondiale-de-l-ia",
+   "headline": "G20 : Donald Trump rejette \"catégoriquement\" toute forme de régulation mondiale de l'IA",
+   "headlineEn": "G20: Donald Trump \"categorically\" rejects any global AI regulation",
+   "contested": "",
+   "why": "Le refus américain bloque l'émergence d'un cadre normatif mondial contraignant pour le développement des technologies d'IA.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "Le sommet du G20 s'est achevé mardi près de Miami sur d'importantes divergences entre les grandes puissances mondiales. Lors de sa conférence de presse de clôture, le président américain Donald Trump a exclu de manière catégorique toute mise en place d'une régulation internationale globale pour l'intelligence artificielle. Selon le chef d'État américain, l'encadrement des technologies avancées ne doit pas être confié à des organismes multilatéraux, mais doit relever de la compétence exclusive des nations leaders du secteur, à savoir les États-Unis et la Chine. Cette position ferme tranche radicalement avec les demandes d'autres participants.",
+    "En réponse aux réticences américaines, les dirigeants européens ainsi que le gouvernement australien ont vivement plaidé pour un encadrement juridique rapide et contraignant de l'intelligence artificielle au niveau mondial. Ils estiment indispensable de fixer des garde-fous internationaux pour prévenir les risques éthiques, la désinformation et la manipulation des données personnelles à grande échelle. Donald Trump a néanmoins indiqué qu'il restait ouvert à des discussions bilatérales sur des garde-fous ciblés, à condition que Pékin accepte d'adopter des règles similaires. Cette approche pragmatique privilégie la compétition industrielle et la souveraineté nationale face aux initiatives normatives internationales.",
+    "Outre le dossier technologique, les discussions diplomatiques ont été marquées par la publication du document final baptisé Déclaration de Doral. Ce texte de consensus a été signé par la quasi-totalité des pays membres du G20, à l'exception notable du Brésil. Fait marquant relevé par plusieurs observateurs internationaux, le communiqué ne comporte aucune mention explicite de la guerre en Ukraine, bien que le conflit armé ait largement dominé les débats en coulisses. Le texte précise également que certains États membres ont refusé de s'associer au vocabulaire américain qualifiant l'intelligence artificielle de superintelligence globale.",
+    "Le sommet a été l'occasion d'une intense activité diplomatique en marge des réunions officielles. Donald Trump a notamment rencontré le président chinois Xi Jinping pour aborder des questions commerciales et sécuritaires prioritaires. Parallèlement, des déclarations conjointes ont été signées avec les dirigeants du Caucase du Sud et d'Asie centrale concernant le développement de nouveaux corridors de transit eurasien. Cependant, l'absence du président ukrainien Volodymyr Zelensky, qui n'avait pas été invité à cette rencontre internationale, a suscité des vives critiques de la part des alliés européens soucieux de maintenir le soutien à Kiev.",
+    "La clôture de cette réunion des vingt plus grandes économies mondiales met en lumière un chevauchement d'intérêts divergents et une fracture croissante sur la gouvernance globale. L'administration américaine privilégie la dérégulation économique et l'augmentation des productions énergétiques traditionnelles pour soutenir la croissance. En revanche, les nations européennes insistent sur la nécessité d'établir des accords multilatéraux pour encadrer les transitions technologiques et géopolitiques en cours. Ces visions opposées illustrent la difficulté constante du G20 à produire des décisions unanimes et contraignantes sur les sujets stratégiques majeurs de l'agenda international contemporain.",
+    "Les conclusions du rassemblement de Miami confirment une réorientation marquée des priorités diplomatiques sous la présidence américaine actuelle. En rejetant les normes multilatérales contraignantes sur la technologie et en évitant les condamnations formelles sur les conflits géopolitiques majeurs, Washington entend conserver une liberté de manœuvre maximale sur le plan international. Cette posture laisse une grande liberté aux acteurs majeurs de l'industrie technologique pour poursuivre leurs investissements massifs dans l'intelligence artificielle. Les pays défenseurs d'une régulation stricte devront désormais tenter d'imposer leurs propres standards au niveau régional sans l'appui formel du bloc américain."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGpDVkhkaWxHTEVGTlk5cmNsOG8zb0tWY3lOdnJSUlVRMExGaFFNdFhJbnhkV0VtOTJYOUdRVEI1b1BYM2FCM0JXMnVZS1hVX09Mci1vRFZMTnJrMi13NExsclNsbGdDRTNlMlVweXJ3cmZ2VFEwdWtGMkxaMXZ5RFpwRWpJWFlVS1paWmhWbVFlM0tYaDEzekRvLXVTcGFmZXBCajdBX3NVSE5hbVFEM1VlaENFclhDbk0wc1R0eWNydTl5QV9j?oc=5",
+     "headline": "\"S'endetter, oui mais pour investir dans le logement, le système de santé, les écoles\"",
+     "headlineEn": "Borrowing money, yes, but to invest in housing, the healthcare system and schools",
+     "summary": "Dans le cadre des débats budgétaires au Grand-Duché, la question du recours à la dette publique suscite de vifs échanges politiques. Plusieurs acteurs soulignent qu'un endettement maîtrisé demeure pleinement justifiable s'il sert prioritairement à financer des infrastructures essentielles. Les investissements dans le logement abordable, la modernisation du réseau de santé et la construction d'écoles sont présentés comme des priorités absolues pour préserver la cohésion sociale. Face aux incertitudes économiques, le gouvernement est invité à orienter strictement les emprunts vers des projets structurants à long terme plutôt que vers des dépenses de fonctionnement courant.",
+     "why": "Ce débat touche aux choix budgétaires majeurs du gouvernement luxembourgeois face à la crise du logement et aux besoins d'infrastructures.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOUY1ay1NVm02OUxJVWw1YXFDQm53UVY4YXh5dEttRE5yNFlSdFVoMTNZWUo2Uy1lS2JxS2ZNalBueFBtZnB6U25MdzJsNmZRb1gwdGwwSmRXZjF0dVBwc0lyUzE1SHRiSy0wWHQ0NHRCUEh3ZEtzSU5VQS1MRUpaWW1DcEdhMnFrQ0s0V011N0dDX0UyVXc?oc=5",
+     "headline": "Die Staatsfinanzen geraten zunehmend unter Druck",
+     "headlineEn": "State finances are coming under increasing pressure",
+     "summary": "Die Entwicklung der luxemburgischen Staatsfinanzen sorgt für wachsende Besorgnis bei den Finanzpolitikern des Landes, da steigende öffentlichen Ausgaben den Haushalt zunehmend belasten. Experten mahnen eine vorsichtigere Haushaltsführung an, um die finanzielle Handlungsfähigkeit des Großherzogtums nachhaltig zu sichern. Die Regierung steht vor der Herausforderung, notwendige Zukunftsinvestitionen im Bereich der Infrastruktur mit der Vermeidung drohender Defizite im Gleichgewicht zu halten. Die Debatte über strukturelle Konsolidierungsmaßnahmen und eine Priorisierung staatlicher Ausgaben gewinnt dadurch im Parlament weiter an Dynamik.",
+     "why": "La détérioration des finances publiques conditionne la marge de manœuvre fiscale et budgétaire du Luxembourg.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSUpaT1lRcEVjWGtLQVQwWkpEaGZXX2Z2dk8zdm1Ram1lb1FxYVVtR1ZhUWFMSldqMkQ2ZTNOeHRWV1lFTEJfZmI3SzR6RG1FbzZyalo2eGNaTWJBWm96NFM2TTN4VWdCMy04clJUbzFzMEkxUktzUV9JemhrNzRDT1AzeDFabHg4VDlrWVdWaV9uNGxUd2tlQXBUWUlqX0F4ekVLRERtRGF2YWpvazNNd1p4dnAwZThMb0FlSlhTMVV2RTFaaGJfdkF5VDExWjdwLWxORQ?oc=5",
+     "headline": "Ukraine-Hilfe: IT-Koalition unter Co-Führung Luxemburgs stellt über 1,87 Milliarden Euro bereit",
+     "headlineEn": "Ukraine aid: IT coalition co-led by Luxembourg provides over 1.87 billion euros",
+     "summary": "Die internationale IT-Koalition zur Unterstützung der Ukraine hat unter der gemeinsamen Führung von Luxemburg und Estland einen bedeutenden Meilenstein erreicht. Mittlerweile wurden Finanzmittel und technologische Sachleistungen im Gesamtwert von über 1,87 Milliarden Euro bereitgestellt. Diese Unterstützung dient vor allem der Modernisierung der digitalen Infrastruktur und der Stärkung der Cyberabwehr der ukrainischen Streitkräfte im anhaltenden Konflikt. Das luxemburgische Verteidigungsministerium unterstreicht damit die Schlüsselrolle des Großherzogtums bei der Sicherheitsunterstützung Kyjiws, während die Partnerstaaten weitere Hilfen zusagten.",
+     "why": "Ce projet illustre l'engagement international majeur du Luxembourg dans le domaine de la cyberdéfense pour l'Ukraine.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "Euronews",
+     "lang": "en",
+     "url": "https://www.euronews.com/2026/12/15/leaders-sign-historic-trump-route-accords-declaration-to-reinforce-key-eurasian-transit-pr",
+     "headline": "Leaders sign historic Trump Route Accords Declaration to reinforce key Eurasian transit project",
+     "headlineEn": "Les dirigeants signent la déclaration historique des accords de la route Trump pour renforcer un projet majeur de transit eurasiatique",
+     "summary": "Leaders from the United States, Turkey, the South Caucasus, and Central Asian nations have signed a historic declaration establishing a major trans-Eurasian trade corridor. Named the Trump Route Accords, the initiative aims to boost regional peace and infrastructure integration across key transit zones. The new commercial route is designed to connect Asian and European markets while bypassing both Russia and Iran. Analysts highlight that the agreement reflects a significant geopolitical shift in Central Asia and the Caucasus, encouraging deeper economic cooperation between participating governments and Western partners.",
+     "why": "Ce nouvel axe commercial et géopolitique contourne la Russie et l'Iran pour relier l'Asie centrale et l'Europe.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/international/article/2026/12/15/le-parlement-europeen-leve-la-procedure-qu-il-avait-engagee-contre-la-hongrie-au-nom-des-risques-de-violation-de-l-etat-de-droit_6821914_3210.html",
+     "headline": "Le Parlement européen lève la procédure qu’il avait engagée contre la Hongrie au nom des « risques de violation de l’Etat de droit »",
+     "headlineEn": "European Parliament lifts procedure launched against Hungary over \"risk of breach of rule of law\"",
+     "summary": "Les députés européens ont voté mardi 15 décembre en faveur de la clôture de la procédure déclenchée au titre de l'article 7 du traité sur l'Union européenne à l'encontre de la Hongrie. Cette décision historique met fin à des années de tensions institutionnelles initiées en 2018 sous le gouvernement de Viktor Orban. Le Parlement a estimé que les réformes constitutionnelles et judiciaires adoptées sous la conduite du nouveau premier ministre Peter Magyar répondaient de manière satisfaisante aux exigences européennes. Ce vote concrétise une normalisation majeure des relations diplomatiques entre Budapest et les institutions de Bruxelles.",
+     "why": "La fin de la procédure de l'article 7 marque un tournant politique majeur dans les relations entre l'UE et la Hongrie.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+     "headline": "Israel and EU's top diplomats promise to repair strained relations",
+     "headlineEn": "Les chefs de la diplomatie israélienne et européenne s'engagent à réparer leurs relations tendues",
+     "summary": "The European Union's foreign policy chief and Israel's foreign minister met on Tuesday to address the significant strain in diplomatic relations caused by recent conflicts. Both officials expressed optimism about rebuilding partnership channels while discussing critical regional security issues, including the war in Gaza and ongoing settler violence in the West Bank. The positive tone of the discussions signals a mutual intent to move past recent diplomatic friction. However, observers note that achieving long-term stability will depend heavily on tangible progress regarding humanitarian aid delivery and regional ceasefires.",
+     "why": "Le réchauffement diplomatique entre Bruxelles et Tel-Aviv est essentiel pour les initiatives de paix au Moyen-Orient.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
+     "headline": "Could regional rivalries widen Sudan’s war?",
+     "headlineEn": "Les rivalités régionales pourraient-elles élargir la guerre au Soudan ?",
+     "summary": "Military tensions along the border between Sudan and Ethiopia are raising severe concerns about a wider regional confrontation. External foreign powers, including the United Arab Emirates, Ethiopia, Libya, and Russia, are actively pursuing competing strategic interests within the Sudanese conflict. These intensifying rivalries directly challenge Egypt's declared security red lines and severely undermine international efforts to manage the worsening humanitarian disaster. Analysts warn that without immediate diplomatic intervention along border areas, foreign interference risks transforming the internal war into a broader Horn of Africa crisis.",
+     "why": "L’escalade des ingérences étrangères au Soudan menace de déstabiliser l'ensemble de la région de la Corne de l'Afrique.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/venezuela-verkündet-größte-amnestie-aktion-der-geschichte/a-80229040?maca=de-rss-de-all-1119-rdf",
+     "headline": "Venezuela verkündet \"größte Amnestie-Aktion\" der Geschichte",
+     "headlineEn": "Venezuela announces \"largest amnesty action\" in history",
+     "summary": "Die venezolanische Führung hat im Vorfeld der Feiertage die nach eigenen Angaben größte Amnestie-Aktion in der Geschichte des Landes angekündigt. Nach offiziellen Angaben sollen mehr als 1.000 Menschen profitieren, darunter hunderte inhaftierte politische Oppositionelle. Während US-Diplomaten die Freilassung der Gefangenen begrüßten, betonten internationale Menschenrechtsorganisationen, dass die repressiven Strukturen des Staates weiterhin bestehen bleiben. Dennoch hoffen betroffene Familien, dass die Entlassungswelle einen ersten Schritt zur schrittweisen Entlastung der tiefen innenpolitischen Spannungen darstellt.",
+     "why": "Cette amnistie massive marque une évolution politique majeure à Caracas sous pression internationale.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "en",
+     "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf",
+     "headline": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+     "headlineEn": "Brésil : décès du chef indigène amazonien Raoni Metuktire",
+     "summary": "Renowned Amazonian Indigenous leader Raoni Metuktire has passed away at the estimated age of 94, triggering widespread mourning across Brazil. For over half a century, Chief Raoni served as an iconic global symbol of rainforest conservation and Indigenous land rights. He relentlessly campaigned against illegal deforestation, mining encroachment, and agricultural expansion across the Amazon basin, gaining support from international pop stars and world leaders. Environmental advocates emphasized that his legacy will continue to inspire global climate movements and protective policies for Indigenous territories.",
+     "why": "La disparition du chef Raoni laisse un vide immense dans la défense internationale de la forêt amazonienne.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkd4MVBBV3JKcWZFWFFMVGFwM0NhZTZaRTE3dm1XSkgxYzgyNlF2N0djQ0djUFcybWcyMDhTWF9VTXN4T0F4d0xvNmVtNWZTNFY5dkZ3QmJXQmoteGw5dEJ2LXpJZU0wVWFNYjl4OC1RcDFqN1ZHbE5BVlhLWmxsN1_RSW50TUZpcnhqTjlBbGdiVXphWEFfejY5WmhuUDRkNmNIRXB5QmxXZHc?oc=5",
+     "headline": "US Border Patrol agent charged with murder in Alex Pretti killing",
+     "headlineEn": "Un agent de la patrouille frontalière américaine inculpé de meurtre après la mort d'Alex Pretti",
+     "summary": "A United States Border Patrol agent has been formally charged with second-degree murder following the fatal shooting of Alex Pretti in Minneapolis. State prosecutors allege the agent fired eight times at Pretti, a local nurse who was observing federal immigration enforcement operations in his community. The killing occurred during a high-profile immigration enforcement surge, drawing intense public criticism and renewed scrutiny of federal law enforcement tactics. City leaders welcomed the filing of state charges as a critical step toward accountability for officer-involved deaths.",
+     "why": "Cette inculpation rare d’un agent fédéral relance le débat sur l’usage de la force dans les opérations migratoires américaines.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Foreign Affairs",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8ydEUyWWFzYjhLZzlNV24weW9mVGlpS1haNEhranRVeHV3QjdKY2FtMjNVMWRsWUNDajROU0Y6dmxnY2R1bnZ1dE03TUlLSllGRWxVX2Q2U2tacUlkWkJUNEFSVEd6Qm1wdFoyMWNFNWFSaVJkVHVPRlNB?oc=5",
+     "headline": "China’s New World Order: How Global Rupture Supercharged Xi Jinping’s Ambition",
+     "headlineEn": "Le nouvel ordre mondial de la Chine : comment la rupture globale a démultiplié l'ambition de Xi Jinping",
+     "summary": "In a comprehensive strategic analysis, Foreign Affairs examines how mounting global geopolitical fragmentation has accelerated China's ambition to reshape the international order. The piece highlights how Beijing leverages growing divisions between Western nations and the Global South to build alternative trade networks and multilateral institutions. President Xi Jinping's long-term vision seeks to decrease reliance on Western financial systems while promoting Beijing's governance models worldwide. As global supply chains realign, China’s assertive diplomacy is systematically challenging traditional U.S. hegemony, compelling middle powers to navigate a far more polarized, multipolar international landscape.",
+     "why": "Cette analyse décrypte la stratégie à long terme de Pékin pour instaurer un ordre international multipolaire concurrent.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/international/article/2026/12/15/le-parlement-europeen-leve-la-procedure-qu-il-avait-engagee-contre-la-hongrie-au-nom-des-risques-de-violation-de-l-etat-de-droit_6821914_3210.html",
+     "headline": "Le Parlement européen lève la procédure qu’il avait engagée contre la Hongrie au nom des « risques de violation de l’Etat de droit »",
+     "headlineEn": "European Parliament drops Rule of Law proceedings against Hungary",
+     "summary": "Le Parlement européen a voté ce mardi 15 décembre en faveur de la clôture officielle de la procédure déclenchée au titre de l'article 7 du traité sur l’Union européenne à l’encontre de la Hongrie. Lancée initialement en 2018 face aux vives inquiétudes concernant les atteintes à l’État de droit sous le gouvernement de Viktor Orbán, cette sanction politique majeure est désormais levée par les eurodéputés. L'assemblée communautaire estime que les réformes récentes engagées par le nouveau premier ministre hongrois, Péter Magyar, répondent de manière satisfaisante aux exigences de l'Union européenne et apportent des garanties solides pour préserver les institutions démocratiques du pays.",
+     "why": "Cette décision marque un tournant dans les relations entre Bruxelles et Budapest après des années de tensions sur le respect des normes démocratiques.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+     "headline": "Israel and EU's top diplomats promise to repair strained relations",
+     "headlineEn": "Les chefs de la diplomatie israélienne et européenne promettent de réparer des relations tendues",
+     "summary": "Top diplomats from Israel and the European Union have committed to restoring their strained bilateral relationship during a positive high-level meeting. The discussions focused heavily on the ongoing war in Gaza as well as the rising incidence of settler violence in the West Bank. Both sides expressed a clear desire to move past recent diplomatic friction and rebuild constructive communication channels. EU officials emphasized the importance of addressing regional security concerns while insisting on humanitarian protection and adherence to international law, marking a notable shift toward renewed dialogue and mutual cooperation between Brussels and Israeli authorities.",
+     "why": "Le rétablissement du dialogue entre l'Union européenne et Israël pourrait favoriser des démarches diplomatiques conjointes sur le conflit à Gaza et la stabilité régionale.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+     "headline": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+     "headlineEn": "L'Europe vote un programme d'envoi d'astronautes dans l'espace sans la Nasa ni SpaceX",
+     "summary": "European ministers have officially approved a proposal to develop an independent regional space program, paving the way for Europe to launch its own astronauts into space without reliance on NASA or SpaceX. The decision marks a significant step toward strategic autonomy in space exploration for the continent. Member states agreed to fund initial development plans aimed at creating a sovereign European crew capsule and launch infrastructure. By reducing dependence on American government agencies and private aerospace contractors, European leaders seek to guarantee long-term sovereign access to Earth orbit and secure independent scientific capabilities.",
+     "why": "Ce projet stratégique vise à garantir l'indépendance spatiale de l'Europe face à la domination des acteurs américains publics et privés.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/15/chemins-de-fer-italiens-200-milliards-d-euros-d-investissement-sur-dix-ans-pour-moderniser-le-reseau-et-ouvrir-de-nouvelles-lignes_6821894_3234.html",
+     "headline": "Chemins de fer italiens : 200 milliards d’euros d’investissement sur dix ans pour moderniser le réseau et ouvrir de nouvelles lignes",
+     "headlineEn": "Italian railways invest 200 billion euros to modernize network and open new lines",
+     "summary": "La compagnie nationale des chemins de fer italiens a dévoilé un plan stratégique d'investissement de 200 milliards d’euros étalé sur dix ans afin de transformer en profondeur son infrastructure ferroviaire. Une part prépondérante de cette enveloppe financière sera allouée à la rénovation complète des voies existantes ainsi qu'à la modernisation moderne des gares sur l'ensemble du territoire national. En outre, le groupe prévoit le développement de nouvelles liaisons internationales emblématiques, notamment les trajets reliant Milan à Munich et Paris à Londres. Ce programme ambitieux cherche à répondre aux exigences de transition écologique et de compétitivité du transport ferroviaire européen.",
+     "why": "Ce plan colossal vise à renforcer la connectivité transfrontalière en Europe et à moderniser les transports publics italiens.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/freihandel-zwischen-eu-und-indien-nicht-alle-sind-zufrieden/a-80231712?maca=de-rss-de-all-1119-rdf",
+     "headline": "Freihandel zwischen EU und Indien: Nicht alle sind zufrieden",
+     "headlineEn": "Free trade between EU and India: Not everyone is satisfied",
+     "summary": "Indiens Premiendirigent Narendra Modi steht vor der Unterzeichnung eines historischen Freihandelsabkommens mit der Europäischen Union am Mittwoch. Trotz der angestrebten Vertiefung der wirtschaftlichen Beziehungen löst dieses Abkommen in indischen Wirtschaftskreisen auch erhebliche Bedenken aus. Viele heimische Unternehmen befürchten eine Benachteiligung durch strenge europäische Regulierungen und bemängeln verbleibende nicht-tarifäre Handelshemmnisse beim Marktzugang. Während Befürworter betonen, dass der Pakt den gegenseitigen Warenaustausch transformieren könnte, warnen indische Geschäftsleute vor den enormen Anpassungskosten für heimische Firmen im direkten Wettbewerb mit dem europäischen Binnenmarkt.",
+     "why": "L'accord de libre-échange historique entre l'UE et l'Inde suscite des inquiétudes professionnelles quant aux barrières non tarifaires et à la concurrence.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGpDVkhkaWxHTEVGTlk5cmNsOG8zb0tWY3lOdnJSUlVRMExGaFFNdFhJbnhkV0VtOTJYOUdRVEI1b1BYM2FCM0JXMnVZS1hVX09Mci1vRFZMTnJrMi13NExsclNsbGdDRTNlMlVweXJ3cmZ2VFEwdWtGMkxaMXZ5RFpwRWpJWFlVS1paWmhWbVFlM0tYaDEzekRvLXVTcGFmZXBCajdBX3NVSE5hbVFEM1VlaENFclhDbk0wc1R0eWNydTl5QV9j?oc=5",
+     "headline": "\"S'endetter, oui mais pour investir dans le logement, le système de santé, les écoles\"",
+     "headlineEn": "\"Getting into debt, yes, but to invest in housing, healthcare, and schools\"",
+     "summary": "Alors que les finances publiques luxembourgeoises font face à des pressions croissantes, les débats politiques s'intensifient autour de l'orientation des dépenses et de la dette de l'État. Des voix politiques s'élèvent pour défendre un recours ciblé à l'endettement public, à condition qu'il financer prioritairement des investissements d'avenir durables. Les priorités d'investissement identifiées incluent en premier lieu la crise du logement, la modernisation des infrastructures du système de santé ainsi que le renforcement du réseau scolaire national. Pour les défenseurs de cette approche, la dette ne doit pas servir aux dépenses de fonctionnement quotidien mais constituer un levier stratégique pour préserver la cohésion sociale et la qualité de vie du pays.",
+     "why": "Ce débat reflète l'arbitrage politique délicat au Luxembourg entre rigueur budgétaire et besoins urgents d'investissements publics.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "DW",
+     "lang": "en",
+     "url": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf",
+     "headline": "Can the US stop Nvidia's AI chips reaching China?",
+     "headlineEn": "Les États-Unis peuvent-ils empêcher le smuggling de puces d'IA Nvidia vers la Chine ?",
+     "summary": "Despite strict trade restrictions imposed by Washington, advanced Nvidia artificial intelligence microchips continue to reach Chinese entities through clandestine supply routes. A detailed investigation reveals persistent vulnerabilities within international technology distribution networks, enabling smuggling operations and unauthorized remote server access. In response, United States authorities are evaluating enhanced enforcement measures to tighten export controls and monitor cloud infrastructure closely. Preventing China from acquiring cutting-edge hardware remains a central national security imperative for American regulators, yet closing supply chain loopholes presents immense technical and logistical challenges in a highly interconnected global semiconductor market.",
+     "why": "La fuite de semi-conducteurs de pointe vers la Chine illustre les limites des contrôles d'exportation américains face aux réseaux de distribution mondialisés.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Repubblica",
+     "lang": "it",
+     "url": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/16/news/intelligenza_artificiale_cuore_feto_prevenzione-425796524/",
+     "headline": "L’intelligenza artificiale aiuta a vedere meglio il cuore dei bambini, ancora prima che nascano",
+     "headlineEn": "Artificial intelligence helps doctors see unborn babies' hearts more clearly",
+     "summary": "Presso l’ospedale pediatrico Bambino Gesù di Roma, un nuovo software basato sull’intelligenza artificiale permette di ricostruire in tre dimensioni l’anatomia del cuore fetale partendo dalle immagini acquisite tramite risonanza magnetica. Questa tecnologia innovativa consente ai cardiologi e ai chirurghi di individuare precocemente le cardiopatie congenite con una precisione senza precedenti prima della nascita. I medici possono così pianificare interventi chirurgici salvavita ed elaborare strategie terapeutiche personalizzate con notevole anticipo. L'applicazione dell'IA nella diagnostica prenatale rappresenta una svolta fondamentale per la medicina pediatrica, migliorando in modo significativo le probabilità di successo dei trattamenti sui neonati affetti da malformazioni cardiache severe.",
+     "why": "L'application de l'IA à la médecine prénatale permet de détecter plus tôt les malformations cardiaques fœtales et d'anticiper les chirurgies pédiatriques.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "en",
+     "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf",
+     "headline": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+     "headlineEn": "Brésil : décès du chef indigène de l'Amazonie Raoni Metuktire",
+     "summary": "Chief Raoni Metuktire, the iconic Indigenous leader and environmental activist who dedicated his life to defending the Amazon rainforest, has died at the age of approximately 94. Renowned globally for his fierce opposition to deforestation and illegal encroachment on ancestral Indigenous lands, Raoni became a powerful international symbol for climate protection and human rights. Over several decades, his tireless campaigning drew support from world leaders, filmmakers, and international celebrities, bringing the preservation of the Amazon to global prominence. His passing marks a profound loss for Indigenous rights movements and rainforest conservation initiatives across Brazil and worldwide.",
+     "why": "La disparition du chef Raoni symbolise la perte d'une figure emblématique de la défense du climat et des droits des peuples autochtones en Amazonie.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/sports/20261215-boxe-deux-ans-apr%C3%A8s-son-titre-olympique-l-alg%C3%A9rienne-imane-khelif-s-impose-%C3%A0-paris",
+     "headline": "Boxe : deux ans après son titre olympique, l'Algérienne Imane Khelif s'impose à Paris",
+     "headlineEn": "Boxing: Two years after her Olympic title, Algeria's Imane Khelif wins in Paris",
+     "summary": "Deux ans après son sacre aux Jeux olympiques de Paris 2024, la boxeuse algérienne Imane Khelif a fait un retour victorieux sur le ring à Paris mardi. Elle a battu la Française Elsa Hemat par arrêt de l'arbitre à moins d'une minute de la fin du sixième round. Cette décision arbitrale a été contestée par son adversaire. Khelif affirme vouloir poursuivre sa carrière sportive en dépit des polémiques passées sur son genre.",
+     "why": "Le retour victorieux d'Imane Khelif marque sa première compétition officielle depuis les Jeux de Paris 2024.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdHBKeDFZakZlckR1NGRhTXdVdUQzYUNwR3BkMlFZVk5Ia0x1X2NVVUVPMDNpTm5rMVRFWDAtTmR2Tk5GbWdJY0IwWDlrdU1aLV9BR1dBTVRRX1RsNHZqdWFsS3RDb3JCYkRUUjJBZGNkNkpxT1NDNHNaWVlQRlJSLWM3NmZHbExhbFRqX293VTV2YWEzQ0MtRW8yNGYtQVFaNDJ2cE1YNGJaWURmTmhKOA?oc=5",
+     "headline": "Für einige Benfica-Teamkollegen ist Leandro Barreiro kein Luxemburger",
+     "headlineEn": "For some Benfica teammates, Leandro Barreiro is not a Luxembourger",
+     "summary": "Der luxemburgische Fußballnationalspieler Leandro Barreiro sieht sich bei seinem Verein Benfica Lissabon mit ungewöhnlichen Wahrnehmungen konfrontiert. Einige seiner Mannschaftskameraden nehmen den Mittelfeldakteur überraschenderweise nicht als Luxemburger wahr. Barreiro, der zu den bekanntesten Profisportlern des Großherzogtums zählt, muss sich im internationalen Kabinenumfeld mit Vorurteilen über den Luxemburger Fußball auseinandersetzen. Trotz dieser Debatten behauptet sich der Nationalspieler weiterhin erfolgreich im hochklassigen Kader des portugiesischen Traditionsklubs.",
+     "why": "Cette anecdote illustre les perceptions parfois décalées entourant les internationaux luxembourgeois évoluant au plus haut niveau européen.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 28,
+  "of": 29,
+  "items": 255,
+  "skipped": [
+   "Euronews (FR): HTTP 406"
+  ]
+ },
+ "words": 4290,
+ "readMin": 21,
+ "storyCount": 25
+}
