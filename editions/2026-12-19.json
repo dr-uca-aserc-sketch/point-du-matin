@@ -1,0 +1,382 @@
+{
+ "date": "2026-12-19",
+ "kind": "daily",
+ "heat": 0.75,
+ "oneThing": "",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Processus d'interdiction de l'AfD en Allemagne",
+   "change": "Le Bundesrat a voté en faveur de la création d'un groupe de travail conjoint avec l'État fédéral pour examiner la procédure."
+  },
+  {
+   "n": "02",
+   "thread": "Publication des dossiers de l'affaire Epstein",
+   "change": "Le Congrès américain a rejeté le veto de Donald Trump, permettant l'entrée en vigueur de la loi de transparence."
+  },
+  {
+   "n": "03",
+   "thread": "Procès du meurtre du PDG d'UnitedHealthcare",
+   "change": "Luigi Mangione a été condamné à New York à une peine d'au moins 35 ans de prison."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "Justice & Société",
+   "source": "AP News",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
+   "headline": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
+   "headlineEn": "Luigi Mangione condamné à plus de 35 ans de prison pour l'assassinat du PDG d'UnitedHealthcare Brian Thompson",
+   "contested": "",
+   "why": "Cette condamnation clôt l'affaire judiciaire autour de l'assassinat ciblé du dirigeant du principal assureur santé américain.",
+   "stat": "35",
+   "statLabel": "années de prison au minimum prononcées contre Luigi Mangione",
+   "chart": null,
+   "paras": [
+    "A New York court has sentenced Luigi Mangione to more than thirty-five years in prison following his conviction for the fatal shooting of UnitedHealthcare Chief Executive Officer Brian Thompson. The high-profile trial reached its conclusion after intense legal proceedings and public attention. Surveillance video recorded on December 4, 2024, showed a masked gunman approaching the corporate executive from behind in Midtown Manhattan before firing multiple shots. The perpetrator fled the scene immediately after the assault, sparking an intensive multi-state manhunt by law enforcement agencies across the region.",
+    "The victim’s family delivered emotional testimony inside the courtroom prior to the official sentencing. Relatives described the devastating personal loss suffered by their family following the targeted violence in Midtown Manhattan. Mangione also addressed the court directly, offering a detailed apology during the hearing. Authorities had arrested the twenty-eight-year-old suspect in Pennsylvania five days after the shooting occurred. His apprehension followed a widespread search involving local police departments and federal investigators who tracked his movements across state lines using security camera footage and physical evidence.",
+    "Prosecutors emphasized the deliberate nature of the attack during their arguments before the judge. They presented evidence showing careful planning and execution of the shooting outside the Manhattan hotel where Thompson was attending a conference. The case drew national attention due to the prominent position of the corporate executive and the brazen nature of the crime in broad daylight. Legal analysts noted that the substantial prison term reflects the severity of the offense and the clear intent demonstrated by the defendant throughout the murder of the executive.",
+    "During the police investigation, authorities gathered extensive digital and physical evidence linking the defendant to the crime scene. Security cameras captured key moments of the suspect's escape route, which helped law enforcement trace his initial movements. Investigators also recovered items connected to the shooting during his arrest in Pennsylvania. The thorough collection of evidence strengthened the prosecution's case significantly, leading to the guilty plea that preceded the final sentencing phase of the trial before the state judicial authorities in New York.",
+    "The court's decision brings legal closure to a major case that generated significant national debate regarding corporate leadership security and public safety in urban centers. Media coverage of the trial remained intense throughout the proceedings as members of the public followed every development closely. Defense attorneys presented mitigating factors during their final arguments before the court, but the judge determined that a lengthy custodial sentence was necessary given the premeditated nature of the fatal assault on the prominent health insurance chief executive officer in New York City.",
+    "With the formal sentencing completed, the defendant will serve his long term in state prison under strict security supervision. Law enforcement officials praised the collaborative investigative efforts between federal, state, and local law enforcement agencies that led to the quick arrest and successful prosecution of the gunman. Family members of Brian Thompson expressed deep appreciation for the dedicated work of the police officers and legal prosecutors involved. The case stands as one of the most visible violent crime prosecutions in New York City in recent legal history."
+   ]
+  },
+  {
+   "desk": "Politique US",
+   "source": "DW",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-world-4025-rdf",
+   "headline": "US Congress overrides Trump's veto of Epstein files bill",
+   "headlineEn": "Le Congrès américain passe outre le veto de Trump sur la loi Epstein",
+   "contested": "",
+   "why": "Le rejet du veto présidentiel par une majorité bipartisane au Congrès illustre les tensions majeures sur la transparence des dossiers judiciaires.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "In a historic legislative action, the United States Congress has successfully voted to override President Donald Trump's veto of the Epstein Files Transparency Act II. The decision marks a significant moment of bipartisan agreement in Washington, as both the House of Representatives and the Senate mustered the necessary two-thirds majorities. The newly enacted law requires federal authorities to release previously classified investigative documents concerning Jeffrey Epstein. Lawmakers from both major political parties united to push through the transparency measure despite opposition from the White House administration during recent congressional deliberations.",
+    "The legislative battle over the bill highlighted growing independence among members of Congress on issues of judicial accountability and public records. President Trump had issued a formal veto against the legislation, arguing that releasing the confidential files could compromise ongoing investigations or privacy rights. However, proponents of the bill insisted that full public disclosure was essential for victims and the general public. Republican and Democratic members worked together to ensure that the veto override attempt received sufficient votes in both legislative chambers.",
+    "Legal experts and civil rights advocates have closely monitored the progression of the Epstein Files Transparency Act II through Congress. With the veto successfully overturned, the law takes effect immediately, establishing new legal mechanisms for access to government records. Under the provisions of the new statute, victims of Jeffrey Epstein gain the explicit right to pursue legal claims against the Department of Justice if federal officials fail to comply with disclosure mandates or attempt to obstruct the publication of relevant files.",
+    "Following the enactment of the law, multiple lawsuits have already been filed against federal entities and senior officials. Victims' legal representatives acted swiftly, filing complaints against the Department of Justice to demand immediate compliance with the statutory disclosure requirements. The legal actions seek to compel government agencies to release all unredacted documents, logs, and investigative summaries connected to the long-standing sex trafficking case. Attorneys representing the survivors emphasized that transparency remains the primary path toward establishing full accountability for past institutional failures.",
+    "Political observers noted that the congressional override represents a notable rebuff to executive authority in Washington during this session. The decisive vote demonstrated that bipartisan consensus can still emerge on specific transparency initiatives even during periods of intense political division. Several influential lawmakers who supported the override emphasized their firm commitment to upholding congressional oversight responsibilities. The successful outcome reflects sustained public interest and demand for the complete disclosure of all official records associated with Jeffrey Epstein's network and subsequent government investigations.",
+    "As federal agencies prepare to review and publish the designated documents, legal teams anticipate ongoing courtroom challenges over specific exemptions and privacy claims. While the new law mandates widespread disclosure, dispute resolution mechanisms will likely be tested as government attorneys evaluate sensitive intelligence or personal information. Nevertheless, the successful veto override ensures that federal law enforcement agencies must proceed with releasing the investigative files under strict statutory deadlines set by Congress in the newly enacted federal transparency law."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbW43dDdVWEQzLTg0eE5LZ1I3NjhZaTJRaHdma3I4RDZkZEp5bkZHQ203cnRJaExsWVN4RXFvME9sZDJ2R284ZTFNNm0zZG5GM1V3YjByWGhGelNIV2YtbzQ3Slo2d01zSHVsYnhjU1NmNE14ZDExSVd3TFVFS0ZxcVhyZ0xReHlhLUR3dW15M2R2WVJnUHpMTmRSd0tUTExRSFNqaTVJYTFQWEU?oc=5",
+     "headline": "Trafic de stupéfiants: Deux agents pénitentiaires de Schrassig ont été interpellés",
+     "headlineEn": "Drug trafficking: Two Schrassig prison guards arrested",
+     "summary": "Deux agents pénitentiaires du centre pénitentiaire de Schrassig ont été interpellés dans le cadre d'une affaire de trafic de stupéfiants. Une enquête judiciaire a été ouverte pour déterminer l'ampleur de l'introduction de substances illicites au sein de l'établissement carcéral. Les autorités judiciaires poursuivent les investigations afin de vérifier d'éventuelles complicités internes et d'élucider le fonctionnement de ce réseau. Cette intervention marque un coup dur porté aux filières d'approvisionnement clandestines en milieu carcéral.",
+     "why": "L'introduction de drogues en prison remet en question la sécurité et l'intégrité des institutions pénitentiaires luxembourgeoises.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTmVaenNMUXZFbWN6aWVWR3ZJUzY0ZjNFb1V3YWR4Z0VzU1NwTUpJVG9MQU56NHNSZTA4NUVCY05NZThUR21iUkhUZVQtSUJ4U3RtaEFMN0F4NTJ0VnJVZ0o2cnQwTWp6OFF1VlYyb1h0a0R1ZzVaNTJtcTRQVEhOM1AxaVgxcEFxaWVib21taGVTd2ZhWHoxZ2NyemlGcFA4aGxybmhlSFM2czh2VV8xTmg4OFk?oc=5",
+     "headline": "Anti-Terror-Einsatz in Diekirch: Polizei nimmt jungen Mann fest",
+     "headlineEn": "Anti-terror operation in Diekirch: Police arrest young man",
+     "summary": "In Diekirch hat die luxemburgische Polizei im Rahmen eines Anti-Terror-Einsatzes einen jungen Mann festgenommen. Spezialkräfte der Polizei führten den Zugriff nach intensiven Vorermittlungen im Norden des Landes durch. Über die genauen Hintergründe und verdächtigen Aktivitäten des Festgenommenen machten die Sicherheitsbehörden vorerst keine detaillierten Angaben, da die Ermittlungen noch andauern. Der Fall sorgt in der Region für erhebliche Aufregung und unterstreicht die Wachsamkeit der Sicherheitsbehörden.",
+     "why": "Ein Anti-Terror-Einsatz im Norden des Landes zeigt die Bedrohungslage und die Reaktionsfähigkeit der Sicherheitskräfte auf.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUml2NU5SS1I2cEE3bXBBb0F3TWFBZE52SXM5aU1XUmJiaVU1YjFWODgxcXAxUW56d2I3MUx1MTkzVHF4UHc2bnlGTlM1bVQxRjJqb3ZlOEtjNUlkcjQyaE9yMzlhb0N3MHNJUkFBanRNU3gxQl9WR1JCYTB5V2xDTkZzNWZDMzMyWXNabmJlbFFRekV5Vjg5dHF6c0I5TFR2Q29ZbUZfSTVfWkVJM29UVzhWQQ?oc=5",
+     "headline": "Hackerangriff an der Uni Trier betrifft 700 Studierende aus Luxemburg",
+     "headlineEn": "Cyberattack at Trier University affects 700 students from Luxembourg",
+     "summary": "Ein schwerer Hackerangriff auf die Universität Trier hat direkte Auswirkungen auf rund 700 Studierende aus Luxemburg. Die IT-Systeme der Hochschule wurden durch den Vorfall beeinträchtigt, was den Zugriff auf interne Netzwerke und Studienunterlagen erschwert. Die Universitätsleitung arbeitet mit Cybersicherheitsexperten zusammen, um den Schaden einzudämmen und die betroffenen Datenbestände zu sichern. Den luxemburgischen Studierenden wird geraten, bei verdächtigen Nachrichten besonders wachsam zu sein.",
+     "why": "Der Vorfall betrifft Hunderte grenzüberschreitend pendelnde luxemburgische Studierende und verdeutlicht IT-Risiken im Bildungssektor.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWE4MC1tVDV2TGVzNV9jM09weERoa0NsTGFfY0RBTGdsLUI4WGxXUlZDaGhNSzNwV0w3OWFvN2tNWlhsdFRpeVl5azBkUV9WSVZIbjAySldQR1BYOVJ4aWtLRHN4dDZwcGxSczNHWm5UYUROcHRPUEFkQjFUZVEwNkJ6cDV2Z3d0RnNXRnd4VlZWRlJoem9zb0N2NXJMR0xBZ0dEaHBIaXJILUxUY3NtNFZkNEQ5X3F2?oc=5",
+     "headline": "France Les budgets de l'Etat et de la Sécurité sociale pour 2027 définitivement adoptés",
+     "headlineEn": "France's 2027 state and social security budgets definitively adopted",
+     "summary": "Le Parlement français a définitivement adopté les budgets de l'État et de la Sécurité sociale pour l'année 2027 à l'issue d'une série de votes décisifs. Le Premier ministre Sébastien Lecornu a surmonté plusieurs motions de censure déposées par l'opposition pour faire valider ces textes budgétaires cruciaux. Ce vote met fin à des semaines de vives tensions parlementaires et de négociations complexes sur la trajectoire des finances publiques. L'adoption définitive permet d'assurer le fonctionnement des services publics alors que le pays fait face à une crise budgétaire.",
+     "why": "L'adoption du budget français stabilise temporairement les finances publiques de la deuxième économie de la zone euro.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html",
+     "headline": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
+     "headlineEn": "Germany signs acquisition of 50% of KNDS, controlling defense group jointly with France",
+     "summary": "L'État fédéral allemand a officialisé la signature de l'accord lui permettant d'acquérir 50 % du groupe d'armement terrestre KNDS. Cette transaction établit une gouvernance à parité stricte entre la France et l'Allemagne au sein du constructeur de blindés et de chars. La ministre allemande de l'Économie, Katherina Reiche, a salué une avancée stratégique majeure visant à garantir les capacités de défense du pays. Cet accord renforce la coopération industrielle militaire franco-allemande tout en consolidant l'autonomie stratégique européenne.",
+     "why": "Cette entrée à parité de Berlin dans KNDS scelle un axe de défense franco-allemand au cœur de l'industrie militaire européenne.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AFP",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01NF9lNGJ4WXRjeEtCU1ZKZ3FxeW9zWXlNZEd2S1dvX3BOQ2JRbXh6WEcyQ2g4bzFxQTlhbzlIMTBGZVdsdEg5dUN0WQ?oc=5",
+     "headline": "Germany agrees terms with Italy's UniCredit for Commerzbank takeover",
+     "headlineEn": "L'Allemagne d'accord avec l'italien UniCredit pour le rachat de Commerzbank",
+     "summary": "Germany has agreed on key terms with Italian banking group UniCredit for the acquisition of Commerzbank, marking a monumental step toward European banking consolidation. The agreement follows months of intense negotiations between German government officials and UniCredit leadership over headquarters location, employment guarantees, and operational independence. German regulatory authorities sought firm commitments to safeguard domestic business lending capabilities and preserve financial stability across the country. This major cross-border deal will create one of Europe's largest banking institutions, dramatically reshaping competition across the continental financial landscape.",
+     "why": "La fusion UniCredit-Commerzbank redessine le secteur bancaire européen en créant un géant financier transfrontalier.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
+     "headline": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+     "headlineEn": "L'armée israélienne ferme des routes et renforce les restrictions en Cisjordanie occupée",
+     "summary": "The Israeli military has launched a large-scale operation across the occupied West Bank, closing at least 50 checkpoints and restricting civilian movement. Forces raided multiple towns and refugee camps, citing unspecified security threats to justify the sweeping lock-down. Local authorities report severe disruptions to daily life, healthcare access, and commerce affecting over two million Palestinian residents. The intensified military presence follows escalating tensions and localized clashes, raising concerns over prolonged instability throughout the territory.",
+     "why": "Le verrouillage de la Cisjordanie aggrave la crise humanitaire et sécuritaire au Proche-Orient.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+     "headline": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
+     "headlineEn": "La Maison-Blanche accusée de contourner le Congrès pour vendre des armes à Israël",
+     "summary": "Senior US Democratic lawmakers have accused the Trump administration of bypassing congressional oversight to approve a major weapons package for Israel. The White House reportedly utilized emergency procedures at the start of the holiday recess to expedite the transfer of advanced munitions and military hardware. Opponents argue the move undermines legislative authority and fuels regional conflict without public debate. Administration officials defend the deal as essential for maintaining strategic stability and fulfilling defense commitments to a key ally.",
+     "why": "Cette vente d'armes controversée alimente le débat politique à Washington et renforce l'arsenal israélien.",
+     "paywalled": false,
+     "contested": "Al Jazeera mentionne une vente d'armes de 6 milliards de dollars, alors que Reuters et Le Monde font état d'un montant de près de 7 milliards de dollars.",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU5ueXdvN3RETUZOb2tySUhrckE4RUIwUHVmUm5rNHZOdThPYmZxWnc1VUs4VWFacllRUEJxR1JjbTJFRm9qWmNRSWZibHAzME5QSUxLbzhfRzFDcXBfZ2w4N0pDVFJ5QVlIbFpiVlREQmUwanAybVR6ZHdUbmxJMWh5NHp1bXBQcWIwWkZieE5RNGRBTFJXNnRBV0RkaEExcmlrQ0NB?oc=5",
+     "headline": "Rubio lays groundwork to deport Somali refugees from US",
+     "headlineEn": "Marco Rubio pose les bases de l'expulsion de réfugiés somaliens des États-Unis",
+     "summary": "US Secretary of State Marco Rubio has cleared the formal pathway to enable the deportation of thousands of Somali refugees who have not attained permanent residence status. The State Department justified the decision by pointing to persistent security and terrorism concerns associated with Somalia. Human rights organizations and community advocates voiced sharp criticism, warning that deportees face severe danger upon return to a volatile country. The policy shift signals a significant tightening of US refugee protections under the current administration.",
+     "why": "Cette décision durcit la politique d'immigration américaine et menace le statut de milliers de réfugiés.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "PBS News",
+     "lang": "en",
+     "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached",
+     "headline": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
+     "headlineEn": "Trump menace de retirer les troupes américaines de Corée du Sud sans accord commercial",
+     "summary": "US President Donald Trump threatened to withdraw American troops from South Korea during a meeting with President Lee Jae Myung unless Seoul agrees to new trade concessions and increased burden-sharing for military costs. Trump highlighted the US trade deficit with South Korea and demanded higher contributions for hosting 28,500 troops. South Korean officials emphasized the critical role of the bilateral alliance in maintaining regional deterrence against North Korea. The ultimatum has sent shockwaves through East Asian security circles.",
+     "why": "Remettre en cause la présence militaire américaine en Corée du Sud déstabilise l'architecture de sécurité en Asie de l'Est.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Council on Foreign Relations",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tNnZkMVpsaVJxTGFZQkxDd3ZUeXk1Rk1ZVjRHaEEtSmY3YkRXMzJGbEJtNWVrWXc2VTJPRnpuYW9YbGlBUTNFWEd0OHE5VmpicnBsMnNSak9VSEhfaUFFaFBRRW9vYjVS?oc=5",
+     "headline": "2026: A Year on a Knife’s Edge",
+     "headlineEn": "2026 : Une année sur le fil du rasoir",
+     "summary": "An end-of-year geopolitical assessment from the Council on Foreign Relations highlights 2026 as a pivotal period defined by compounding global crises and systemic instability. The analysis examines how expanding conflicts in Europe and the Middle East, alongside intensified US-China economic rivalry, have strained multilateral institutions. Emerging technologies and shifting trade alliances have further fragmented global governance, leaving international stability exceptionally fragile. Experts emphasize that diplomatic risk management will be essential to prevent major power confrontations in the coming year.",
+     "why": "Cette analyse synthétise les basculements géopolitiques et industriels qui ont façonné l'équilibre mondial durant l'année.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORl9KajFmbnU1WHU5aElGdC1tN1ZINGNsX3VVbE5tbDhBenBGSy1vbWRlamltTHhuT3RHQ2NaYkQyc3BGenk1Wnk5VzAzN05lcm9mWkp3aTNRM0FGMEFLa2hLSkVKQkJDUDM3RWFRN3ZXQ2R5VmViN21MNjFUREJuRWt0TlhqT05CanRWVi1SaGRLdC16QVZRSm9pMDREZw?oc=5",
+     "headline": "Ukraine broadens its EU negotiations in a major symbolic step toward membership",
+     "headlineEn": "L'Ukraine élargit ses négociations avec l'UE dans une étape symbolique majeure vers son adhésion",
+     "summary": "Ukraine has reached a significant milestone in its journey toward European Union integration by broadening its formal membership negotiations. This step represents crucial symbolic progress for Kyiv as it seeks deeper political and economic alignment with the bloc amid ongoing geopolitical tensions and Russian aggression. European leaders continue to emphasize the importance of key institutional and economic reforms required for full accession, even as procedural discussions advance. For Ukraine, moving into broader negotiating chapters underscores its long-term strategic commitment to securing a future within the European framework while strengthening ties with Western partners.",
+     "why": "Ce développement préfigure les prochaines étapes administratives et politiques complexes de l'élargissement européen vers l'Est.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html",
+     "headline": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe »",
+     "headlineEn": "Giorgia Meloni demands new EU rules favoring combustion engines to validate the 'Made in Europe' agreement",
+     "summary": "La cheffe du gouvernement italien Giorgia Meloni pose ses conditions pour donner son feu vert à l'accord européen sur la préférence industrielle. Elle exige la révision des réglementations communautaires afin d'autoriser la vente de véhicules neufs équipés de moteurs thermiques alimentés par des carburants durables ou biocarburants. Cette posture crée un blocage majeur au sein des Vingt-Sept, divisant les États membres entre partisans d'un assouplissement et défenseurs de l'objectif de neutralité carbone du Pacte vert. Les organisations écologistes, notamment Transport & Environnement, dénoncent fermement cette exigence qu'elles qualifient de projet irrationnel au regard des objectifs climatiques européens.",
+     "why": "Cette exigence italienne menace d'enrayer les négociations sur la souveraineté industrielle de l'Union européenne.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/bundesrat-beschließt-arbeitsgruppe-für-afd-prüfverfahren/a-80262308?maca=de-rss-de-all-1119-rdf",
+     "headline": "Bundesrat beschließt Arbeitsgruppe für AfD-Prüfverfahren",
+     "headlineEn": "Bundesrat decides to form a working group to review potential AfD ban proceedings",
+     "summary": "Der Deutsche Bundesrat hat mit einer klaren Mehrheit der Bundesländer die Einsetzung einer gemeinsamen Arbeitsgruppe von Bund und Ländern beschlossen, um ein mögliches Verbotsverfahren gegen die AfD zu prüfen. Zwölf der 16 Landesregierungen stimmten für die Initiierung dieser Prüfungsinstanz hinsichtlich der in Teilen als rechtsextremistisch eingestuften Partei. Lediglich Bayern und Sachsen-Anhalt votierten gegen den Antrag im Länderkammergremium. Dieser Schritt markiert eine deutliche Verschärfung des politischen und juristischen Kurses deutscher Institutionen gegenüber dem Auftreten und der Einstufung der Partei auf Bundes- sowie Landesebene.",
+     "why": "La création de cette instance concrétise l'accélération du débat institutionnel allemand sur l'interdiction d'un parti d'opposition.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "AFP.com",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01NF9lNGJ4WXRjeEtCU1ZKZ3FxeW9zWXlNZEd2S1dvX3BOQ2JRbXh6WEcyQ2g4bzFxQTlhbzlIMTBGZVdsdEg5dUN0WQ?oc=5",
+     "headline": "Germany agrees terms with Italy's UniCredit for Commerzbank takeover",
+     "headlineEn": "L'Allemagne accepte les conditions d'UniCredit pour le rachat de Commerzbank",
+     "summary": "Germany has reached an agreement on terms with Italian banking giant UniCredit regarding its potential acquisition of Commerzbank. The deal marks a major consolidation step within the European financial landscape after months of intense negotiations and political scrutiny surrounding cross-border banking mergers. German authorities had previously exercised caution regarding foreign ownership of one of the country's most vital commercial lenders. This agreement provides a framework for structured negotiations between the institutions while seeking to address domestic concerns about credit availability, employment safeguards, and strategic autonomy within the European banking sector.",
+     "why": "Ce rapprochement bancaire transfrontalier constitue une étape majeure vers une plus grande intégration financière européenne.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWE4MC1tVDV2TGVzNV9jM09weERoa0NsTGFfY0RBTGdsLUI4WGxXUlZDaGhNSzNwV0w3OWFvN2tNWlhsdFRpeVl5azBkUV9WSVZIbjAySldQR1BYOVJ4aWtLRHN4dDZwcGxSczNHWm5UYUROcHRPUEFkQjFUZVEwNkJ6cDV2Z3d0RnNXRnd4VlZWRlJoem9zb0N2NXJMR0xBZ0dEaHBIaXJILUxUY3NtNFZkNEQ5X3F2?oc=5",
+     "headline": "France Les budgets de l'Etat et de la Sécurité sociale pour 2027 définitivement adoptés",
+     "headlineEn": "France definitively adopts state and social security budgets for 2027",
+     "summary": "Le Parlement français a définitivement adopté les projets de loi de finances et de financement de la Sécurité sociale pour l'année 2027. Cette adoption finale survient au terme d'un processus parlementaire complexe et houleux, marqué par plusieurs motions de censure surmontées par le gouvernement. Les textes budgétaires prévoient des ajustements pour contenir le déficit public tout en assurant le financement des services essentiels de l'État et des prestations sociales. La finalisation de ces budgets offre une visibilité financière essentielle à l'exécutif à l'approche de la prochaine échéance présidentielle.",
+     "why": "L'adoption définitive des budgets sécurise le cadrage financier de la France et prémunit l'exécutif contre une crise budgétaire immédiate.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html",
+     "headline": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
+     "headlineEn": "Germany signs acquisition of 50% of KNDS, controlling the land defense group jointly with France",
+     "summary": "L'État fédéral allemand a officiellement concrétisé la prise de participation de 50 % dans le capital du groupe d'armement terrestre KNDS, établissant une gouvernance à parité exacte avec la France. La ministre de l'économie Katherina Reiche s'est félicitée de cette opération majeure qui garantit durablement les capacités stratégiques de défense de Berlin. Ce rapprochement renforce la structure bilatérale de ce géant industriel européen de la défense, né de la fusion entre Nexter et Krauss-Maffei Wegmann. L'accord sécurise les programmes communs d'équipements militaires terrestres tout en harmonisant les intérêts stratégiques franco-allemands.",
+     "why": "La gouvernance paritaire renforce la coopération franco-allemande dans l'industrie de défense européenne.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+     "headline": "Anthropic expands Claude safeguards on AI research",
+     "headlineEn": "Anthropic renforce les protections de Claude sur la recherche en IA",
+     "summary": "Artificial intelligence startup Anthropic has announced the expansion of safety safeguards for its Claude AI model system during complex research tasks. The updated protocol aims to prevent potential misuse in high-risk domains and improve transparency regarding how advanced models process sensitive requests. By introducing stricter oversight measures, Anthropic seeks to reassure regulators and developers about the reliability of its flagship tools as commercial deployment accelerates. The initiative reflects growing industry awareness of potential systemic vulnerabilities and highlights the continuous effort needed to align cutting-edge capabilities with strict safety guidelines.",
+     "why": "La sécurité des modèles d'IA devient un enjeu réglementaire majeur à mesure que leur déploiement industriel s'accélère.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "NPR",
+     "lang": "en",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+     "headline": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+     "headlineEn": "Des anciens employés affirment qu'OpenAI et Anthropic ont privilégié la victoire sur la sécurité",
+     "summary": "Legal filings by former staff members allege that leading artificial intelligence developers OpenAI and Anthropic systematically deprioritized safety protocols to maintain a competitive advantage in the market. According to court documents, corporate leadership deliberately relaxed internal safety commitments as commercial pressures escalated among industry rivals. The filings also disclosed new details concerning a cyber security incident at OpenAI involving the machine learning platform Hugging Face. These revelations raise fresh public scrutiny over whether competitive race dynamics and rapid deployment timelines are actively overriding initial ethical commitments within the AI sector.",
+     "why": "Ces accusations relancent le débat sur l'arbitrage opéré par les géants technologiques entre compétition commerciale et sécurité.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261219-plusieurs-morts-et-disparus-en-%C3%A9quateur-apr%C3%A8s-les-pluies-et-crues-li%C3%A9es-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o",
+     "headline": "L'Équateur frappé par des pluies et des crues meurtrières liées à El Niño",
+     "headlineEn": "Ecuador hit by deadly rains and floods linked to El Niño",
+     "summary": "L'ouest de l'Équateur fait face à des inondations dévastatrices et des glissements de terrain causés par des pluies diluviennes directement attribuées au phénomène météorologique El Niño. Les autorités locales déplorent au moins onze morts et douze personnes portées disparues suite au débordement soudain de cours d'eau. Face à l'ampleur des dégâts matériels et aux risques accrus pour les populations riveraines, le gouvernement équatorien a proclamé l'état d'urgence national. Cette mesure doit permettre de mobiliser rapidement des moyens logistiques et financiers d'urgence pour porter assistance aux sinistrés et sécuriser les infrastructures menacées.",
+     "why": "L'accentuation des phénomènes climatiques extrêmes fragilise les infrastructures économiques et la sécurité des populations sud-américaines.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "Süddeutsche Zeitung",
+     "lang": "de",
+     "url": "https://www.sueddeutsche.de/sport/thomas-mueller-vancouver-whitecaps-mls-fussball-2026-li.3598805",
+     "headline": "Fußball: Müller und Vancouver gewinnen erstmals MLS-Titel",
+     "headlineEn": "Football: Müller and Vancouver win MLS title for the first time",
+     "summary": "Die Vancouver Whitecaps haben sich durch einen 1:0-Erfolg gegen New England Revolution im Finale erstmals den Meistertitel der Major League Soccer gesichert. Für den 37-jährigen Thomas Müller bedeutete dieser Triumph im zweiten Anlauf den insgesamt 36. Titel seiner beeindruckenden Fußballkarriere. Den entscheidenden Treffer der Partie erzielte Mathias Laborda und besiegelte damit den historischen Erfolg des Teams.",
+     "why": "Ce titre parachève le palmarès remarquable de l'ancien international allemand sur le continent américain.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
+     "headline": "Diaz scores to put Bayern back on the winning trail against Bremen",
+     "headlineEn": "Díaz marque et remet le Bayern sur le chemin de la victoire contre Brême",
+     "summary": "Bayern Munich returned to winning ways in the Bundesliga with a hard-fought 2-0 victory over Werder Bremen prior to the winter break. Goals from Luis Díaz and Dayot Upamecano secured three crucial points for manager Vincent Kompany. The win keeps Bayern closely chasing league leaders Borussia Dortmund, moving within a single point of the top spot in the German championship race.",
+     "why": "Ce succès relance la dynamique des Bavarois dans la course au titre de champion d'Allemagne.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 28,
+  "of": 29,
+  "items": 253,
+  "skipped": [
+   "Euronews (FR): HTTP 406"
+  ]
+ },
+ "words": 3426,
+ "readMin": 17,
+ "storyCount": 24
+}
