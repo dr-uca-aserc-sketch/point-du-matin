@@ -1,0 +1,360 @@
+{
+ "date": "2026-12-23",
+ "kind": "daily",
+ "heat": 0.7,
+ "oneThing": "",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Transition politique en Serbie",
+   "change": "Le mouvement étudiant a désigné l'ancien gouverneur de la banque centrale Dejan Šoškić pour le poste de Premier ministre."
+  },
+  {
+   "n": "02",
+   "thread": "Conquête spatiale par SpaceX",
+   "change": "SpaceX a réussi pour la première fois la récupération simultanée des deux étages de sa mégafusée Starship."
+  },
+  {
+   "n": "03",
+   "thread": "Contestations sécuritaires au Liban",
+   "change": "Les sympathisants du Hezbollah ont bloqué les accès à l'aéroport de Beyrouth pour protester contre les mesures de désarmement."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "Écran & Culture",
+   "source": "AP News",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlRiSHVJWGhCV0RuU2FTSW8wcjZOSEJBRzRTR2l1MkFSNl84bGxiaFo1dV9FWmdpNnZMRjJsLURxS2pLREVtSHZmU1JYZkFzcFYzQ0liem9ZY3FSMlJIWUNGTFp5STNoSHRqV2VDeUNlWWNXLVpxeUlZNURVc0VONzBFOS16Zw?oc=5",
+   "headline": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
+   "headlineEn": "Clint Eastwood, star du cinéma et réalisateur oscarisé, est mort à 96 ans",
+   "contested": "",
+   "why": "Disparition d'une figure majeure du cinéma mondial ayant façonné l'imaginaire hollywoodien pendant plus de six décennies.",
+   "stat": "96",
+   "statLabel": "âge au moment du décès de Clint Eastwood",
+   "chart": null,
+   "paras": [
+    "The film industry is mourning the loss of Clint Eastwood, who passed away peacefully at the age of ninety-six. Renowned across generations as an iconic actor and an acclaimed director, Eastwood created a formidable cinematic legacy that spanned over six decades. From his early television roles to his breakthrough performances in classic Westerns, he established an enduring screen presence defined by quiet intensity and moral ambiguity. News of his passing drew immediate tributes from colleagues, directors, and cinema enthusiasts worldwide who recalled his profound contributions to American film culture.",
+    "Eastwood first captured global attention in the mid-1960s through his starring role in Sergio Leone's celebrated spaghetti Western trilogy. His portrayal of the taciturn antihero known as the Man with No Name redefined the archetype of the Western gunman and propelled him into international stardom. Shortly thereafter, he solidified his reputation by playing Inspector Harry Callahan in Dirty Harry, a character that became a cornerstone of crime cinema. These roles highlighted his unique ability to command the screen through understated dialogue, sharp posture, and an unforgettable gaze that fascinated audiences.",
+    "Beyond his fame as an actor, Eastwood launched an equally extraordinary career behind the camera that earned him critical veneration. He directed dozens of feature films across multiple genres, demonstrating exceptional narrative economy and deep respect for the craftsmanship of filmmaking. His work earned multiple Academy Awards, including Best Picture and Best Director honors for Unforgiven and Million Dollar Baby. Critics routinely praised his efficient directing style, which favored minimal takes, natural lighting, and atmospheric quietness. His artistic evolution from action hero to master auteur remains one of Hollywood's greatest stories.",
+    "In addition to his cinematic achievements, Eastwood engaged directly in public life and municipal governance. He served as the mayor of Carmel-by-the-Sea in California during the late 1980s, focusing on local civic improvements and environmental conservation. His political views often defied rigid party labels, combining fiscal conservatism with social open-mindedness. He maintained a strong interest in public affairs throughout his life, occasionally addressing national political conventions while remaining independent from partisan orthodoxy. His political involvement demonstrated a lifelong commitment to civic engagement and practical governance within his home community.",
+    "Eastwood's artistic longevity was virtually unprecedented in modern entertainment history, as he continued directing feature films well into his nineties. His commitment to storytelling never faded, allowing him to explore themes of redemption, mortality, and personal responsibility in late masterpieces. Colleagues frequently noted his relentless work ethic and his calm demeanor on set, which created a supportive environment for actors and technical crews alike. By remaining active behind the camera long after most peers retired, he proved that creative energy and storytelling discipline could endure across several decades without losing relevance or audience appeal.",
+    "Tributes from around the world have celebrated Eastwood's unique impact on international cinema and American culture. Film historians emphasize that his career bridged the classic studio era and contemporary independent filmmaking, shaping how global audiences perceived American mythology. His extensive body of work will continue to inspire future generations of filmmakers, directors, and cinephiles. As the world says goodbye to this screen giant, his cinematic achievements guarantee that his influence on film culture will remain indelible for many years to come. He leaves behind an impressive body of art that defined cinematic storytelling."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQc3NDeXJNT2hhaUVlNy1LSUJ1d2JnWi03a0gxRHBMM0swck9PSFJWWkNHQXpkS25vTXhOLUotT3lWeWFvMTdWdzVRTjdOcGZpRnNqV3JaTVhLakNJaFBKa244cjJ0UFlkdDl0YWxvVEVpak5Mc0w2ZGRycFd0RDZPNDZTSmxiWHdTeVRxbUV0dHRlcURCVjdzNGtqMUppSzFQb21mLVc5YkI0UGhnallXN2VrR20yU3FLcTIxNU92YnpIUHdlT2thLVRyQ2d4TDhLU2Y2bUpaME40dzZYeTRFLUdfZw?oc=5",
+     "headline": "Für 1.900 Schüler gekauftes Schulgelände in Strassen bietet nur Platz für 1.300",
+     "headlineEn": "School site bought for 1,900 students in Strassen only has room for 1,300",
+     "summary": "Ein in der Gemeinde Strassen erworbenes Grundstück für den Bau eines neuen Schulkomplexes stellt die Verantwortlichen vor erhebliche Herausforderungen. Das Terrain war ursprünglich für die Unterbringung von rund 1.900 Schülerinnen und Schülern eingeplant worden, bietet jedoch nach neuen Berechnungen lediglich ausreichend Kapazitäten für maximal 1.300 Jugendliche. Diese Differenz zwingt die Behörden nun dazu, die bisherigen Planungen für das Infrastrukturprojekt grundlegend zu überarbeiten. Die Verzögerungen und Engpässe stoßen in der betroffenen Region sowie in der Lokalpolitik auf deutliche Kritik, da der Platzmangel an den umliegenden Schulen bereits seit Längerer Zeit als akutes Problem gilt.",
+     "why": "Ce déficit de capacité complique la planification scolaire dans la commune de Strassen face au manque de places.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb2VsNHVJdXMxUkN3cldhRlI0Wms3U0xTQy16SmhYb2p6eUlRWEhfVVNXcDdKZk50cjh2cGFiR25hUHRTZlE3NHAtd2RLY2Vyc2Q4MGN2TkQzUEl5YkZpWVBmQXlRTEYzNGlMeW1ERHdySGQ0bVE3MnhPVVM4amdFYXEyYTZlUnRtVE4xSy1qei1EQXdDUzZPbnY0Y29jbFA1ckgtYg?oc=5",
+     "headline": "Carte d'identité, permis, démarches: Voici ce que prépare le Luxembourg avec l'appli \"Walletz\"",
+     "headlineEn": "ID cards, driving licences, procedures: What Luxembourg is preparing with the \"Walletz\" app",
+     "summary": "Le gouvernement luxembourgeois prépare le lancement officiel de l'application mobile \"Walletz\", une plateforme numérique conçue pour centraliser l'ensemble des documents officiels des citoyens. Ce portefeuille numérique permettra de stocker de manière sécurisée la carte d'identité, le permis de conduire ainsi que divers certificats administratifs directement sur smartphone. L'objectif principal de cette initiative gouvernementale est de simplifier considérablement les démarches administratives quotidiennes tout en renforçant la sécurité et la protection des données personnelles. Les autorités prévoient une intégration progressive des différents services publics afin d'offrir une solution moderne et parfaitement adaptée aux standards européens de numérisation de l'État.",
+     "why": "L'application Walletz marque une étape majeure dans la digitalisation des démarches administratives et des titres d'identité au Grand-Duché.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOFBtbng5enFPaDVnUDlVV1kyU01jU0ZmT3A5dWt3bnFVV25HbEZ6MVJ6X0dSY1VKMUpjNVBCb0RLc0lDYkVuOVVpTk5TRmdzNlQ3ZnYycWlHYmd5YW9pYnl2LVlEUXBvb0czcFFoRGltOVBVVTFMNWRfeTNaRkx0amxuRktqUV9DRUNtMU1qYU1xcktpQ29uNFFqOGlVRFpqOUVOak1XUXlGZnVlVDZma2NBZHJ6OWc?oc=5",
+     "headline": "Deutschland plant ab Januar weniger feste Kontrollen an den Grenzen",
+     "headlineEn": "Germany plans fewer fixed border controls starting in January",
+     "summary": "Die deutschen Behörden planen ab Januar eine schrittweise Reduzierung der festen Grenzkontrollen an den Übergängen zu den europäischen Nachbarstaaten. Anstelle von dauerhaft installierten Kontrollstellen soll künftig vermehrt auf stichprobenartige Überprüfungen sowie den Einsatz mobiler Fahndungseinheiten gesetzt werden. Diese angekündigte Maßnahme soll den täglichen Verkehrsfluss für grenzüberschreitende Pendler sowie den Warentransport spürbar erleichtern und lange Wartezeiten reduzieren. Dennoch betonen die zuständigen Sicherheitskräfte, dass die Intensität der Überwachungsmaßnahmen je nach Sicherheitslage flexibel angepasst werden kann, um die Grenzkontrollen weiterhin effektiv zu gestalten. Die Entwicklung wird vor allem in Luxemburg aufmerksam verfolgt.",
+     "why": "Le soulagement des contrôles aux frontières allemandes est crucial pour la fluidité des déplacements des milliers de frontaliers luxembourgeois.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-guerre-en-ukraine-frappes-russes-meurtri%C3%A8res-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
+     "headline": "Guerre en Ukraine : frappes russes meurtrières à quelques heures de la trêve de Noël",
+     "headlineEn": "War in Ukraine: Deadly Russian strikes hours before Christmas ceasefire",
+     "summary": "La Russie a mené d'importantes vagues de frappes de missiles contre plusieurs villes ukrainiennes, notamment Kiev et Zaporijjia, à quelques heures seulement de l'entrée en vigueur théorique d'un cessez-le-feu de Noël. Ces bombardements massifs ont causé la mort d'au moins dix personnes et entraîné d'importantes coupures d'électricité et d'eau dans la capitale ukrainienne. Le Premier ministre ukrainien a vivement dénoncé des attaques cyniques ciblant délibérément des infrastructures civiles vitales. Malgré l'annonce de cette trêve temporaire par les belligérants, l'intensité des frappes nocturnes suscite de vives inquiétudes quant au respect effectif du cessez-le-feu sur le terrain.",
+     "why": "Ces bombardements intensifs juste avant la trêve soulignent la fragilité extrême des accords de cessez-le-feu sur le front ukrainien.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC News",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+     "headline": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+     "headlineEn": "Le mouvement étudiant serbe s'accorde enfin sur le choix du Premier ministre deux mois après l'éviction de Vučić",
+     "summary": "Two months after political upheavals led to the ousting of former President Aleksandar Vučić, Serbia's student movement has nominated Dejan Šoškić as its candidate for prime minister. Šoškić, a former governor of the National Bank of Serbia and respected university professor, brings essential institutional experience to the newly formed political coalition. His appointment comes at a critical juncture as national authorities investigate a deadly explosion at an armaments factory in Barič that killed 20 people. By backing a pro-European economist, the student-led movement aims to stabilize the national economy while navigating external security challenges and domestic anti-corruption reform demands.",
+     "why": "Le choix d'un économiste pro-européen chevronné vise à stabiliser la Serbie en pleine transition politique après la chute de Vučić.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTk2UWtlMWJnUUR2RlRlMXY4dnFLWGVkYVlEUzNMRkdDUks1cUtwellYU1ZheXc4aFNKWGJqNHpKMkd1Mk5jc1Z6Z1VPSUdnR3l6RFJOTnF6RVFrblJfWThOVmNKLUVWaWU4SkNxUWc4TS1WTmJQX1ZRRWpiZXZXR01abDVDYXhwSnRZaXVDNUxLQ2FYT3lTRnpPWFpCcFhhYlFuREQ1NmxDamc?oc=5",
+     "headline": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
+     "headlineEn": "L'Union européenne et les Pays-Bas s'opposent aux nouvelles restrictions américaines sur les puces",
+     "summary": "The European Union and the Netherlands have voiced strong resistance against recently enacted United States trade legislation aimed at restricting semiconductor exports. Washington's updated measures seek to tighten controls on advanced artificial intelligence microchips and manufacturing machinery to prevent technology transfers. However, European officials argue that unilateral American restrictions undermine international trade rules and hurt major European technological suppliers such as ASML. This dispute highlights growing friction between Washington and its European allies over supply chain sovereignty, export licensing authority, and global trade competitiveness in high-tech sectors.",
+     "why": "Ce différend illustre les tensions croissantes entre les États-Unis et l'UE sur le contrôle des exportations technologiques stratégiques.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
+     "headline": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+     "headlineEn": "Les États-Unis soutiennent Israël sur le Hamas : ce qu'il faut retenir de la rencontre Trump-Eisenkot",
+     "summary": "United States President Donald Trump met newly elected Israeli Prime Minister Gadi Eisenkot at his Mar-a-Lago estate for their first formal talks. During the high-level meeting, Trump reiterated strong American backing for Israel's security objectives regarding Hamas and regional stability. However, the US president stated there was no immediate plan for expanded military strikes against Iran, emphasizing economic pressure instead. Additionally, discussions touched upon future military assistance, with Trump reiterating that direct American financial aid to Israel is expected to phase out following the expiration of the current ten-year bilateral agreement in 2028.",
+     "why": "Cette première rencontre établit la feuille de route des relations américo-israéliennes sous le mandat du nouveau Premier ministre Eisenkot.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/moyen-orient/2026/12/23/liban-mobilisation-hezbollah-intensifie-acc%C3%A8s-a%C3%A8roport-beyrouth-nouveau-bloqu%C3%A8",
+     "headline": "Liban : la mobilisation du Hezbollah s'intensifie, l'accès à l'aéroport de Beyrouth à nouveau bloqué",
+     "headlineEn": "Lebanon: Hezbollah mobilization intensifies, access to Beirut airport blocked again",
+     "summary": "Au Liban, la tension politique et sociale est montée d'un cran avec la paralysie de plusieurs axes stratégiques à Beyrouth par des partisans du Hezbollah. Les manifestants ont notamment bloqué la route principale menant à l'aéroport international de la capitale pour protester contre la décision gouvernementale de saisir la justice pénale d'exception après la découverte d'armes et d'explosifs. Le Premier ministre libanais a vivement critiqué ces blocages qui paralysent le pays. Cette contestation s'inscrit dans un bras de fer tendu entre le pouvoir central et le mouvement chiite autour de la question ultrasensible du désarmement des milices.",
+     "why": "La crise de Beyrouth menace d'instabilité politique majeure le gouvernement libanais face aux blocages du Hezbollah.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZTR2TWtnVjZSYl9LVWNleTNaSkxCaUVmWkExUmg0Q3NGSHlkb010eV9jN19CUGktckJwZndsYW1aNjVKM3JFdnhic3YzN3lQWGIyMkR5ZUkwaDBrcDVqUjdIVUpNUF9mWEttc0dqanBPT0ZEQ0xmb21fN2hidzQyRXhscjB1T1pQRWF4RGl6X2htdEVqV1BlY2ZFbG5BcGtzUG1DRVUxVkJDTEdLX0k5ZjdrMk5OWHdIQXRSYTRvc1B6QVVFUjFJ?oc=5",
+     "headline": "Kenya declares end of Ebola outbreak after 42-day countdown",
+     "headlineEn": "Le Kenya déclare la fin de l'épidémie d'Ebola après un décompte de 42 jours",
+     "summary": "Kenyan health authorities have officially declared the end of the recent Ebola outbreak after completing a mandatory 42-day surveillance period without registering any new confirmed cases. The outbreak, which was successfully contained to nine total cases and two deaths, was managed through swift contact tracing, isolation protocols, and rapid public health intervention. International health organizations commended the speed and efficacy of the response, which prevented widespread transmission across East Africa. Officials emphasized that routine epidemiological monitoring will continue to guard against any potential resurgence of the virus in vulnerable communities.",
+     "why": "La fin officielle de l'épidémie au Kenya atteste de l'efficacité des protocoles sanitaires africains de réaction rapide.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHlZOVpOYjF0ZjdXOVo5OExlaGJuQ0RVdWtXZWkzNExwbXdDUHJ3V29GWDNpOGVscUhmV29hWkJKTXRLV2ZZRXc1eExfQzNGclBsaUE5MERzekZka1hxRkw4RDBGa0o2TDhnaWNGbElROVRkVVVsdTVGMG0yaHVJeDBOTlJVeDFGWXBUR21PMmpQUnZhRUxB?oc=5",
+     "headline": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
+     "headlineEn": "SpaceX réussit son premier double rattrapage du Starship dans sa quête de réutilisabilité totale",
+     "summary": "Aerospace company SpaceX achieved a landmark technical milestone by successfully recovering both stages of its massive Starship rocket during a single test flight. The upper stage and the Super Heavy booster were both caught and secured at the launch facility after delivering Starlink satellites into orbit. This accomplishment represents a significant step forward in Elon Musk’s long-standing ambition to develop a fully and rapidly reusable orbital launch system. Aerospace experts note that achieving dual recovery could substantially reduce the costs of space transport and accelerate plans for future deep-space exploration missions to the Moon and Mars.",
+     "why": "La récupération simultanée des deux étages du Starship concrétise l'objectif de réutilisabilité spatiale intégrale.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Council on Foreign Relations",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxLNlp5dGxneW1GTlE3NS1ZNXZFVFVqYXJDUlhXWV9ZeUdIVGptYlVDX3k1ZDlVMDBRTkNweTVZNTBUYVhiV2doWTFtMDhrbVh2b1oxTl9ybHhXUU83bGlSSkZXSXFCTGEyNHRwd2h4QUo3S0hnekM0ZDlxZzRnQnpBelduTEtfZHBqclZ4cnpseTFDTE54ekNWNmI1bw?oc=5",
+     "headline": "A Caretaker Secretary-General Won’t End the UN Leadership Deadlock",
+     "headlineEn": "Un secrétaire général par intérim ne résoudra pas l'impasse de la direction de l'ONU",
+     "summary": "An analysis by the Council on Foreign Relations highlights the institutional shortcomings of appointing a temporary caretaker Secretary-General at the United Nations. Following an unprecedented Security Council deadlock that prevented consensus on a permanent successor, Guyana’s Catherine Pollard was designated to lead the international organization provisionally. However, experts warn that a temporary appointment lacks the political mandate required to address pressing geopolitical crises, reform internal bureaucracy, or resolve major power rivalries. The analysis concludes that without structural compromise among veto-wielding Security Council members, the UN risks prolonged institutional paralysis and diminished global diplomatic influence.",
+     "why": "L'intérim à la tête des Nations unies illustre la paralysie politique du Conseil de sécurité face aux crises internationales.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "BBC News",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+     "headline": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+     "headlineEn": "Le mouvement étudiant serbe choisit l'ancien gouverneur Dejan Šoškić comme Premier ministre",
+     "summary": "Two months after forcing the resignation of President Aleksandar Vučić, Serbia's student-led reform movement has agreed on former central bank governor Dejan Šoškić as its candidate for prime minister. The nomination of the respected economics professor brings rare administrative experience to the Student List, which previously lacked leaders with senior state governance background. Šoškić had resigned from the National Bank of Serbia in 2012 to protest against political interference in monetary policy. His appointment comes amid heightened political tensions and ongoing investigations into a catastrophic explosion at a Serbian munitions plant that experts suspect may involve foreign sabotage.",
+     "why": "Cette désignation vise à apporter une crédibilité institutionnelle à la transition politique serbe après la chute de Vučić.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTk2UWtlMWJnUUR2RlRlMXY4dnFLWGVkYVlEUzNMRkdDUks1cUtwellYU1ZheXc4aFNKWGJqNHpKMkd1Mk5jc1Z6Z1VPSUdnR3l6RFJOTnF6RVFrblJfWThOVmNKLUVWaWU4SkNxUWc4TS1WTmJQX1ZRRWpiZXZXR01abDVDYXhwSnRZaXVDNUxLQ2FYT3lTRnpPWFpCcFhhYlFuREQ5NmxDamc?oc=5",
+     "headline": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
+     "headlineEn": "L'Union européenne et les Pays-Bas s'opposent aux nouvelles restrictions américaines sur les puces électroniques",
+     "summary": "The European Union and the Netherlands have voiced strong objections to newly enacted United States export restrictions on advanced semiconductor technology. European officials argue that Washington’s unilateral measures undermine existing transatlantic agreements and place EU microchip equipment manufacturers at a severe economic disadvantage. Dutch authorities, home to semiconductor equipment giant ASML, cautioned that extra-territorial export controls threaten international trade supply chains and create regulatory uncertainty. EU trade representatives confirmed they are seeking emergency bilateral discussions with Washington to protect European industrial interests, warning that uncoordinated tech bans risk sparking broader trade disputes between the allied economies.",
+     "why": "Le différend souligne les frictions croissantes entre les alliés occidentaux concernant le contrôle unilatéral des puces stratégiques.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-espagne-le-parlement-nouvellement-%C3%A9lu-se-r%C3%A9unit-pour-la-premi%C3%A8re-fois-depuis-les-%C3%A9lections",
+     "headline": "Espagne : le Parlement nouvellement élu se réunit pour la première fois depuis les élections",
+     "headlineEn": "Spain: Newly elected Parliament meets for the first time since elections",
+     "summary": "Le nouveau Parlement espagnol s'est réuni ce mercredi 23 décembre dans une atmosphère d'incertitude politique marquée par des négociations gouvernementales ardues. À l'issue des dernières élections législatives du mois dernier, le bloc de droite a obtenu une majorité relative mais peine toujours à formaliser une alliance stable avec l'extrême droite. Cette session inaugurale se déroule alors que les négociations pour constituer le futur gouvernement s'éternisent sans garanties d'accord rapide. L'absence de majorité absolue claire au Congrès des députés fait craindre un blocage institutionnel prolongé et d'éventuelles difficultés à faire voter le prochain budget national.",
+     "why": "L'absence de majorité claire au Parlement espagnol complique la formation d'un gouvernement stable au sein de la quatrième économie de la zone euro.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV19TUjNkWVhWT1d6UnVaY25aZTJoZjI3N2RWeVJjbVRoeWFuTFduSmJuVk9xbndLdzhlTHFOVVRHUU5pWS1OV2RNeGFJM091OXM1M3RLeG5xem5Ec1NENXlYdmxwbFpGVlg3WENDV19TcmRMLVd1UzR2WGpFbUVVMTBnSVllbmo3Qm9zeURTa1RqdERvQU10VjREWDlpQkY1Wm9oZmZUTUl4?oc=5",
+     "headline": "Toyota, Nissan in talks on engine supply, capital tie-up, Nikkei says",
+     "headlineEn": "Toyota et Nissan négocient un accord de fourniture de moteurs et une alliance au capital, selon le Nikkei",
+     "summary": "Japanese automotive giants Toyota Motor and Nissan Motor have entered talks regarding a potential engine supply agreement and strategic capital tie-up, according to media reports from the Nikkei. The potential partnership highlights shifting dynamics in the global car industry as manufacturers face mounting pressure from trade tariffs and slowing traditional vehicle sales. Toyota has experienced strong operational profits driven by record hybrid vehicle sales, while Nissan seeks operational synergies to offset headwinds in major international markets. If finalized, the collaboration could allow both automakers to streamline research and development spending on internal combustion and hybrid powertrains while sharing production infrastructure.",
+     "why": "Un rapprochement entre les deux géants japonais permettrait d'amortir les coûts industriels face à la concurrence internationale et aux droits de douane.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd1_hMnc?oc=5",
+     "headline": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+     "headlineEn": "EXCLUSIF : La Chine envisage d'élargir les restrictions d'exportation de terres rares face à la loi américaine sur les puces",
+     "summary": "China is considering expanding export restrictions on critical rare earth elements in response to comprehensive semiconductor legislation passed by the United States Congress. According to sources familiar with the matter, Chinese policymakers are reviewing measures that could restrict shipments of refined minerals essential for high-tech manufacturing, defense systems, and electronics assembly. The potential retaliatory move threatens to disrupt global tech supply chains and escalated market anxieties across international stock exchanges. Market analysts warn that tighter Chinese quotas on rare earths could trigger renewed trade volatility and force Western technology companies to seek alternative, more costly sourcing options.",
+     "why": "Une restriction chinoise sur les terres rares risquerait de paralyser de nombreuses filières technologiques mondiales dépendantes de Pékin.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Bloomberg",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTjFYdUZoREtNT1ZjXzM3OXl6a1Iwc2ZhRWloVVdaWmU3VUdkd0NEZWtVYk9CZzhDTmcxVUppa2ZrdlJ6Y3E4pDJvdk9RU0NwYUN0UVJzUDlpRjR6Y28wR0J4SmVxUklRYkNCMHpVUGdFTVRPUllLQUc1TlBoa1A4VDJLZFU5VWZ1aUZEZXBsZmdpNEpZX0Fpck1nbnNXaHI4SkJsNUQ4YWtGZw?oc=5",
+     "headline": "Boeing Wins $6.8 Billion Jet Order From Taiwan’s Eva Air",
+     "headlineEn": "Boeing décroche une commande d'avions de 6,8 milliards de dollars auprès de la compagnie taïwanaise EVA Air",
+     "summary": "American aerospace manufacturer Boeing has secured a major commercial contract valued at $6.8 billion from Taiwan's EVA Airways for new widebody passenger aircraft. The multi-billion-dollar order provides a significant financial boost to Boeing’s order book as it works to stabilize commercial manufacturing outputs and recover market share. EVA Air announced the procurement to modernize its long-haul fleet and expand flight capacity across transpacific and regional Asian routes. The transaction represents one of the largest single commercial aviation deals signed in the region this quarter, signaling sustained passenger demand and fleet renewal efforts among major Asian carriers.",
+     "why": "Cette commande majeure apporte un soutien financier précieux à Boeing dans un contexte de reconstruction de sa production commerciale.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHlZOVpOYjF0ZjdXOVo5OExlaGJuQ0RVdWtXZWkzNExwbXdDUHJ3V29GWDNpOGVscUhmV29hWkJKTXRLV2ZZRXc1eExfQzNGclBsaUE5MERzekZka1hxRkw4RDBGa0o2TDhnaWNGbElROVRkVVVsdTVGMG0yaHVJeDBOTlJVeDFGWXBUR21PMmpQUnZhRUxB?oc=5",
+     "headline": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
+     "headlineEn": "SpaceX réussit sa première double capture de Starship dans sa quête de réutilisabilité totale des fusées",
+     "summary": "SpaceX achieved a technical breakthrough on Tuesday by successfully catching both stages of its massive Starship launch vehicle during a single test flight. The company managed to recover the heavy Super Heavy booster and the Starship upper stage at its Starbase launch facility following orbital deployment. This milestone represents a major step forward in Elon Musk's long-standing ambition to develop fully and rapidly reusable space rockets. Aerospace engineers noted that recovering both components substantially reduces spaceflight launch expenses and accelerates mission turnaround schedules for future lunar and deep-space transport operations.",
+     "why": "La récupération réussie des deux étages du lanceur ouvre la voie à une réduction drastique des coûts d'accès à l'espace.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC News",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+     "headline": "Kenya declares itself free of Ebola after 42 days with no new cases",
+     "headlineEn": "Le Kenya se déclare libéré de l'épidémie d'Ebola après 42 jours sans nouveau cas",
+     "summary": "Kenyan public health authorities have officially declared the end of the country's recent Ebola outbreak after completing a mandatory 42-day monitoring period with zero new recorded infections. The health ministry confirmed that the localized outbreak resulted in nine total cases and two deaths, all epidemiologically linked to the initial index case. Rapid contact tracing, swift isolation protocols, and community health interventions prevented wider transmission across the country's population centers. World Health Organization officials commended Kenya's transparent emergency response mechanism, emphasizing that vigilance will remain high to prevent potential re-emergence of viral hemorrhagic fevers in the region.",
+     "why": "La maîtrise rapide de l'épidémie au Kenya démontre l'efficacité renforcée des systèmes de surveillance sanitaire en Afrique de l'Est.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC News",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+     "headline": "Dozens killed in second deadly mudslide in Peru in a week",
+     "headlineEn": "Des dizaines de morts dans un second glissement de terrain meurtrier au Pérou en une semaine",
+     "summary": "Devastating mudslides triggered by torrential rainfall have killed dozens of people in Peru, marking the second catastrophic landslide disaster to strike the Andean nation within a single week. Emergency responders continue searching through thick debris as overflowing rivers and flooded mountain slopes destroyed homes and cut off rural transportation routes. Meteorologists attribute the unprecedented precipitation levels to the strongest El Niño weather phenomenon recorded to date. Climate scientists warn that warmer ocean temperatures are worsening extreme rainfall patterns across South America, placing vulnerable mountain communities at heightened risk of severe natural disasters.",
+     "why": "L'intensité exceptionnelle du phénomène El Niño illustre les impacts graves du dérèglement climatique sur les catastrophes naturelles.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
+     "headline": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+     "headlineEn": "La NBA accorde une franchise d'expansion à Las Vegas pour la saison 2029-2030",
+     "summary": "The National Basketball Association has officially approved a new expansion franchise for Las Vegas, scheduled to begin play in the 2029-30 season. Team owners voted unanimously to expand the league after reviewing commercial interest and infrastructure development in the city. Las Vegas becomes the newest major American sports market to secure an NBA team following years of hosting summer league games and tournament events.",
+     "why": "L'attribution d'une franchise NBA confirme la transformation de Las Vegas en capitale majeure du sport professionnel nord-américain.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261223-argentine-lourdes-peines-prononc%C3%A9es-cadre-mort-diego-maradona",
+     "headline": "Argentine : lourdes peines prononcées dans le cadre de la mort de Diego Maradona",
+     "headlineEn": "Argentina: Severe sentences handed down in trial over Diego Maradona's death",
+     "summary": "Un tribunal argentin a condamné six professionnels de santé à des peines de prison pour leur responsabilité pénale dans le décès de la légende du football Diego Maradona. Les juges ont estimé que les soins prodigués après son intervention chirurgicale présentaient des graves négligences et des conditions d'hygiène insuffisantes. Les filles de l'ancien champion du monde ont exprimé leur soulagement après des années de combat judiciaire.",
+     "why": "Ce verdict très attendu conclut plusieurs années de procédures judiciaires sur les circonstances entourant la fin de vie du footballeur argentin.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 28,
+  "of": 29,
+  "items": 251,
+  "skipped": [
+   "Euronews (FR): HTTP 406"
+  ]
+ },
+ "words": 3286,
+ "readMin": 16,
+ "storyCount": 23
+}
