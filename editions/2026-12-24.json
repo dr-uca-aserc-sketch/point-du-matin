@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-24",
+ "kind": "daily",
+ "heat": 0.6,
+ "oneThing": "",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Guerre en Ukraine et trêve de Noël",
+   "change": "Entrée en vigueur d'un cessez-le-feu de 48 heures précédée de bombardements russes meurtriers à Kiev et Zaporijia, tandis que SpaceX admet avoir restreint Starlink."
+  },
+  {
+   "n": "02",
+   "thread": "Tensions commerciales entre Washington et Pékin",
+   "change": "Les États-Unis et la Chine prolongent leur trêve commerciale de six mois, malgré des menaces chinoises de riposte face aux restrictions américaines sur l'IA."
+  },
+  {
+   "n": "03",
+   "thread": "Succession à la tête de l'ONU",
+   "change": "Faute de consensus au Conseil de sécurité, l'ONU désigne Catherine Pollard comme secrétaire générale par intérim pour deux mois."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "Europe",
+   "source": "Reuters",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+   "headline": "Christmas truce takes effect in war-weary Ukraine",
+   "headlineEn": "La trêve de Noël entre en vigueur dans une Ukraine épuisée par la guerre",
+   "contested": "Moscou accuse Kiev d'avoir violé le cessez-le-feu dès son entrée en vigueur par des tirs d'artillerie et de drones, tandis que Kiev et ses alliés dénoncent des bombardements russes massifs survenus juste avant la trêve.",
+   "why": "Cette trêve temporaire offre un répit fragile mais illustre les tensions extrêmes persistent sur le front.",
+   "stat": "48",
+   "statLabel": "heures de trêve temporaire prévues pour Noël entre la Russie et l'Ukraine",
+   "chart": null,
+   "paras": [
+    "A temporary forty-eight hour Christmas ceasefire took effect across Ukraine following intense diplomatic maneuvers involving Washington, Kyiv, and Moscow. The pause in fighting was designed to allow war-weary citizens and military personnel on both sides a brief period of peace during the holiday season. However, the atmosphere remains deeply tense as both nations maintain high operational readiness along the extensive front lines. Defense officials warned that any perceived violation could trigger immediate military responses, highlighting how fragile this holiday truce truly is for millions of civilians seeking refuge.",
+    "Just hours before the scheduled deadline, Russian forces launched widespread aerial bombardments targeting multiple urban centers, including Kyiv and Zaporizhzhia. Reports indicate that dozens of missiles and over two hundred attack drones struck critical energy infrastructure and residential areas, killing at least seventeen people and cutting power to hundreds of thousands of households. A drone strike also damaged the Red Cross office in the capital, injuring staff members and causing fires. Ukrainian President Volodymyr Zelenskyy condemned the assault as a cynical attempt to inflict maximum suffering right before the ceasefire began.",
+    "Almost immediately after the truce went into effect, Russian defense authorities publicly alleged that Ukrainian forces breached the terms by firing artillery shells and deploying attack drones against frontline Russian positions. Meanwhile, Ukrainian authorities reported ongoing shelling in several eastern sectors, asserting that Moscow was using the announcement merely as cover to conceal continued tactical operations. European leaders, including officials from Britain and France, supported proposals to extend the temporary pause into January, arguing that a prolonged cessation of hostilities is essential to establish conditions for meaningful diplomatic talks.",
+    "Compounding the military developments, tech company SpaceX confirmed it had restricted Ukrainian access to its Starlink satellite internet network regarding certain offensive drone operations. SpaceX justified its intervention by stating that Ukrainian forces engaged in unauthorized large-scale drone activities that breached service agreements. The restriction generated significant concern among Ukrainian commanders who rely heavily on Starlink for battlefield communications, navigation, and real-time coordination. While SpaceX indicated that some restrictions were subsequently eased, the episode underscores the vulnerability of military operations dependent on private global technology corporations.",
+    "The security situation along regional borders also saw escalations leading up to the holiday pause. In Northern Europe, Finnish fighter jets intercepted and destroyed a suspicious unmanned airborne object that violated the nation's airspace along its eastern border with Russia. Finnish military authorities confirmed the object was either an advanced drone or a missile, though they refrained from attributing its launch directly to Russian state forces. Nevertheless, the incident highlights how the war's ripple effects continue to threaten neighboring nations, maintaining high alert levels across NATO member states.",
+    "As civilians attempt to observe Christmas amidst nationwide blackouts and destruction, humanitarian agencies remain stretched to capacity. Emergency workers in Kyiv and surrounding regions continue clearing rubble and restoring essential utilities damaged by pre-truce strikes. While the brief pause offers fleeting moments of quiet for soldiers in frozen trenches and families in cold homes, long-term prospects for peace remain uncertain. Both warring sides appear prepared to resume full-scale combat once the agreed deadline expires, leaving the international community watching closely to see if diplomacy can gain traction."
+   ]
+  },
+  {
+   "desk": "International",
+   "source": "AP News",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
+   "headline": "US and China agree to extend their trade truce for 6 months",
+   "headlineEn": "Les États-Unis et la Chine conviennent de prolonger leur trêve commerciale de 6 mois",
+   "contested": "",
+   "why": "L'extension du gel tarifaire apporte un apaisement temporaire aux marchés mondiaux malgré la persistance des rivalités technologiques.",
+   "stat": "6",
+   "statLabel": "mois de prolongation de la trêve commerciale accordés entre les États-Unis et la Chine",
+   "chart": null,
+   "paras": [
+    "The United States and China have formally agreed to extend their bilateral trade truce by six months, effectively postponing potential tariff hikes that threatened to disrupt global markets. US Treasury Secretary Scott Bessent announced that both nations agreed to move the expiration date of the Busan Agreement to July. This diplomatic extension provides significant relief to international businesses and supply chains that have been bracing for renewed economic conflict between the world's two largest economies. The decision reflects a mutual desire to prevent immediate economic destabilization during a period of broader international volatility.",
+    "Under the terms of the renewed agreement, both Washington and Beijing will keep existing tariff rates at lower levels while easing export restrictions on critical raw materials. Most notably, Beijing agreed to facilitate smoother exports of rare earth elements, which are vital components in manufacturing electric vehicles, fighter jets, and advanced weaponry. In return, Washington committed to maintaining current tariff structures without imposing the extreme surcharges exceeding one hundred percent that were previously threatened. Market analysts reacted positively to the announcement, noting that stock markets stabilized following weeks of acute trade anxiety.",
+    "Despite the extended commercial truce, significant friction persists over high-technology trade and semiconductor manufacturing capabilities. The US administration continues to evaluate tighter restrictions on advanced artificial intelligence microchips and semiconductor equipment sales to Chinese companies. Chinese foreign ministry representatives issued stern warnings against such measures, stating that Beijing would implement decisive countermeasures to protect domestic firms against unfair technological suppression. This tension highlights that while traditional commodity trade enjoys a temporary reprieve, the strategic competition for dominance in next-generation artificial intelligence technologies remains fiercely contested.",
+    "European and Asian partners have expressed mixed reactions to the American technology restrictions and the trade truce. European Union representatives expressed regret regarding US legislation restricting semiconductor equipment exports, emphasizing that unilateral trade actions disrupt global technology supply chains and create compliance burdens for European firms. Meanwhile, authorities in Singapore launched criminal investigations into tech firms suspected of diverting advanced Nvidia chips to Chinese buyers in violation of export controls. These domestic and international enforcement actions illustrate how global business hubs are forced to navigate the widening geopolitical divide between Washington and Beijing.",
+    "Political dynamics within both nations heavily influence the trade relationship moving forward. In the United States, upcoming shifts in Congressional leadership are expected to increase pressure for stronger defense measures regarding Taiwan and expanded curbs on high-tech exports. In Beijing, President Xi Jinping continues to consolidate economic policy leadership while managing domestic growth challenges and automotive sector slumps. Economic advisors point out that while the six-month window prevents immediate economic escalation, fundamental structural disagreements regarding state subsidies, intellectual property protection, and market access remain largely unaddressed by the current truce framework.",
+    "Global equity markets reacted with general optimism following the truce extension, as key indexes posted modest gains during holiday-thinned trading sessions. Commodity markets also adjusted, with rare earth mining stocks experiencing minor retreats after supply bottleneck fears eased. However, corporate leaders emphasize that long-term investment planning remains challenging under temporary agreements that require frequent renewals. As the new July deadline approaches, international business leaders will watch closely to see whether US and Chinese negotiators can translate this temporary ceasefire into a durable, long-term trade framework for global commerce."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSUtfY21oZWNMdThPaGNneERoeFRrekVnOFRnUndEMXAzckV1SmtJMVJsUEdHNmVLMlZtUlB6bk50OTNwVWd0VllQNFE3SG94RTVfNnhuZ0d0dE5tNlEwSHhyNnFPOEtQamZXc2lHcjNtckhMMVFGaUp3ell4UU5zS00wc0pLTUZjVnBINWJ3VUFfMWVrbnhJQm1YakxUTzQ?oc=5",
+     "headline": "Wie Jean Spautz seinen Sohn Marc politisch geprägt hat",
+     "headlineEn": "How Jean Spautz politically influenced his son Marc",
+     "summary": "Die politische Laufbahn von Marc Spautz ist seit jeher eng mit dem politischen Erbe seines Vaters Jean Spautz verbunden, einer der prägendsten Persönlichkeiten der luxemburgischen Nachkriegspolitik und Gewerkschaftsbewegung. Der langjährige Kammerpräsident Jean Spautz prägte über mehrere Jahrzehnte hinweg die christlich-soziale Volkspartei CSV sowie die gesellschaftliche Debatte im Großherzogtum maßgeblich. Marc Spautz führte diese familiäre Tradition konsequent fort und übernahm im Laufe der Jahre sowohl innerhalb der Partei als auch in der Gewerkschaftsarbeit zentrale Führungsaufgaben. Dieser persönliche Rückblick beleuchtet das besondere Spannungsfeld zwischen väterlichem Vorbild, eigener politischer Profilierung und dem kontinuierlichen Einsatz für die Belange der Arbeitnehmer.",
+     "why": "Met en lumière la transmission politique et syndicale au sein de la CSV, un parti clé du gouvernement luxembourgeois.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVEh4aU5OcVFzV2g3dHhXYzdJT0E1NnRGUFJoZTRfeUNVd2hlZkdoaldNcEEwVmQzaEowaHQ4M1FhYXFiamNnM0VPcU9kVS1mN1ZuTFRUSXZXbmxQcUkwc2cwV01RcDg1X3V0trQtb1lrcDc9d19KSEZTdk84RW5FS2JDcUNJSzBTWVFDNkNXQjlNc3NjRlJTZWdROGVwazAyY0hrMVBfSUZoTGx1Und1UENkN0JFZmZUbEN6VkRBUFVPb0J3MDlXbW9TQQ?oc=5",
+     "headline": "Deutsches Gericht: Grenzkontrollen zwischen Luxemburg und Deutschland doch rechtens",
+     "headlineEn": "German court rules border controls between Luxembourg and Germany legal after all",
+     "summary": "Ein deutsches Gericht hat rechtskräftig entschieden, dass die temporär eingeführten Grenzkontrollen an den Übergängen zwischen Luxemburg und Deutschland juristisch rechtmäßig sind. Die Anordnung dieser Kontrollen durch die deutschen Sicherheitsbehörden war zuvor von zahlreichen Kritikern, Politikern und Pendlern scharf infrage gestellt worden, da sie den freien Personenverkehr im Schengen-Raum erheblich beeinträchtigen. Die zuständigen Richter begründeten ihr aktuelles Urteil jedoch mit den übergeordneten Sicherheitsinteressen sowie den rechtlichen Ausnahmeregelungen der Europäischen Union. Für die zehntausenden täglichen Grenzpendler bedeuten die Kontrollen somit weiterhin spürbare Verzögerungen und Zeitverluste im grenzüberschreitenden Berufsverkehr auf den wichtigen Verbindungsachsen.",
+     "why": "Les contrôles aux frontières allemandes impactent directement les milliers de frontaliers se déplaçant quotidiennement vers le Luxembourg.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNU1NZmI1NnRud1VnZ0M2VG1hOGgxYThEU1RBTU1hRFhZVXhwUGF0NUlXZ09fOHZIZHN2cGctTkZhazZFOE5pMlVVT0tscTVTN0JlcFp2aUlTRGMySC1BdXJJT2NIZXdjRUZUQ0lwbV9wQlB3cnZTcl9hamNmd2lpQk5ubWJQLVptdEtZUnVhSzlsQjFsM3A4RUF0YWp4NDVUdGRTUXZjYjZtc00xUUE?oc=5",
+     "headline": "Mehrere Staus nach Unfällen auf den Autobahnen am Mittwochabend",
+     "headlineEn": "Multiple traffic jams following accidents on motorways on Wednesday evening",
+     "summary": "Am Mittwochabend haben mehrere schwere Verkehrsunfälle auf den luxemburgischen Hauptautobahnen A6 und A1 zu erheblichen Verkehrsbehinderungen und kilometerlangen Staus geführt. Nach Zusammenstößen, an denen jeweils mehrere Fahrzeuge direkt beteiligt waren, mussten einzelne Fahrspuren von den Rettungskräften zeitweise komplett für den Verkehr gesperrt werden. Die zuständigen Rettungsdienste sowie die Polizei waren rasch vor Ort, um die Unfallstellen abzusichern, Verletzte zu versorgen und die beschädigten Wagen wegzuräumen. Trotz des schnellen Eingreifens der Einsatzkräfte benötigten die Autofahrer im feierabendlichen Berufsverkehr viel Geduld, bis sich der dichte Verkehr auf den betroffenen Streckenabschnitten schrittweise wieder normalisieren konnte.",
+     "why": "Perturbations majeures sur le réseau autoroutier luxembourgeois affectant le trafic à la veille des fêtes.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanhoRTlqOEZKUUx4ZWpYZ2VaOEFCR21ENV9jYlpVY21IMWRwa3ZyYkhka2hSYkJXcnNHbGtoa2ZPbjFqMkdkQ3NCd0ZBQW14NTFvdXgwMGdpbWRPLVBNMDF2NS1ZQ2lYLW45U3A0WWdzQkIzYzZsVVpkVjY0SW9Va0kyaFNjU0FacHZ3?oc=5",
+     "headline": "Finnish fighter jets shoot down suspected drone or missile in country’s airspace",
+     "headlineEn": "Des chasseurs finlandais abattent un drone ou missile suspect dans leur espace aérien",
+     "summary": "Finnish air force fighter jets intercepted and shot down an unidentified flying object after it crossed the country's eastern border. Officials indicated that the target was suspected to be an unmanned aerial vehicle or a missile entering Finnish airspace without authorization. Authorities declined to confirm whether the device had been launched directly from Russian territory, maintaining a cautious official stance while investigations continue. The incident comes amid heightened tensions along the Nordic nation's border, reinforcing military readiness across NATO's eastern flank as European defense officials monitor potential airspace violations and security threats.",
+     "why": "Témoigne des tensions militaires accrues et des risques d'incidents aériens sur le flanc est de l'OTAN.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTdOT2pwWG5tYTI3Z0VMZ1U1LWR6NTd5OVdkWVBqaXVqdzBPVkxKSUNXZ3dWQ1k2bkdabHozMkJtZWVoTG1mbzRBblFfeGRIZmNCVWJZMG5RMm9oZEs2SDZtZVVrci0zaTdSdDU0MVA4TVJEemFlOXFPNk8wdDUxQ3J0TkY4aWlYR1lXTWJsTXZNaWdUNXZUNzFTQzJhZExwbWxnUmZFWXZ4NTg?oc=5",
+     "headline": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+     "headlineEn": "L'ONU approuve un secrétaire général par intérim faute d'accord sur un successeur",
+     "summary": "The United Nations General Assembly has formally approved Catherine Pollard as caretaker secretary-general following the body's failure to agree on a permanent successor to António Guterres. This decision marks the first time since 1961 that member nations have been unable to select a permanent leader before the term expired. Pollard will serve a brief two-month interim term while diplomatic negotiations among member states continue behind closed doors. The diplomatic impasse highlights deep divisions within the UN Security Council and General Assembly, leaving the organization's long-term leadership direction undecided heading into 2027.",
+     "why": "Révèle l'impasse diplomatique et les divisions profondes au sein des Nations unies pour désigner sa direction.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0s4Z2dXc1JCTXh6aElkNlhtS2stNFpXR0ozVWpLdi1LMzRBdmIxRWEzQWN2Q1RqdVBhOEhrVGxoV1lRZlM2bVlQcUhWaXdqM3Rnc21obHZfUFRGQThSaWthTnNuUU14SDczOWc0YVN0Q3YwYlRGYVV3V2lzTkt4YkdhOXUwQldKVE9pVnc5VjMzT01WQ3kxQ3B1alpFR2hOZmF3QWJWemZUSlk?oc=5",
+     "headline": "Hezbollah suspends Lebanon protests for Christmas holiday",
+     "headlineEn": "Le Hezbollah suspend ses manifestations au Liban pour la période de Noël",
+     "summary": "Hezbollah announced a temporary suspension of its anti-government demonstrations across Lebanon for December 24 and 25 to mark the Christmas holiday. The decision comes after more than three weeks of intense street protests demanding the resignation of the Lebanese prime minister and president amid rising political friction over disarmament efforts. While the Iran-backed movement paused rallies out of deference to fellow citizens during the festive period, its leadership warned that public mobilization would resume immediately after the holiday. The pause provides brief relief in Beirut following recent clashes and protests.",
+     "why": "Offre un répit temporaire dans la crise politique libanaise alors que les pressions pour le désarmement du groupe s'intensifient.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+     "headline": "Suicide attack kills several at funeral in Pakistan",
+     "headlineEn": "Un attentat suicide fait plusieurs morts lors d'une cérémonie funèbre au Pakistan",
+     "summary": "A suicide bombing targeted a funeral service near Peshawar in northwestern Pakistan, killing at least 12 people and wounding dozens of mourners. Emergency responders rushed to the scene to transport victims to local hospitals, while security forces cordoned off the area to conduct forensic investigations. The attack represents one of the deadliest violent incidents in the region in recent months, raising fresh security concerns across Khyber Pakhtunkhwa province. No group immediately claimed responsibility for the strike, which underlines ongoing militant threats and political instability in Pakistan's border regions.",
+     "why": "Illustre la dégradation continue de la sécurité et la menace terroriste persistante dans le nord-ouest du Pakistan.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Euronews",
+     "lang": "fr",
+     "url": "https://fr.euronews.com/video/2026/12/24/un-glissement-de-terrain-au-perou-fait-56-morts-sur-linteroceanic-highway",
+     "headline": "Pérou : le bilan de la coulée de boue s'alourdit à 61 morts et 60 disparus",
+     "headlineEn": "Peru: Death toll from landslide rises to 61 with 60 missing",
+     "summary": "Un glissement de terrain dévastateur provoqué par de fortes pluies liées au phénomène El Niño a frappé la région de Puno, dans le sud-est du Pérou. Selon les services de la défense civile, le bilan s'est alourdi à au moins 61 morts et 60 personnes portées disparues. Des coulées de boue et de rochers ont détruit des habitations, emporté un tronçon de l'autoroute interocéanique et englouti plusieurs véhicules dans une rivière voisine. Les équipes de secours poursuivent leurs recherches dans des conditions extrêmement difficiles pour retrouver d'éventuels survivants sous les décombres.",
+     "why": "Souligne les ravages humains et matériels causés par l'intensité exceptionnelle du phénomène climatique El Niño en Amérique du Sud.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Euronews",
+     "lang": "fr",
+     "url": "https://fr.euronews.com/video/2026/12/24/incendie-dans-un-bidonville-du-cap-des-familles-sans-abri-a-lapproche-de-noel",
+     "headline": "Afrique du Sud : des familles sans abri à Noël après un incendie dans un bidonville du Cap",
+     "headlineEn": "South Africa: Families left homeless at Christmas after fire in Cape Town informal settlement",
+     "summary": "Un violent incendie s'est déclaré mercredi 23 décembre dans le quartier informel de Joe Slovo, au Cap, détruisant plusieurs centaines de logements de fortune. Des centaines de familles sud-africaines se retrouvent sans toit et démunies à la veille des fêtes de Noël, ayant perdu la totalité de leurs biens dans les flammes. Les équipes de secours et les autorités locales sont déployées sur place pour évaluer l'étendue des dégâts et fournir une assistance d'urgence aux sinistrés. Cet évènement tragique met en lumière la vulnérabilité extrême des habitants des bidonvilles face aux risques d'incendie.",
+     "why": "Met en évidence la précarité des bidonvilles sud-africains et l'impact dévastateur des sinistres sur les populations vulnérables.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTRtdTZmaEh2MEFaRUJ3NXMzYXFLZ3liNVdNQUVJUjVESXJob0IwVzVNZjA0akFFUUJlUnpUODBDUk9fdG5BOW1tTHR6ZmM2Rm5QdHdRLVY4ODhPY1BVTkZrWVlCWVRtb2xhQmduTHpFbW9oRGw1SV9MZXVLNTRvTlBGLXpES2RURHFsSXBiZmVzSmhGb09yWTMxaURDa1NaQ1E?oc=5",
+     "headline": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
+     "headlineEn": "Un juge fédéral bloque le projet d'expulsion de milliers de réfugiés somaliens par l'administration Trump",
+     "summary": "A US federal judge has issued an order halting the Trump administration's plan to deport thousands of Somali refugees residing in the United States. The legal challenge was brought by civil rights organizations arguing that removing the refugees would violate federal law and international protections given ongoing conflict in Somalia. The court ruling temporarily blocks immigration enforcement agencies from carrying out forced deportations while full judicial proceedings continue. The decision marks a major legal setback for the administration's aggressive immigration agenda and provides temporary relief to Somali communities across several American states.",
+     "why": "Constitue un frein judiciaire majeur aux politiques d'expulsion de l'administration américaine concernant les réfugiés.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Council on Foreign Relations",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObklKN1Rmb3ZMaFlsbHZqeWNfbklGMmVHQkpPNnI5REVzeW1lb3d3aUR3aFA3dkNRbmIySThMblJMblc1M0hJWHZjNUpYVXpTRkJvNmp4dnc1UVEwbXEzMGhWRFJhc3EyTWMtVm5JOU53VER1akYzTDl3QmtrV2NERQ?oc=5",
+     "headline": "Why Japan Needs a Robust New Security Strategy",
+     "headlineEn": "Pourquoi le Japon a besoin d'une nouvelle stratégie de sécurité robuste",
+     "summary": "An analysis published by the Council on Foreign Relations examines why Japan must accelerate the overhaul of its national defense architecture in response to deteriorating Indo-Pacific stability. Rising military assertiveness from China, combined with North Korean missile advancements and regional geopolitical shifts, forces Tokyo to re-evaluate its traditional pacifist posture. The commentary highlights the urgent need for enhanced deterrence capabilities, deeper integration with Allied defense networks, and increased defense spending. Adapting Japan's strategic guidelines is presented as essential to safeguarding regional maritime routes and preserving balance of power across East Asia in coming years.",
+     "why": "Analyse le pivot stratégique de Tokyo face aux défis sécuritaires croissants en Indo-Pacifique.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "Luxemburger Wort",
+     "lang": "DE",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVEh4aU5OcVFzV2g3dHhXYzdJT0E1NnRGUFJoZTRfeUNVd2hlZkdoaldNcEEwVmQzaEowaHQ4M1FhYXFiamNnM0VPcU9kVS1mN1ZuTFRUSXZXbmxQcUkwc2cwV01RcDg1X3V0clQtb1lrcDc5d19KSEZTdk84RW5FS2JDcUNJSzBTWVFDNkNXQjlNc3NjRlJTZWdROGVwazAyY0hrMVBfSUZoTGx1Und1UENkN0JFZmZUbEN6VkRBUFVPb0J3MDlXbW9TQQ?oc=5",
+     "headline": "Deutsches Gericht: Grenzkontrollen zwischen Luxemburg und Deutschland doch rechtens",
+     "headlineEn": "German court rules border controls between Luxembourg and Germany legal after all",
+     "summary": "Ein deutsches Gericht hat rechtskräftig entschieden, dass die wiedereingeführten Grenzkontrollen an der Staatsgrenze zwischen Luxemburg und Deutschland vollkommen rechtens sind. Mit dieser gerichtlichen Entscheidung wird der juristische Streit über die Zulässigkeit von stationären und Stichprobenkontrollen innerhalb des europäischen Schengen-Raums vorerst beigelegt. Die umstrittenen Maßnahmen waren von den deutschen Behörden primär mit Sicherheitsbedenken sowie der notwendigen Steuerung der unregulierte Migration begründet worden. Für die zahlreichen täglichen Berufspendler und den grenzüberschreitenden Wirtschaftsverkehr in der Großregion bedeutet das Urteil, dass sie sich auch weiterhin auf wiederkehrende Ausweiskontrollen, potenzielle Staus und spürbare Zeitverzögerungen an den Grenzübergängen einstellen müssen.",
+     "why": "Cette décision confirme la légalité des contrôles aux frontières allemandes, affectant directement les frontalier·ères luxembourgeois·es.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "FR",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcDlDcGV3ank0MWZldExEcGNzMTRJRVJ0Z3h2cU5UWWh2SkxuS2V0QTFMVHFGR1ZyUmUxYmhKMl9NeF9YOFBrX3pwaERyT1ZZYVJMZzlvMVRIYWtsNmQwM0ZOS0RiYmxuX1lSaHJsQzBBNmVCbDFSRloxcm1PT3ppS3pfUGh5RzBoRVMtZ1JDSWRjeXpsS2FaeWl1eFRieEJJTXNVZTBB?oc=5",
+     "headline": "Drone ou missile: La Finlande a abattu un \"objet volant\" en provenance de Russie",
+     "headlineEn": "Drone or missile: Finland shoots down \"flying object\" coming from Russia",
+     "summary": "Les forces armées finlandaises ont abattu un objet volant non identifié qui venait de franchir la frontière orientale du pays en provenance directe du territoire russe. Selon les déclarations officielles des autorités militaires locales, l'appareil intercepté serait soit un drone d'observation soit un missile ayant violé l'espace aérien souverain de la Finlande. Des avions de chasse de l'armée de l'air ont été immédiatement déployés pour intercepter et neutraliser cette menace aérienne potentielle. Cet incident sécuritaire d'une gravité inédite survient dans un contexte de fortes tensions géopolitiques le long de la frontière nord-orientale de l'Union européenne et fait désormais l'objet d'une enquête approfondie.",
+     "why": "Cet incident aérien souligne la vulnérabilité directe et l'escalade des tensions militaires aux frontières nord-orientales de l'UE.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "FR",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM1k2MjJrcGxzQzNqSGpNcDdPSWhrVFAzbmpnT2ZWMWhJcHc4TTJIbkhodTl1SXFEVDQ4TUdjZnplQk9NOWROMXJJaXI5MnNCQWxXMGF1M0J0X0NaNW5wdGI0dUljdTlkUUh0NEZoOTJkcXpfMmhwUl94SkhINy1WN2lQLVhoV09VaThQQk5JZVdYRm5qR1NIWjJuZ0c2ZkZGMG1J?oc=5",
+     "headline": "Incapable de choisir un nouveau chef: L'ONU nomme Catherine Pollard secrétaire générale par intérim",
+     "headlineEn": "Unable to choose a new leader: UN appoints Catherine Pollard as interim secretary-general",
+     "summary": "Faute d'accord entre les États membres de l'Assemblée générale et du Conseil de sécurité pour élire un successeur permanent à António Guterres, l'Organisation des Nations unies a officiellement nommé Catherine Pollard au poste de secrétaire générale par intérim. Il s'agit de la toute première fois depuis 1961 que l'organisation internationale se trouve dans l'incapacité de choisir un dirigeant à l'échéance d'un mandat ordinaire. Madame Pollard assurera cette transition diplomatique cruciale pour une durée initiale fixée à deux mois. Cette situation institutionnelle inédite illustre la profondeur des fractures et des blocages géopolitiques actuels au sein des plus hautes instances de décision de la communauté internationale.",
+     "why": "Ce blocage institutionnel sans précédent traduit une paralysie diplomatique mondiale au sommet de la gouvernance internationale.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXdIS3BPSHJ3dzlfMWNyUmE0eS0tcmVqTHlSczY2UUdpUVowNzY4ZUtZandqejVjOUJPVGhtTUgtNklFTGd6Y1BKT2dQVENCbDVGRHBrcWlUMVVHRDR3aEVUUnQwaENKemtoMjNSNF9rNjAxSWwyV2JhbzdsakhtdnhXV1kxMER1UDlNMUdIMVZvLXRTRk9tenVoOEx0YVViM3RzYjhJ?oc=5",
+     "headline": "European shares hit five-week high in holiday-thinned trade",
+     "headlineEn": "Les actions européennes atteignent un plus haut de cinq semaines dans un marché calme avant les fêtes",
+     "summary": "European stock markets climbed to a five-week high on Wednesday as trading activity thinned out significantly across key regional exchanges ahead of the Christmas holidays. Investor sentiment received a notable boost from quiet market conditions and lighter trading volumes across major equity benchmarks in London, Frankfurt, and Paris. Market participants gradually adjusted their financial portfolios before exchanges scheduled early closures or extended breaks for the festive season. Despite persistent global economic uncertainties and shifting trade dynamics, European shares managed to sustain modest gains across major industrial sectors, ending the shortened trading session on an optimistic note for international investors.",
+     "why": "Ces mouvements reflètent la sérénité prudente des marchés financiers européens à la veille de la fermeture festive.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "NPR",
+     "lang": "EN",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+     "headline": "Diesel falls below $5 a gallon for the first time in months",
+     "headlineEn": "Le prix du gazole repasse sous les 5 dollars le gallon pour la première fois depuis des mois",
+     "summary": "Fuel prices have recorded a notable decline as average retail diesel prices dropped below five dollars per gallon across the United States for the first time in several months. The price drop brings welcome relief after a prolonged period of elevated energy costs triggered by international conflict and supply chain bottlenecks throughout the autumn. Analysts attribute the downward trend to lower crude oil benchmarks and increased refinery production ahead of winter. This reduction in fuel costs is expected to significantly ease financial pressures on commercial transport operators, logistics fleets, and consumer goods distribution networks during the busy holiday shipping season.",
+     "why": "La baisse des coûts du carburant allège les pressions inflationnistes sur les transports et la logistique mondiale.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Süddeutsche Zeitung",
+     "lang": "DE",
+     "url": "https://www.sueddeutsche.de/wirtschaft/lindt-schokolade-goldhase-preiserhoehung-ernst-tanner-li.3597912",
+     "headline": "Lindt: „Es tut mir weh, unsere Produkte im Ausverkauf zu sehen“",
+     "headlineEn": "Lindt: \"It hurts me to see our products on clearance sale\"",
+     "summary": "Der renommierte Schweizer Schokoladenhersteller Lindt sieht sich mit den wirtschaftlichen Konsequenzen seiner jüngsten Preiserhöhungen auf den europäischen Märkten konfrontiert. Nach spürbaren Anstiegen der Verkaufspreise im Jahresverlauf versuchen nun viele Einzelhändler, die rückläufige Nachfrage der Kunden durch erhebliche Rabatte und Sonderaktionen wieder anzukurbeln. Das Topmanagement des Schweizer Traditionsunternehmens zeigt sich besorgt über die möglichen Auswirkungen dieser Ausverkäufe auf das Markenimage sowie über den zunehmenden Druck im Handel. Da Verbraucher bei Süßwaren zusehends preisbewusster reagieren, suchen Lindt und seine Investoren nach neuen Strategien, um profitables Wachstum in einem von hohen Rohstoffpreisen geprägten Marktumfeld zu sichern.",
+     "why": "Cette situation illustre les limites de la hausse des prix face à la résistance des consommateurs européens.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
+     "headline": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+     "headlineEn": "Un tribunal néerlandais ordonne à Meta d'arrêter les ventes de lunettes connectées aux Pays-Bas",
+     "summary": "A Dutch court has ordered technology giant Meta to immediately halt all sales of its smart glasses across the Netherlands following a high-profile legal challenge. The judicial injunction stems from mounting concerns over data privacy regulations and potential non-compliance with the European Union's strict digital framework. Meta faces substantial financial penalties should it fail to comply promptly with the court order to remove the smart eyewear from Dutch retail channels. This landmark ruling represents a significant regulatory hurdle for the commercial deployment of wearable artificial intelligence hardware and camera-equipped consumer electronics within European jurisdictions.",
+     "why": "Ce jugement constitue un précédent juridique important pour la régulation des objets connectés et de la vie privée dans l'UE.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "FR",
+     "url": "https://www.lemonde.fr/international/article/2026/12/24/en-coree-du-sud-bientot-des-droits-d-auteur-pour-des-chansons-creees-avec-l-ia_6825077_3210.html",
+     "headline": "En Corée du Sud, bientôt des droits d’auteur pour des chansons créées avec l’IA",
+     "headlineEn": "In South Korea, copyright for AI-generated songs to be introduced soon",
+     "summary": "La Corée du Sud s'apprête à franchir un cap juridique majeur en instaurant des droits d'auteur spécifiques pour les créations musicales générées par intelligence artificielle à partir du 4 janvier. Cette décision historique survient après plusieurs mois de débats intenses et le succès commercial phénoménal d'un titre interprété par un avatar virtuel entièrement conçu par IA. Le gouvernement sud-coréen adapte ainsi sa législation nationale aux nouvelles réalités technologiques de l'industrie musicale mondiale. Cette réforme pionnière ambitionne d'encadrer la propriété intellectuelle tout en offrant une rémunération équitable aux concepteurs des algorithmes créatifs.",
+     "why": "La Corée du Sud devient un laboratoire mondial pour le statut juridique et économique des œuvres générées par l'IA.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC News",
+     "lang": "EN",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "headline": "SpaceX acknowledges limiting Starlink in Ukraine over drone use",
+     "headlineEn": "SpaceX reconnaît avoir restreint le réseau Starlink en Ukraine en raison de l'usage de drones",
+     "summary": "SpaceX has officially confirmed that it restricted its Starlink satellite internet services in Ukraine, citing unauthorized drone activities by Ukrainian forces as the rationale. In a public statement, the aerospace company asserted that its satellite infrastructure was designed primarily for communications rather than offensive military operations. The operational restriction triggered widespread criticism from international observers and defense analysts who highlight Ukraine's heavy reliance on Starlink connectivity. SpaceX noted that while certain controls remain active, some network access restrictions have since been partially adjusted in consultation with military authorities.",
+     "why": "La dépendance des opérations militaires envers un opérateur privé mondial pose des questions critiques de souveraineté.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "RTL.lu",
+     "lang": "FR",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNU5yMmxRTkQ1SG9SS1FIN3Fjdk1qX3ZZdEVmRmxlemVnNmQzdUY4dnd6bTIzOFpVR0d1VjdyX2tOVHhQMEktaUVNbzNPMU5ONXliSk5XR2RHTHpRa09DMlFwOWx5VTRCVnFNSE9sUDRQS3hISkdOUEVROEd6Z3lNSXZ4ckJNRUM3cmlma21LNlZhU2VPTWlFRUZPelBYZVJMVkJ5RWdUaVUtWno1endFSUZDRDV2TGxubHc?oc=5",
+     "headline": "Ski : Le Français Paco Rassat remporte le slalom de Madonna di Campiglio",
+     "headlineEn": "Skiing: Frenchman Paco Rassat wins the Madonna di Campiglio slalom",
+     "summary": "Le skieur français Paco Rassat a décroché une victoire majeure en remportant le slalom nocturne de Madonna di Campiglio, en Italie. Auteur d'une seconde manche exceptionnelle sur la piste italienne, il a devancé tous ses rivaux pour s'imposer sur le circuit de la Coupe du monde. Cette remarquable performance constitue le plus grand succès de sa carrière professionnelle au plus haut niveau du ski alpin international.",
+     "why": "Une victoire prestigieuse en Coupe du monde qui consacre le skieur français au niveau international.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AFP.com",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Sd1FKS2pSNTNianZjNUdPZTJUbDlXR1ZHRFVSMklKY1F5LWpjRWUtRWh3N0xURFhZNVJsbmdLZ21iYTBMQ05XVFprMA?oc=5",
+     "headline": "Maresca rejects Man City regret over Trafford exit despite Donnarumma slump",
+     "headlineEn": "Maresca rejette tout regret de Manchester City sur le départ de Trafford malgré la baisse de forme de Donnarumma",
+     "summary": "Manchester City manager Enzo Maresca dismissed suggestions that the club regrets allowing goalkeeper James Trafford to leave during the transfer window. Despite growing scrutiny over Gianluigi Donnarumma's recent dip in form, Maresca reiterated complete trust in his current squad choices. The manager stressed that the Premier League champions remain focused on their long-term strategic plan rather than reflecting on past squad decisions during the season.",
+     "why": "Cette déclaration clarifie la stratégie du club face aux spéculations de transfert autour des gardiens de but.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 29,
+  "of": 29,
+  "items": 257,
+  "skipped": []
+ },
+ "words": 3748,
+ "readMin": 19,
+ "storyCount": 24
+}
