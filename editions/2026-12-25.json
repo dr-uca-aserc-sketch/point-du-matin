@@ -1,0 +1,361 @@
+{
+ "date": "2026-12-25",
+ "kind": "daily",
+ "heat": 0.7,
+ "oneThing": "",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Guerre en Ukraine",
+   "change": "La trêve temporaire de Noël de 48 heures est entrée en vigueur mais fait l'objet d'accusations immédiates de violations mutuelles sur le front."
+  },
+  {
+   "n": "02",
+   "thread": "Commerce USA-Chine",
+   "change": "Washington et Pékin ont prolongé leur trêve douanière de six mois, malgré l'aval de Donald Trump aux nouvelles restrictions sur l'exportation de puces d'IA."
+  },
+  {
+   "n": "03",
+   "thread": "Inondations en RDC",
+   "change": "Le bilan des pluies diluviennes à Kinshasa s'est lourdement aggravé pour atteindre au moins 115 morts et des milliers de sans-abri."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "International",
+   "source": "AP News",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
+   "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "headlineEn": "La Russie et l'Ukraine s'accusent mutuellement de violer le cessez-le-feu de Noël",
+   "contested": "Les médias occidentaux comme la BBC font état d'une trêve globalement respectée, tandis que Moscou revendique plus de 3 000 violations ukrainiennes et que Kiev signale des frappes russes continues.",
+   "why": "Cette trêve temporaire de 48 heures révèle la très grande fragilité des tentatives de pause diplomatique dans le conflit.",
+   "stat": "3000",
+   "statLabel": "violations de la trêve dénoncées par Moscou",
+   "chart": null,
+   "paras": [
+    "The temporary two-day Christmas ceasefire agreed upon between Ukraine and Russia faced immediate turbulence as both governments issued competing reports regarding widespread non-compliance across front-line positions. Military commanders in Kyiv indicated that Russian artillery shells and tactical drone strikes continued targeting defense fortifications in eastern sectors despite official declarations. Simultaneously, authorities in Moscow claimed Ukrainian troops initiated several localized infantry assaults and long-range bombardments shortly after the truce period commenced. This volatile exchange highlights the deep underlying mistrust preventing any meaningful diplomatic disengagement between both belligerent nations during the holiday season.",
+    "International observers and independent monitoring networks noted a measurable reduction in heavy strategic missile sorties targeting major urban infrastructure centers during the early morning hours. However, tactical engagements near contested administrative borders remained persistent, with civilian casualties reported in regional zones like Zaporizhzhia following intense localized mortar fire. Western diplomatic representatives expressed cautious skepticism regarding the durability of the temporary arrangement, urging both leaderships to strictly uphold commitments to safeguard vulnerable non-combatant populations. The brief pause was originally conceptualized as the first of three planned holiday ceasefires scheduled over the extended winter festival period.",
+    "Civilian communities living near active engagement lines described experiencing a tense atmosphere marked by sporadic detentions, sirens, and unexpected distant explosions despite public assurances. Local humanitarian organizations attempted to utilize the reduced aerial bombardment window to deliver emergency thermal equipment, power generators, and essential medical supplies to isolated districts. Many frontline residents expressed resignation, emphasizing that brief bilateral announcements rarely translate into total silence along hundreds of miles of heavily fortified trenches. Emergency service crews remained on high alert across major provinces, prepared to respond rapidly should large-scale offensive operations resume unexpectedly before the designated deadline.",
+    "In religious hubs, spiritual leaders incorporated prayers for durable global harmony into traditional holiday liturgical services while acknowledging ongoing human suffering. Pope Leo XIV delivered a prominent address from Rome, appealing directly for an immediate awakening of global moral consciousness regarding innocent civilians caught in conflict zones. The pontiff drawn attention to vulnerable children enduring freezing temperatures and broken infrastructure in damaged cities during cold winter months. Despite solemn religious invocations broadcast globally, political statements emanating from national capitals maintained a stern tone, reaffirming uncompromising territorial objectives and promising firm retaliation against any perceived battlefield provocations.",
+    "Strategic defense analysts suggested that both armed forces utilized the advertised brief operational lull to rest weary personnel and reorganize depleted supply logistics. High-resolution satellite reconnaissance revealed minor defensive adjustments and equipment redeployments taking place behind frontlines under cover of restricted flight corridors. Military experts noted that temporary pauses often serve tactical consolidation purposes rather than representing true diplomatic breakthroughs toward permanent peace negotiation frameworks. Consequently, regional commanders remained hesitant to lower combat readiness levels, instructing surveillance units to continuously track enemy armored movements, electronic warfare signals, and drone launch preparations throughout the entire designated window.",
+    "As the clock ticked toward the expiration of the initial holiday truce, public discourse centered on whether subsequent planned pauses would materialize smoothly. European leaders called for expanding the brief ceasefires into an extended, comprehensive cessation of hostilities capable of facilitating structured humanitarian corridor operations. However, persistent mutual recriminations over alleged violations have severely undermined public confidence in future agreements. With critical energy infrastructure suffering prior damage and harsh weather settling across the continent, millions of civilians face an uncertain immediate future while military command structures prepare for the resumption of full-scale operational engagements across all combat sectors."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTi1kODkzczZ6TUVPZ2lPRkstSWZ0SzZtYzR6UkxKM1lLanp2OWJxNF94TVE1dndZNm9NZzkxV2tRdEtmYzN5UzJIM3dxMTFIWFlEQWROcTdrcHN2UTV0Vl85T1N4TG11TUVfM1VGQUQ2LU1SdTMzYlRobWVMbm1GZ25zMk50OUhxc1ptZUlVejJqVFJ6cDVzczhMQkhVelN6ZHppSXpvUGw1cWk4cjNvNQ?oc=5",
+     "headline": "Großherzog Guillaume ruft in unsicheren Zeiten zum Zusammenhalt auf",
+     "headlineEn": "Grand Duke Guillaume calls for unity in uncertain times",
+     "summary": "In seiner traditionellen Weihnachtsansprache an die Bevölkerung ruft Großherzog Guillaume in Zeiten globaler Unsicherheit zu verstärktem gesellschaftlichem Zusammenhalt auf. Das Staatsoberhaupt betont dabei die zentrale Bedeutung von Solidarität, menschlicher Wärme und gegenseitigem Respekt vor dem Hintergrund internationaler Konflikte und wirtschaftlicher Spannungen. Zudem spricht der Großherzog allen Bürgerinnen und Bürgern seinen Dank aus, die sich tagtäglich im Ehrenamt und in sozialen Projekten für das Gemeinwohl engagieren. Er zeigt sich überzeugt, dass Luxemburg auch schwierige Zeiten erfolgreich meistern kann, wenn die Gesellschaft geschlossen bleibt und gemeinsam nach zukunftsfähigen Lösungen sucht.",
+     "why": "Le premier discours de Noël du grand-duc Guillaume fixe le ton réconfortant et rassembleur de la monarchie luxembourgeoise face aux incertitudes mondiales.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX2Z2Yk0yM3FadWR1NmtYSWNpSjY3NTI3MHc1VHZOM0h4c1oxZmZBUUNtc3NOUlRNaWZiTXdzV3BHNk5ELU13bS1PMzJYMVc3ZUZDRzJWUV8xQVY2SzNfSm9ORWZ4c0VGRUFOZWpveDJNLTAwN3ZiTWJMUV9YeUZaVnVCTG5mMWhjYnNhTWNyWk5iU2F3T2FOTHpaenl3SFV3bVowbFdfRXVKZmJWLXZsOVhzd1lrQmJvUUdZQm1aeUROMFFhYWdwVVBOWGFTdHZI?oc=5",
+     "headline": "Neonazi-Treffen in Wiltz: Staatsanwaltschaft Diekirch mit Überprüfungen befasst",
+     "headlineEn": "Neo-Nazi gathering in Wiltz: Diekirch prosecutor's office conducting checks",
+     "summary": "Nach Berichten über ein mutmaßliches Treffen von Rechtsextremen in der Gemeinde Wiltz hat die Staatsanwaltschaft Diekirch formelle Überprüfungen eingeleitet. Die Justizbehörden untersuchen derzeit eingehend, ob im Rahmen der Zusammenkunft strafrechtlich relevante Tatbestände wie die Verbreitung verfassungsfeindlicher Hetze oder das Zeigen verbotener Symbole erfüllt wurden. Die zuständige Polizei sammelt vor Ort Zeugenaussagen und wertet verfügbares Bildmaterial aus, um den genauen Hergang des Treffens zu rekonstruieren. In der Region sorgt der Vorfall für erhebliche Beunruhigung unter den Anwohnern und Lokalpolitikern, welche eine konsequente Ahndung jeglicher extremistischer Umtriebe fordern.",
+     "why": "Ce rassemblement d'extrême droite soulève des questions sécuritaires et judiciaires sensibles au Grand-Duché.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQkF0TjdGTDZQVTk2T1FoQmFreloxVE96LVVsZlAxcTUwRnBuQ2JPaHBsa3VnWDdkbDVsbGp2X1NqU3dmdENDM2hZVDBoZHVjcUFDTGxKMzFzUE40bUFHQzdFYW84LW5WYVVDakVzODVBeWVMOEpuWlVBeHhBN21CSFg5bFNVbEJFVVlnQVRfYVpORkQtM1psYUZXT0w2REZPZTBQbG5xSjZBV1R1OGlOSmdSUC0?oc=5",
+     "headline": "Resilienzpak: Hilfen für besonders belastete Haushalte reichen nicht",
+     "headlineEn": "Resilience package: Support for vulnerable households insufficient",
+     "summary": "Die von der Regierung beschlossenen Unterstützungsmaßnahmen im Rahmen des Resilienzpakets stehen in der Kritik von Sozialexperten und Wohlfahrtsverbänden. Nach aktuellen Analysen reichen die gewährten Finanzhilfen nicht aus, um besonders stark belastete und einkommensschwache Haushalte wirksam vor den Folgen der Teuerung zu schützen. Insbesondere die kontinuierlich steigenden Ausgaben für Energie und Wohnraum stellen für viele Familien eine immense finanzielle Hürde im Alltag dar. Vertreter von Armutsnetzwerken fordern deshalb rasche Nachbesserungen sowie gezieltere Direktbeihilfen, um ein Abreißen der sozialen gesellschaftlichen Mitte in Luxemburg nachhaltig zu verhindern.",
+     "why": "La question du pouvoir d'achat et de l'efficacité des aides publiques reste au cœur du débat politique et social luxembourgeois.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYtZlpZnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
+     "headline": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law",
+     "headlineEn": "Les États-Unis et la Chine prolongent leur trêve commerciale, mais Trump valide les restrictions sur les puces",
+     "summary": "The United States and China have agreed to extend their bilateral trade truce for another six months, temporarily delaying further tariff escalations between the world’s two largest economies. However, President Donald Trump announced he will allow congressional legislation restricting advanced artificial intelligence chip exports to China to become law. Although Trump expressed reservations about the economic friction the bill might cause, he confirmed he will not veto the measure. Beijing warned that new chip restrictions would backfire and spur Chinese tech self-reliance, maintaining tension beneath the truce.",
+     "why": "La compétition technologique entre Washington et Pékin se poursuit malgré la prolongation de la trêve douanière.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html",
+     "headline": "Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives",
+     "headlineEn": "War in Ukraine: SpaceX admits restricting Starlink, depriving Kyiv of offensive and defensive capabilities",
+     "summary": "L'entreprise spatiale SpaceX a reconnu avoir délibérément restreint l'accès aux services de son réseau satellitaire Starlink en Ukraine, réduisant ainsi les capacités militaires offensives et défensives des forces de Kiev. Elon Musk a assumé publiquement cette décision en affirmant que l'armée ukrainienne aurait enfreint les conditions d'utilisation du service en employant Starlink pour des attaques de drones à longue portée. Cette annonce a provoqué de vives réactions politiques aux États-Unis, où plusieurs élus du Congrès ont formellement réclamé l'ouverture d'une enquête parlementaire sur les actions de l'entreprise d'ingénierie spatiale.",
+     "why": "La dépendance des forces ukrainiennes envers des acteurs privés américains soulève d'importantes questions stratégiques et politiques.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AFP.com",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE04SDZXbTFOMmlRZGJiRnVOSDdYQ0IxYzFreGMydldEc2V0SFl3Sl8ya2Q2SjFGUEFEejJFTlRrSXY2NGZQdTNoem1Fbw?oc=5",
+     "headline": "Trump dit évaluer la nécessité d'une action militaire contre Cuba",
+     "headlineEn": "Trump says weighing whether Cuba military action necessary",
+     "summary": "Le président américain Donald Trump a déclaré envisager la possibilité d'une intervention armée contre Cuba, affirmant qu'une décision serait prise au cours des prochaines semaines. Washington exige fermement que l'île de la Caraïbe ne détienne aucune arme susceptible de menacer la sécurité nationale des États-Unis. En réaction, la Chine et la Russie ont rapidement mis en garde l'administration américaine contre toute aventure militaire à La Havane, appelant à cesser les menaces. De son côté, le régime cubain a indiqué préparer des exercices de défense civile tout en se disant prêt à faire face à toute agression.",
+     "why": "Le durcissement de la rhétorique américaine ravive les tensions géopolitiques au large des côtes des États-Unis.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+     "headline": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+     "headlineEn": "Le Soudan affirme que son armée affronte des combattants des FSR venus d'Éthiopie",
+     "summary": "Sudan's military announced that its forces are engaged in heavy clashes with Rapid Support Forces paramilitaries near the eastern border after troops crossed over from Ethiopia. According to military statements, the paramilitaries launched drone and artillery strikes against civilian and military positions in Gedaref state earlier in the week. The escalation threatens to draw neighboring Ethiopia deeper into the ongoing Sudanese civil conflict. While the Sudanese army claims to have repelled the cross-border incursions, violent skirmishes continue along the frontier, compounding humanitarian distress in the region.",
+     "why": "L'extension des combats à la frontière éthiopienne risque de régionaliser davantage le conflit dévastateur au Soudan.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
+     "headline": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+     "headlineEn": "Au moins 115 morts au Congo lors de plusieurs jours d'inondations à Kinshasa",
+     "summary": "Torrential rains over several days have triggered severe flooding and landslides in Kinshasa, the capital of the Democratic Republic of Congo, killing at least 115 people. Local authorities reported that entire neighborhoods were submerged, destroying thousands of homes and leaving many residents displaced or missing. The destruction of infrastructure has severely disrupted clean water supplies and sanitation, prompting health officials to issue urgent warnings regarding potential cholera outbreaks. Emergency response teams and rescue workers are continuing search operations across the impacted metropolitan area of 17 million inhabitants.",
+     "why": "Cette catastrophe naturelle tragique soulève l'urgence des infrastructures face aux événements climatiques extrêmes en Afrique centrale.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+     "headline": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+     "headlineEn": "Sacs de sable et diplomatie : le Bangladesh en alerte face au retour possible d'Hasina",
+     "summary": "Tensions have flared across Bangladesh as security forces reinforce border checkpoints and key government installations in anticipation of the potential return of ousted Prime Minister Sheikh Hasina. Hasina, who fled to India after being deposed and was sentenced to death in absentia for crimes against humanity, announced her intention to return to the country. The prospect of her arrival has sparked violent clashes between her supporters, political opponents, and security personnel. The interim administration in Dhaka has urged calm while engaging in intense diplomatic exchanges to manage the ongoing political crisis.",
+     "why": "Le retour annoncé de l'ex-Première ministre risque de replonger le Bangladesh dans une spirale d'instabilité politique majeure.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTdOT2pwWG5tYTI3Z0VMZ1U1LWR6NTd5OVdkWVBqaXVqdzBPVkxKSUNXZ3dWQ1k2bkdabHozMkJtZWVoTG1mbzRBblFfeGRIZmNCVWJZMG5RMm9oZEs2SDZtZVVrci0zaTdSdDU0MVA4TVJEemFlOXFPNk8wdDUxQ3J0TkY4aWlYR1lXTWJsTXZNaWdUNXZUNzFTQzJhZExwbWxnUmZFWXZ4NTg?oc=5",
+     "headline": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+     "headlineEn": "L'ONU approuve une secrétaire générale par intérim faute d'accord pour la première fois depuis 1961",
+     "summary": "The United Nations General Assembly has approved Guyanese diplomat Catherine Pollard as caretaker secretary-general after member states failed to elect a permanent leader, marking the first such deadlock since 1961. Pollard becomes the first woman to head the world body, albeit in a temporary capacity while diplomatic negotiations continue. The impasse stems from deep geopolitical divisions among Security Council permanent members who vetoed competing candidates. World leaders have called for renewed dialogue to reach a consensus on a permanent successor to restore full leadership to the international organization.",
+     "why": "La paralysie du processus de sélection de l'ONU illustre la fracture profonde au sein de la gouvernance mondiale.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Foreign Affairs",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SanJfTTFTYmU0T1cydTdoem1fY2JnRloyUnNhOVpuOFFwRExxaVg1NTNjeUwyR2VaSjh0SVNOMVZWNmpiakozSktKQmNmYlo5dlN1cWw0UnFWQmpZZjhpcDFuZFU4M0RIbUE?oc=5",
+     "headline": "How to Open the Strait of Hormuz",
+     "headlineEn": "Comment rouvrir le détroit d'Hormuz",
+     "summary": "In an in-depth geopolitical analysis, Foreign Affairs examines potential strategic military and diplomatic pathways to restore freedom of navigation through the Strait of Hormuz. Following months of heightened conflict in the Gulf, international maritime blockades and attacks on commercial tankers have disrupted global oil transit, triggering record energy price spikes. The article argues that unilateral naval escorts are insufficient and outlines a multi-stage framework combining regional maritime security coalitions, targeted sanctions enforcement, and de-escalation talks with Iran. Restoring stability in the choke point remains critical for global economic security.",
+     "why": "Le blocage du détroit d'Hormuz demeure l'un des points névralgiques de l'économie mondiale et de la sécurité énergétique.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+     "headline": "Finland's president says object shot down in Finland was a Russian cruise missile",
+     "headlineEn": "Le président finlandais affirme que l'objet abattu en Finlande était un missile de croisière russe",
+     "summary": "Finland's President announced that an unidentified aerial object shot down over Finnish territory was confirmed to be a Russian cruise missile. The incident occurred near the eastern border area during heightened regional security monitoring. Finnish defense forces intercepted the missile after it entered national airspace without authorization. The Finnish government expressed deep concern over the violation of its sovereignty and announced an immediate diplomatic protest to Moscow. Allied European nations and NATO counterparts were promptly briefed on the military response. The president emphasized that national defense readiness remains at its highest level to prevent further airspace incursions.",
+     "why": "Cette incursion directe d'un missile russe dans l'espace aérien finlandais marque une escalade de tension majeure sur le flanc nord-est de l'OTAN.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+     "headline": "Belgium's king uses Christmas message to call for end to political crisis",
+     "headlineEn": "Le roi des Belges profite de son message de Noël pour appeler à la fin de la crise politique",
+     "summary": "King Philippe of Belgium delivered a stern Christmas message addressing the nation's ongoing political impasse following the resignation of the prime minister. The monarch criticized political leaders for allowing partisan interests to prevail over the common good during a critical period for the country. He warned that prolonged instability risks undermining public trust in democratic institutions and weakening the nation's economic recovery efforts. King Philippe called on parliamentarians to compromise urgently and form a stable government capable of addressing pressing domestic challenges. The speech underscored growing frustration within the royal institution regarding the recurring political stalemates that have stalled legislative progress.",
+     "why": "L'impasse politique en Belgique fragilise la gouvernance au cœur des institutions communautaires et européennes.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTi1kODkzczZ6TUVPZ2lPRkstSWZ0SzZtYzR6UkxKM1lLanp2OWJxNF94TVE1dndZNm9NZzkxV2tRdEtmYzN5UzJIM3dxMTFIWFlEQWROcTdrcHN2UTV0Vl85T1N4TG11TUVfM1VGQUQ2LU1SdTMzYlRobWVMbm1GZ25zMk50OUhxc1ptZUlVejJqVFJ6cDVzczhMQkhVelN6ZHppSXpvUGw1cWk4cjNvNQ?oc=5",
+     "headline": "Großherzog Guillaume ruft in unsicheren Zeiten zum Zusammenhalt auf",
+     "headlineEn": "Grand Duke Guillaume calls for unity in uncertain times",
+     "summary": "Großherzog Guillaume von Luxemburg hat in seiner traditionellen Weihnachtsansprache an die Bevölkerung appelliert, in Zeiten globaler Unsicherheiten den gesellschaftlichen Zusammenhalt zu stärken. Er betonte, dass gegenseitiger Respekt und Solidarität entscheidend seien, um den aktuellen wirtschaftlichen und sozialen Herausforderungen wirksam zu begegnen. Der Großherzog hob hervor, dass Luxemburg stets aus dem Miteinander seiner vielfältigen Bevölkerung Stärke geschöpft habe. Zudem erinnerte er daran, dass internationale Krisen nur durch gemeinsames Handeln und europäische Zusammenarbeit bewältigt werden können. Seine Botschaft schloss mit dem Aufruf, Hoffnung zu bewahren und einander beizustehen.",
+     "why": "Ce message solennel du Grand-Duc fixe le cap civique et institutionnel pour le Grand-Duché à l'approche de la nouvelle année.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
+     "headline": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law",
+     "headlineEn": "Les États-Unis et la Chine prolongent la trêve commerciale, mais Trump valide les restrictions sur les puces",
+     "summary": "The United States and China have agreed to extend their existing trade truce by an additional six months, temporarily staving off new tariffs between the world's two largest economies. However, US President Donald Trump stated he will allow bipartisan legislation restricting exports of advanced artificial intelligence computer chips to become law. Despite acknowledging that the chip controls would create friction, Trump emphasized that national security requirements necessitate strict safeguards against foreign access to critical technologies. Beijing warned that the measure would disrupt global semiconductor supply chains and spur domestic technological breakthroughs in China. The dual development reflects ongoing economic friction amid fragile diplomatic ties.",
+     "why": "Cette prolongation préserve temporairement les échanges mondiaux tout en durcissant la guerre technologique sur les puces.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
+     "headline": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
+     "headlineEn": "How oil traders turned the Hormuz blockade into record bonuses",
+     "summary": "Alors que les automobilistes mondiaux subissent des hausses de prix brutales à la pompe, les grandes maisons de négoce pétrolier enregistrent des bénéfices historiques. Le blocage du détroit d'Ormuz, provoqué par le conflit au Moyen-Orient, a fortement perturbé les flux maritimes mondiaux et fait grimper les cours du brut. Les traders ont su tirer profit de cette volatilité extrême grâce à des opérations financières et logistiques complexes, étendant également leurs activités spéculatives à d'autres régions comme le Venezuela. Cette situation met en lumière les disparités marquantes entre les difficultés énergétiques subies par les consommateurs et les marges d'exception réalisées par les acteurs majeurs du secteur commercial.",
+     "why": "Les bénéfices record du négoce illustrent l'impact direct des crises géopolitiques sur le coût de la vie et les prix de l'énergie en Europe.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Financial Times",
+     "lang": "en",
+     "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1",
+     "headline": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks",
+     "headlineEn": "« Le piratage s'est démocratisé » : les banques confrontées à une vague d'attaques assistées par l'IA",
+     "summary": "Financial institutions around the globe are facing an unprecedented surge in sophisticated cyberattacks driven by artificial intelligence technology. Industry security experts report that advanced generative tools have democratized hacking capabilities, enabling malicious actors to automate complex intrusion methods at minimal cost. Banks are targeted primarily due to the vast financial assets and sensitive personal data they control. Security executives warn that traditional defense systems are struggling to keep pace with rapid AI-assisted threats, including automated phishing and system exploits. Consequently, financial firms are forced to dramatically increase cybersecurity expenditures to protect critical financial infrastructure from persistent global threats.",
+     "why": "La vulnérabilité accrue du secteur bancaire face à l'IA menace directement la stabilité financière et la sécurité des dépôts.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5",
+     "headline": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+     "headlineEn": "Un tribunal néerlandais interdit la vente des lunettes Meta aux Pays-Bas pour des raisons de confidentialité",
+     "summary": "A Dutch court has issued an immediate sales ban on Meta's smart glasses within the Netherlands, citing severe consumer privacy violations. The court ruled that the device's integrated recording features fail to adequately protect bystanders from unauthorized data capture. Furthermore, the decision prohibits Meta from using video or audio recorded by Dutch residents to train its artificial intelligence models. Meta announced plans to appeal the ruling, claiming the court based its decision on an inaccurate assessment of the product's built-in privacy safeguards. The verdict marks a significant regulatory setback for Meta's wearable technology expansion across the European Union.",
+     "why": "Cette décision judiciaire crée un précédent réglementaire majeur pour la protection de la vie privée face aux objets connectés dans l'UE.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+     "headline": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "headlineEn": "Une sortie spatiale la veille de Noël perturbée par un connecteur défectueux sur l'ISS",
+     "summary": "An urgent Christmas Eve spacewalk outside the International Space Station encountered unexpected technical difficulties, preventing astronauts from completing a crucial repair mission. Two crew members floated outside the orbital laboratory to replace a malfunctioning coolant pump that helps prevent onboard systems from overheating. However, the operation was halted when astronauts encountered a finicky connector on one of the four ammonia fluid lines, which could not be safely disconnected. Ground controllers instructed the team to secure the work area and re-enter the station. NASA announced that specialists are evaluating the data to plan a follow-up spacewalk.",
+     "why": "L'incident souligne la fragilité matérielle de la Station spatiale internationale et la complexité des opérations de maintenance en orbite.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html",
+     "headline": "Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives",
+     "headlineEn": "War in Ukraine: SpaceX admits restricting Starlink, depriving Kyiv of key offensive and defensive capabilities",
+     "summary": "L'entreprise SpaceX a publiquement reconnu avoir délibérément restreint l'accès au réseau satellite Starlink en Ukraine, réduisant les capacités militaires de Kiev. Le président de la société, Elon Musk, a justifié cette mesure en affirmant que les forces ukrainiennes avaient enfreint les conditions d'utilisation du service en l'employant pour des opérations offensives. Cette décision prive l'armée ukrainienne d'un outil de communication essentiel sur le front, handicapant à la fois ses manœuvres de défense et d'attaque. Aux États-Unis, plusieurs membres du Congrès ont vivement réagi à ces révélations et exigent l'ouverture d'une enquête parlementaire sur les agissements de SpaceX.",
+     "why": "Ce bridage démontre la dépendance des États à des acteurs privés hégémoniques pour leurs infrastructures technologiques et militaires critiques.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHBtMnh5ZUkxcmJocTVZZkRkaFdvdWJ2M1NhcS11Q3lvWVNpNkoxNUHOcWVDdm1iWEF4YlpqSG9UdlR6Qm84TkZVOHhjVDJCZTlTVE5VQllXLWdSTUowLVd6N3RzT0k2ekYzbHJmTk04RG8wY3laVmVaNVdRcFQzOHVkYUszY0RiU2s3aE4wTTdTZHlRWHlmVFJyS0VnMW1XbXRnd2d6Zw?oc=5",
+     "headline": "Boxe : Cédric Doumbé inflige à Jake Paul une défaite par KO",
+     "headlineEn": "Boxing: Cédric Doumbé knocks out Jake Paul",
+     "summary": "Le combattant franco-camerounais Cédric Doumbé a signé une victoire éclatante sur le ring de boxe en infligeant un KO spectaculaire à l'Américain Jake Paul. Dominant l'affrontement par sa vitesse et sa puissance de frappe, Doumbé a concrétisé sa suprématie au cours des reprises décisives. Cette défaite retentissante freine les ambitions de Jake Paul dans le monde du noble art professionnel.",
+     "why": "Ce succès retentissant assoit la notoriété de Cédric Doumbé sur la scène internationale des sports de combat.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AFP.com",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xSy16cDFJMDY1Mk9KWEdLbmpfeGs4NzhockZnR0dYaHktMmtRN1R3OURsS0d6VS02VlIwRGFnVlIyMFVBNmN6VW1Rbw?oc=5",
+     "headline": "Cummins, Hazlewood return for 'hungry' Australia in 3rd New Zealand Test",
+     "headlineEn": "Cummins et Hazlewood de retour pour une équipe d'Australie « affamée » lors du 3e Test contre la Nouvelle-Zélande",
+     "summary": "Fast bowlers Pat Cummins and Josh Hazlewood have been recalled to the Australian squad for the third Test match against New Zealand. Both key pacemen return to full fitness following brief injury layoffs, bolstering Australia's bowling attack. Captain Cummins expressed confidence in the team's preparations, emphasizing that the squad remains highly motivated to secure a decisive series victory on home soil.",
+     "why": "Le retour des lanceurs vedettes australiens renforce considérablement l'équipe pour cette confrontation internationale majeure de cricket.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 27,
+  "of": 29,
+  "items": 237,
+  "skipped": [
+   "Euronews (EN): HTTP 406",
+   "Euronews (FR): HTTP 406"
+  ]
+ },
+ "words": 3240,
+ "readMin": 16,
+ "storyCount": 23
+}
