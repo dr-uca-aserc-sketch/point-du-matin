@@ -1,0 +1,406 @@
+{
+ "date": "2026-12-26",
+ "kind": "daily",
+ "heat": 0.8,
+ "oneThing": "Russia launched fresh missile strikes on Kyiv following the expiration of a two-day Christmas ceasefire, killing one person and damaging critical infrastructure.",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Guerre en Ukraine",
+   "change": "Reprise des frappes de missiles russes sur Kiev et fin de la trêve de Noël."
+  },
+  {
+   "n": "02",
+   "thread": "Épidémie d'Ebola en RDC",
+   "change": "Le bilan officiel franchit le cap tragique des 7 000 morts dans le pays."
+  },
+  {
+   "n": "03",
+   "thread": "Crise politique au Bangladesh",
+   "change": "Manifestations violentes à l'approche du retour annoncé de Sheikh Hasina."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "Europe",
+   "source": "Deutsche Welle",
+   "lang": "DE",
+   "paywalled": false,
+   "url": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-rdf",
+   "headline": "Kurze Waffenruhe im Ukraine-Krieg vorbei: Kyjiw erneut unter Beschuss",
+   "headlineEn": "Short ceasefire in Ukraine war ends: Kyiv under fire again",
+   "contested": "",
+   "why": "La reprise immédiate des frappes illustre la fragilité des trêves temporaires dans le conflit ukrainien.",
+   "stat": "1",
+   "statLabel": "personne tuée à Kiev lors des frappes après la fin de la trêve",
+   "chart": null,
+   "paras": [
+    "Kaum ist die vereinbarte Weihnachtswaffenruhe zwischen Russland und der Ukraine abgelaufen, hat Moskau seine schweren Luftangriffe auf die ukrainische Hauptstadt Kyjiw sowie weitere Regionen des Landes wieder aufgenommen. Die von der Administration des US-Präsidenten vermittelte Feuerpause sollte eigentlich eine kurze Atempause über die Feiertage bieten, erwies sich jedoch von Anfang an als äußerst fragil. Nach Ablauf der Frist wurden rasch wieder Raketenangriffe und Explosionen gemeldet. In Kyjiw schlug ein Geschoss in eine kritische Infrastruktureinrichtung ein, was zu großflächigen Störungen führte. Die ukrainischen Behörden riefen die Zivilbevölkerung umgehend dazu auf, Notfallunterkünfte aufzusuchen.",
+    "Die Folgen der Erneuerung der Angriffe zeigten sich rasch in den betroffenen Städten. Neben der Hauptstadt Kyjiw meldeten auch die Behörden in Saporischschja und Odessa erhebliche Schäden durch russische Raketen- und Drohnenangriffe. Mindestens ein Mensch kam bei den jüngsten Attacken in der Hauptstadt ums Leben, während mindestens dreizehn weitere Personen Verletzungen erlitten. Zudem wurden wesentliche Teile der zivilen Energie- und Wasserversorgung beschädigt. Dies führte dazu, dass Tausende Haushalte bei winterlichen Temperaturen ohne fließendes Wasser und Strom auskommen mussten. Die Rettungskräfte arbeiteten ununterbrochen, um Überlebende zu bergen und Versorgungsleitungen vorübergehend zu reparieren.",
+    "Bereits während der zweitägigen Feuerpause hatten sich beide Kriegsparteien gegenseitig schwerwiegende Verstöße gegen die Vereinbarung vorgeworfen. Die ukrainische Führung berichtete von anhaltenden Artillerieangriffen entlang der Frontlinie sowie von vereinzelten Drohnenbewegungen, die trotz des offiziellen Stopps der Kampfhandlungen stattfanden. Gleichzeitig beschuldigte Moskau die ukrainischen Streitkräfte, Stellungen im Grenzgebiet beschossen zu haben. Militärexperten betonten, dass eine solche Feuerpause ohne internationale Überwachungsmechanismen kaum eine verlässliche Wirkung entfalten könne. Die Ereignisse der letzten Stunden zeigen eindrücklich, wie schwer es bleibt, selbst für kurze Zeiträume eine tatsächliche Einstellung der Kampfhandlungen auf dem Schlachtfeld durchzusetzen.",
+    "Ein weiterer Vorfall im Norden Europas sorgt unterdessen für zusätzliche diplomatische und militärische Spannungen. Die finnischen Behörden gaben bekannt, dass ein über ihrem Territorium abgeschossenes Flugobjekt mit hoher Wahrscheinlichkeit ein russischer Marschflugkörper war, der mit Sprengstoff beladen war. Der finnische Präsident Alexander Stubb bezeichnete das Geschehen als einen sehr ernsten Zwischenfall, betonte jedoch gleichzeitig, dass derzeit keine unmittelbare militärische Bedrohung für Finnland bestehe. Dennoch zeigt dieser Vorfall deutlich, wie groß das Risiko einer unbeabsichtigten Ausweitung des Konflikts auf benachbarte NATO-Mitgliedstaaten bleibt, sobald Lenkwaffen die Grenzen des eigentlichen Kriegsgebietes überschreiten.",
+    "Auch die ukrainischen Streitkräfte reagierten auf die anhaltenden Angriffswellen und starteten ihrerseits großangelegte Drohnenattacken auf Ziele innerhalb des russischen Staatsgebiets. Berichten zufolge wurden Hunderte unbemannte Flugkörper eingesetzt, um militärische Einrichtungen und Infrastrukturkomplexe in verschiedenen russischen Regionen anzugreifen. Die russische Luftverteidigung gab an, zahlreiche Drohnen abgefangen zu haben, doch meldeten lokale Medien vereinzelt Brände und Sachschäden. Diese Gegenangriffe unterstreichen, dass der Krieg zunehmend von gegenseitigen Fernschlägen geprägt ist, bei denen beide Seiten versuchen, die strategischen Kapazitäten des Gegners weit hinter den eigentlichen Frontlinien nachhaltig zu schwächen.",
+    "Die jüngste Eskalation wirft ein schlaglichtartiges Licht auf die gescheiterten Versuche, diplomatische Fortschritte zu erzielen. Internationale Beobachter befürchten, dass die Wiederaufnahme der intensiven Gefechte die Chancen auf zukünftige Verhandlungen weiter verschlechtert. Während die Zivilbevölkerung in der Ukraine weiterhin unter den zerstörerischen Folgen der Angriffe leidet, wächst weltweit die Besorgnis über die dauerhafte Stabilität in Osteuropa. Die kommenden Wochen werden zeigen, ob erneute diplomatische Initiativen gestartet werden können oder ob der Abnutzungskrieg mit unverminderter Härte fortgesetzt wird. Für Millionen von Menschen bleibt die Lage vorerst extrem gefährlich und unsicher."
+   ]
+  },
+  {
+   "desk": "Africa",
+   "source": "Le Monde",
+   "lang": "FR",
+   "paywalled": true,
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html",
+   "headline": "Tchad : 56 militaires tués lors d'une attaque meurtrière de Boko Haram",
+   "headlineEn": "Chad: 56 soldiers killed in deadly Boko Haram attack",
+   "contested": "",
+   "why": "L'attaque illustre la résurgence de la violence djihadiste dans la région du lac Tchad.",
+   "stat": "56",
+   "statLabel": "soldats tchadiens tués lors de l'attaque de Boko Haram",
+   "chart": null,
+   "paras": [
+    "Une attaque violente perpétrée par le groupe djihadiste Boko Haram a coûté la vie à au moins cinquante-six soldats tchadiens dans la région du lac Tchad, près de la frontière avec le Niger. L'état-major des forces armées a confirmé ce bilan dramatique à la suite d'un assaut particulièrement meurtrier ciblant une patrouille militaire. En plus des victimes mortelles, près de cent cinquante militaires ont été blessés lors des affrontements armés. Les autorités tchadiens ont immédiatement déployé des renforts tactiques dans l'ensemble de la zone pour sécuriser les positions stratégiques et traquer les assaillants.",
+    "Selon les déclarations officielles fournies par le commandement militaire, la réponse des forces armées chadiennes a été particulièrement vigoureuse face à cette offensive soudaine. Les affrontements d'une rare intensité ont conduit à la mort de plus de deux cents combattants appartenant à la milice terroriste. Parmi les djihadistes éliminés figurent également quatre hauts responsables du groupe armé. Malgré cette riposte massive, le lourd bilan humain au sein des troupes régulières souligne la vulnérabilité persistante des dispositifs sécuritaires déployés dans cette zone marécageuse particulièrement difficile d'accès pour les véhicules militaires lourds.",
+    "Cette nouvelle offensive s'inscrit dans un contexte de résurgence marquée des violences extrémistes à travers plusieurs pays d'Afrique de l'Ouest et du Sahel. La région du bassin du lac Tchad demeure le théâtre d'incursions fréquentes menées par les factions de Boko Haram et d'autres groupes affiliés. Les combattants profitent de la géographie complexe des îles et des canaux pour s'infiltrer discrètement et mener des attaques éclair contre les postes avancés. Les dirigeants régionaux expriment une inquiétude croissante face à la capacité de réorganisation de ces groupes armés malgré les opérations militaires conjointes.",
+    "Sur le plan international, les réactions n'ont pas tardé à se manifester après l'annonce de ce massacre. Le président français Emmanuel Macron a fermement condamné cet événement, qualifiant l'assaut de nouvel acte de terrorisme lâche et odieux. Il a tenu à réaffirmer le soutien et la solidarité de la France envers le peuple tchadien et ses autorités dans leur lutte continue contre l'extrémisme armé. D'autres partenaires internationaux ont également exprimé leurs condoléances aux familles des soldats disparus tout en appelant à une coopération sécuritaire renforcée dans l'ensemble du bassin sahélien.",
+    "Les experts de la sécurité régionale soulignent que cette attaque survient alors que les forces armées nationales font face à des défis logistiques et opérationnels complexes. La persistance de l'insécurité le long des frontières poreuses complique l'établissement d'une surveillance continue et efficace. Les communautés locales, déjà éprouvées par des conditions économiques précaires, vivent sous la menace permanente des extorsions et des enlèvements pratiqués par les insurgés. L'absence de ressources financières adéquates et le retrait progressif de certains partenaires extérieurs accentuent encore la pression sur les dispositifs de défense locaux.",
+    "Face à cette dégradation sécuritaire, le gouvernement tchadien entend réévaluer sa stratégie globale de lutte contre les groupes terroristes opérant dans le secteur du lac Tchad. Des réunions de haut niveau entre responsables militaires et politiques doivent se tenir pour renforcer la présence des troupes aux frontières et améliorer le renseignement tactique. La stabilisation de cette zone demeure un enjeu primordial pour l'ensemble de la sous-région, car l'enracinement des factions djihadistes menace directement la souveraineté des États voisins et la sécurité des populations civiles."
+   ]
+  },
+  {
+   "desk": "Americas",
+   "source": "Reuters",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+   "headline": "US Warship Spotted off Cuba as Fears of Military Intervention Mount",
+   "headlineEn": "Un navire de guerre américain repéré au large de Cuba alors que les craintes d'intervention militaire augmentent",
+   "contested": "",
+   "why": "La présence navale américaine accentue fortement les tensions géopolitiques et la crise sécuritaire dans les Caraïbes.",
+   "stat": "12",
+   "statLabel": "kilomètres séparant le navire de guerre américain d'une plage cubaine",
+   "chart": null,
+   "paras": [
+    "Tensions between Washington and Havana have escalated dramatically following reports that a United States warship was spotted operating just off the coast of Cuba. Passengers aboard a commercial cruise vessel in the Caribbean observed the USS Hershel 'Woody' Williams conducting operations merely twelve kilometers from the shoreline. The naval sighting comes amid growing apprehension over potential military action by the Trump administration against the island nation. In response to the heightened presence of American forces, Cuban defense officials have intensified their military readiness across coastal positions while civilian populations prepare for potential disruptions.",
+    "The military presence is part of a broader pattern of expanding American naval and air exercises throughout the Caribbean basin in recent weeks. Reports indicate that maneuvers near the naval station at Guantanamo Bay have reached levels not seen in recent years. United States officials have maintained that these actions are intended to safeguard regional security and deter hostile activities. However, the proximity of heavily armed military vessels to major Cuban population centers has raised alarm among international observers who fear an inadvertent military clash could quickly spark a widespread conflict.",
+    "Diplomatic reactions to the deployment have been swift across the region as neighboring nations react to the mounting crisis. The government of Trinidad and Tobago took the precautionary step of withdrawing its diplomatic personnel from Havana due to escalating safety concerns. Meanwhile, foreign ministry representatives in Beijing issued a stern warning to Washington, calling for an immediate end to threats and coercive measures against Cuba. Chinese officials emphasized that military pressure undermines regional stability and violates basic principles of national sovereignty, urging all involved parties to pursue peaceful dialogue instead.",
+    "The maritime standoff occurs against a backdrop of severe economic hardship within Cuba, driven in part by strict American energy blockades. The ongoing restrictions on fuel shipments have severely impacted the island's domestic power grid, leading to prolonged blackouts and crippling daily transport services. Public infrastructure is strained to its limits, leaving medical facilities and food distribution networks struggling to function effectively. For many residents, the combination of acute economic distress and the looming threat of foreign military intervention has created an atmosphere of profound uncertainty and anxiety.",
+    "Political rhetoric from Washington has added to the volatility of the situation as senior administration officials outline tough strategic positions. President Trump reiterated that decisions regarding potential military measures against Havana would be determined in the coming weeks. Administration leaders emphasized that Cuba must not possess defensive capabilities that could pose a threat to American national security interests. While Secretary of State Marco Rubio remains in direct communication with Cuban counterparts, official statements from Washington indicate that all strategic options remain firmly under active consideration.",
+    "As military vessels continue to patrol the strategic waters of the Caribbean, international diplomats are calling for restraint to prevent further escalation. Multi-lateral institutions and regional allies are urging both governments to establish clear communication channels to prevent miscalculations on the high seas. The coming days will prove critical in determining whether diplomatic negotiations can de-escalate the confrontation or if naval posture will continue to intensify. For the island nation and its immediate neighbors, the unfolding naval presence represents one of the most perilous security crises in recent history."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaGxfeC1Wa2pDMHQwcjRLTWtuYmp2UDdlUzJPeUFxbDdVeW05eVR0V2FCbXJPVFdPblBlanlQTC1VcVdJQkNKMDVfcnJmU2x0SUo5d1dGU1VQbkd2djdiMnZpZ3p6U19JZ2pVekd5WnVqOFlJNmNPc3dCdUhoSk1WVFQ0VGR1Ty0zeWZEMjJZS1ZSRUV4NkRvZmlTZm11dw?oc=5",
+     "headline": "Engin volant abattu: Luc Frieden exprime sa solidarité avec la Finlande",
+     "headlineEn": "Shot-down flying object: Luc Frieden expresses solidarity with Finland",
+     "summary": "Le Premier ministre luxembourgeois Luc Frieden a officiellement exprimé la solidarité du Grand-Duché envers la Finlande après qu'un engin volant, suspecté d'être un missile de croisière russe, a été abattu au-dessus du territoire finlandais. Luc Frieden a souligné l'importance capitale d'une position européenne unie et ferme face aux menaces pesant sur la sécurité et la souveraineté continentale. Cette prise de parole s'inscrit dans le cadre d'un soutien diplomatique coordonné au niveau européen suite à cet incident armé. Le Luxembourg réaffirme ainsi son engagement indéfectible aux côtés des pays membres de l'Union européenne et de l'alliance atlantique.",
+     "why": "Cette réaction du Premier ministre réaffirme l'alignement ferme du Luxembourg sur la sécurité collective de l'UE et de l'OTAN.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQalFqQ2s4RkljZlZXUVBrWFVVTWdFaEc2a2p0MVp2SmN6dmViUUJhRVRKZEpMYy1CMTJNOTNVc3RZeUh1eWNkcWZNSi15TWQ3VHVaa3RfVjV0M282Y2MwTU5oX0x5UFRHQU1rbFp5Nl96X0JrVFdWeWpXMWpobGllYTgtV2xtZjV5TE5mTUR6UmFrU0ZkcVhvQVZUeVRXb0x4b1F5X09SSm5SZk41UHc?oc=5",
+     "headline": "Bal zurichois 2026: Le plus ancien bal étudiant luxembourgeois a toujours la cote",
+     "headlineEn": "Zurich Ball 2026: Luxembourg's oldest student ball remains popular",
+     "summary": "La tradition s'est poursuivie pour la communauté estudiantine luxembourgeoise à l'occasion de l'édition 2026 du célèbre Bal zurichois. Considéré comme le plus ancien bal étudiant du Grand-Duché, l'événement a une nouvelle fois rassemblé un très grand nombre de participants venus célébrer ensemble les fêtes de fin d'année. Organisée traditionnellement le jour de Noël, cette soirée phare du calendrier associatif estudiantin témoigne de l'attachement vif de la jeunesse luxembourgeoise à cette rencontre annuelle. Les organisateurs se sont félicités du succès populaire et de l'ambiance conviviale qui ont marqué l'ensemble des festivités.",
+     "why": "Le Bal zurichois demeure un rendez-vous traditionnel majeur pour la communauté estudiantine luxembourgeoise à l'étranger pendant les vacances de Noël.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVG8yTlRkY0hxRkVaOTZIUE9pZDVFU3QxSFd6dk5mTmI4M0l3S3hhMFJmNzlMSDBrNzJjV2pGVXh2S1NFT3JvODY4bGVnTVFOM0pkVjFfS0FOUXdZNFpiQ0xzdUFSNDBrWFYwWmxXZ0lrTTNnTVM3Y0E5U0VHQlNTRGZDRy1QT041WmFfVkstMVk?oc=5",
+     "headline": "Au cours de la nuit: Des altercations font plusieurs blessés",
+     "headlineEn": "Overnight: Altercations result in several injuries",
+     "summary": "La nuit de Noël a été troublée par une série de bagarres et d'altercations physiques survenues sur la voie publique au Luxembourg. Les forces de police et les services de secours sont intervenus rapidement à plusieurs reprises pour rétablir l'ordre et prendre en charge les blessés. Selon les informations communiquées, plusieurs individus ont été blessés à des degrés divers au cours de ces différents affrontements nocturnes. Certaines victimes ont dû être acheminées vers les centres hospitaliers de la région pour y recevoir des soins adaptés à leurs blessures.",
+     "why": "Ces incidents nécessitent un renforcement de la vigilance policière lors des rassemblements nocturnes des fêtes de fin d'année.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
+     "headline": "Finnish president says downed object was likely a Russian cruise missile",
+     "headlineEn": "Le président finlandais déclare que l'objet abattu était probablement un missile de croisière russe",
+     "summary": "Finnish President Alexander Stubb announced that an airborne object shot down over Finland's airspace was highly likely a Russian cruise missile armed with explosives. Stubb clarified that while the incident represents a serious violation linked to Russia’s ongoing war against Ukraine, there is currently no evidence suggesting a direct or intentional military strike targeted specifically against Finland. The Finnish defense forces intercepted the projectile as part of heightened border vigilance. Allies across Europe and NATO have expressed immediate solidarity with Helsinki following the dangerous airspace violation.",
+     "why": "Cet incident montre les risques croissants de débordement direct de la guerre en Ukraine sur le territoire des pays membres de l'OTAN.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori",
+     "headline": "Serbie : Radomir Saicic, le professeur de 65 ans, fait figure de grand favori",
+     "headlineEn": "Serbia: 65-year-old professor Radomir Saicic stands as the clear favorite",
+     "summary": "Les électeurs serbes s'apprêtent à élire leur nouveau président dans un climat politique particulièrement tendu à travers le pays. Radomir Saicic, un professeur âgé de 65 ans adoubé par le mouvement étudiant, fait figure de grand favori pour ce scrutin crucial. Cette élection intervient après la victoire de la Liste étudiante, devenue majoritaire au Parlement depuis le mois d'octobre. Le contexte national reste toutefois assombri par de récentes explosions inexpliquées survenues dans une usine d'armement locale, ayant causé la mort d'au moins vingt personnes le 12 décembre dernier.",
+     "why": "Ce scrutin pourrait confirmer un tournant politique majeur en Serbie grâce au soutien massif de la jeunesse et des étudiants.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/neue-regierung-in-nordzypern-setzt-auf-wiedervereinigung/a-80297162?maca=de-rss-de-all-1119-rdf",
+     "headline": "Neue Regierung in Nordzypern setzt auf Wiedervereinigung",
+     "headlineEn": "New government in Northern Cyprus focuses on reunification",
+     "summary": "Nach den vorgezogenen Parlamentswahlen in Nordzypern haben sich bisherige Oppositionskräfte auf die Bildung einer neuen Regierungskoalition geeinigt. Das neue Regierungsbündnis kündigte an, den Fokus seiner Politik verstärkt auf Verhandlungen zur Wiedervereinigung der geteilten Mittelmeerinsel zu legen. Beobachter sehen in dem Regierungswechsel die Chance auf neue Dynamik in dem seit Jahrzehnten festgefahrenen Zypernkonflikt. Die diplomatischen Bemühungen um eine friedliche Lösung zwischen dem türkischen Nordteil und dem griechisch geprägten Süden könnten damit im kommenden Jahr wieder an Fahrt gewinnen.",
+     "why": "Un regain des négociations à Chypre relancerait l'un des plus anciens dossiers géopolitiques non résolus aux portes de l'UE.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+     "headline": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+     "headlineEn": "Le Soudan qualifie « d'agression » et de « déclaration de guerre » l'action éthiopienne via les RSF",
+     "summary": "Sudan has accused Ethiopia of committing direct aggression after paramilitary Rapid Support Forces (RSF) launched cross-border attacks into Sudanese territory from Ethiopian soil. The Sudanese government described the military escalation along the shared frontier as a formal declaration of war. In response, Ethiopian authorities strongly denied launching any attacks or permitting RSF combatants to use their territory for military operations. Addis Ababa expressed deep concern over the escalating violence and called for an immediate regional ceasefire to prevent a broader international conflict from engulfing the Horn of Africa.",
+     "why": "Une escalade entre le Soudan et l'Éthiopie risquerait de déstabiliser l'ensemble de la Corne de l'Afrique et d'aggraver la crise humanitaire.",
+     "paywalled": false,
+     "contested": "Le Soudan qualifie les attaques des RSF depuis le territoire éthiopien d'agression directe et de déclaration de guerre, tandis que l'Éthiopie nie toute implication de son territoire et appelle à un cessez-le-feu.",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
+     "headline": "Congo says Ebola outbreak death toll tops 7,000",
+     "headlineEn": "RDC : Le bilan de l'épidémie d'Ebola dépasse les 7 000 morts",
+     "summary": "Health officials in the Democratic Republic of Congo reported that the death toll from the ongoing Ebola outbreak has officially surpassed 7,000 people. With more than 14,000 confirmed cases, this marks the deadliest Ebola crisis ever recorded in the country, maintaining a fatal mortality rate exceeding 50 percent. Epidemiologists and international medical teams have expressed grave concerns over severe gaps in disease surveillance and limited healthcare access, particularly within North Kivu province. Emergency humanitarian agencies continue to call for urgent international aid to help contain the virus.",
+     "why": "Cette épidémie dévastatrice exige une réponse sanitaire internationale urgente face à l'effondrement des structures de soin locales.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGFfbVlCX2U5bXBBazRPRWFEbkl6TEo0UmRXNzBJM1NMUTZvZURWSHdUWlVXZUV0ejRYb1hHTno0VjdwLXoxbTcwU2hOdURvTmNTbklubVFKdFR4bWhUUkRMMl9xclF6QUtsYmc4S0t0ZFF4WkJSNmQ3bUZrQWtlXzdNcU94R0EwNkJ6eEE1TjFmanFQZDBDRjlpWXFXdw?oc=5",
+     "headline": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+     "headlineEn": "Bangladesh : L'ex-Première ministre Hasina prévoit de rentrer d'exil malgré la contestation",
+     "summary": "Thousands of protesters clashed with security forces in Bangladesh following news that ousted former Prime Minister Sheikh Hasina intends to return from exile in India. Demonstrators blocked major highways and threw petrol bombs as political tensions reached a boiling point across the country. Hasina was previously ousted from power and subsequently sentenced to death in absentia for alleged crimes against humanity. Critics and citizens fear that her imminent arrival could spark widespread political instability and violent confrontation between rival party supporters throughout major cities.",
+     "why": "Le retour de Sheikh Hasina menace de plonger le Bangladesh dans une nouvelle phase de chaos politique et de violences de rue.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5",
+     "headline": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+     "headlineEn": "La Corée du Sud va lancer la construction d'un sous-marin nucléaire et cherche du combustible américain",
+     "summary": "South Korea announced plans to initiate construction on its first nuclear-powered submarine, marking a major strategic shift in its national naval defense policy. The South Korean government is actively seeking cooperation with the United States to secure the necessary nuclear fuel for the submarine's reactor. Officials stated that acquiring advanced naval propulsion is essential to counter growing regional security threats and bolster maritime deterrence. The ambitious defense program is expected to require complex diplomatic negotiations with Washington regarding bilateral nuclear energy agreements and non-proliferation guidelines.",
+     "why": "L'acquisition de sous-marins nucléaires par Séoul transforme la dynamique sécuritaire et l'équilibre des forces en Asie de l'Est.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Council on Foreign Relations",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wLTlpcGgwd0FmRmZQalMzV0VVZ0tjc2NJSkpvQllHOEpQelVIQjdjMHRuQWdvOVdmajJscjRHYTdJVFU3WDFoMEFBcTE?oc=5",
+     "headline": "What a CFR Expert Saw in Haiti",
+     "headlineEn": "Ce qu'un expert du CFR a observé en Haïti",
+     "summary": "An expert from the Council on Foreign Relations provided an in-depth field report assessing the ongoing security and humanitarian crisis in Haiti. The analysis highlights how widespread gang control, institutional collapse, and economic paralysis continue to devastate everyday life across the Caribbean nation. Field observations emphasize that international stabilization efforts remain severely under-resourced compared to the magnitude of the security challenge on the ground. The report concludes that long-term recovery will require sustained international security assistance alongside comprehensive governance reforms to rebuild public institutions.",
+     "why": "Cette analyse met en lumière l’urgence d'un réengagement international structuré pour éviter un effondrement total de l'État haïtien.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaGxfeC1Wa2pDMHQwcjRLTWtuYmp2UDdlUzJPeUFxbDdVeW05eVR0V2FCbXJPVFdPblBlanlQTC1VcVdJQkNKMDVfcnJmU2x0SUo5d1dGU1VQbkd2djdiMnZpZ3p6U19JZ2pVekd5WnVqOFlJNmNPc3dCdUhoSk1WVFQ0VGR1Ty0zeWZEMjJZS1ZSRUV4NkRvZmlTZm11dw?oc=5",
+     "headline": "Engin volant abattu: Luc Frieden exprime sa solidarité avec la Finlande",
+     "headlineEn": "Downed flying object: Luc Frieden expresses solidarity with Finland",
+     "summary": "Le Premier ministre luxembourgeois Luc Frieden a réagi après l'interception d'un projectile au-dessus de la Finlande en exprimant la pleine solidarité du Grand-Duché envers Helsinki. Selon le président finlandais Alexander Stubb, l'engin abattu au-dessus du territoire national était très probablement un missile de croisière russe chargé d'explosifs lié à la guerre en Ukraine. Bien que le dirigeant finlandais estime qu'il ne s'agit pas d'une frappe ciblée contre la Finlande, cet incident souligne la menace permanente de débordement du conflit aux frontières nordiques et de l'alliance atlantique.",
+     "why": "Ce soutien rappelle les craintes de déstabilisation aux frontières de l'UE et de l'OTAN face aux incidents armés répétés.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/neue-regierung-in-nordzypern-setzt-auf-wiedervereinigung/a-80297162?maca=de-rss-de-all-1119-rdf",
+     "headline": "Neue Regierung in Nordzypern setzt auf Wiedervereinigung",
+     "headlineEn": "New government in Northern Cyprus focuses on reunification",
+     "summary": "Nach der vorgezogenen Parlamentswahl in Nordzypern haben bisherige Oppositionskräfte eine neue Koalitionsregierung gebildet, die sich ausdrücklich für eine Wiedervereinigung der geteilten Mittelmeerinsel einsetzt. Dieser Machtwechsel könnte nach jahrelangem Stillstand neue Bewegung in den festgefahrenen Konflikt zwischen den beiden Inselteilen bringen. Die politische Wende weckt bei Diplomaten und Bürgern Hoffnungen auf eine Wiederaufnahme konstruktiver Friedensgespräche. Allerdings bleiben die strukturellen Hürden für eine dauerhafte Lösung des Zypern-Konflikts weiterhin hoch, da regionale Machtinteressen und Sicherheitsfragen die Verhandlungen erschweren.",
+     "why": "Un changement de cap politique à Nicosie-Nord ravive les espoirs d'une reprise des négociations pour réunifier l'île.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "FT",
+     "lang": "en",
+     "url": "https://www.ft.com/content/87c3e9a1-ca48-45a8-8078-ebc11a9b2fcc?syn-25a6b1a6=1",
+     "headline": "Long waits for UK travellers at German airports spark claims of treaty breach",
+     "headlineEn": "Les longues attentes pour les voyageurs britanniques dans les aéroports allemands suscitent des accusations de violation de traité",
+     "summary": "British travelers are facing extended delay times at major German airports, with peak queuing times at Frankfurt Airport reaching up to 120 minutes during the summer rush compared to 60 minutes the previous year. The severe delays have sparked allegations that treaty obligations are being breached as border control congestion increases. The situation highlights ongoing friction and administrative bottlenecks affecting international travel between the United Kingdom and European Union hubs. Air transport associations and passenger advocates are urging border authorities to restore acceptable processing standards promptly.",
+     "why": "Ces encombrements illustrent les lourdeurs administrative subies par les voyageurs britanniques depuis le Brexit.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
+     "headline": "China's lab-grown diamond boom, fading demand squeeze global industry",
+     "headlineEn": "Le boom des diamants de laboratoire en Chine et la baisse de la demande compressent le secteur mondial",
+     "summary": "The global diamond market is experiencing severe pressure due to a rapid expansion of lab-grown diamond production in China combined with weakening international consumer demand. As Chinese manufacturers flood the market with synthetic alternatives at significantly lower prices, traditional diamond miners and sellers face shrinking profit margins. The shift in consumer preference toward affordable lab-made gems has disrupted long-standing supply chains worldwide. Industry analysts predict further structural adjustment as miners recalibrate production to adapt to permanent changes in pricing dynamics and buyer behavior.",
+     "why": "L'essor de l'offre synthétique chinoise bouleverse l'équilibre financier et l'industrie minière du diamant mondial.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Bloomberg",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd0Faalh4N2FzU2owcl9FOXJZd2dxczRzUnUzZU1oQ2V3OTV2UEZaQTR5ajI3ekEwb3RGam1obnp2aTVZS3l5Q2EybUJGbWRxZFBLS0ZialhaQkV1bWpDN0RCMDhVV25KMENRdXhHTjhhcjZ4Ni1leFVLRWpHWGRQWkwzNmJUV3pXYjF3cXBvT1dEbklXcXJpdVFwdUVEVVU3LTZoT0ZjdncxUGEyZDNiNXBB?oc=5",
+     "headline": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
+     "headlineEn": "Les Britanniques frappés par la crise se tournent vers les soldes du Boxing Day pour acheter des produits de première nécessité",
+     "summary": "British consumers facing tight household budgets are increasingly utilizing traditional Boxing Day shopping sales to purchase essential everyday items rather than luxury goods. High inflation and rising living costs have forced shoppers across the United Kingdom to seek steep discounts on household necessities and basic apparel. Retailers are adjusting their inventory strategies to meet this change in consumer spending habits as volume sales shift toward lower-margin goods. Economists note that this trend reflects ongoing financial strain on families heading into the new year.",
+     "why": "Le report du pouvoir d'achat vers les biens essentiels traduit la pression financière persistante subie par les ménages.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "FAZ",
+     "lang": "de",
+     "url": "https://www.faz.net/aktuell/finanzen/altersvorsorgedepot-die-besten-angebote-im-vergleich-accg-201797507.html",
+     "headline": "Das Depot startet: Die besten Angebote für die Altersvorsorge",
+     "headlineEn": "The investment depot launches: The best offers for retirement provision",
+     "summary": "Ab Januar können Sparer in Deutschland Verträge für das neue Altersvorsorgedepot abschließen, das als staatlich geförderter Nachfolger der bisherigen Riester-Rente konzipiert ist. Die Reform soll Bürgern eine flexiblere und renditestärkere private Vorsorge über Kapitalmarktinvestments ermöglichen. Ein umfassender Vergleich von Preisen und Leistungen zeigt jedoch erhebliche Unterschiede zwischen den Anbietern auf dem Markt. Finanzexperten raten Anlegern, Gebührenstrukturen und Anlagestrategien genau zu prüfen, bevor sie langfristige Verträge unterzeichnen, um optimale Erträge für das Alter abzusichern.",
+     "why": "Cette réforme clé modifie en profondeur la structure de l'épargne-retraite privée sur le marché allemand.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "AP",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVNsSC02RkM4TllnaDBlRjBqRGhfN3NKamt1NEVEZDVReVNuNm5NOEdXR1hkbFByMklhTkJIRlBkWGRSYVN3UVN1bEZKR0hqNmc2WHVvM2Z6eXFVMVhRZlpnY3M5ZUlkR2NicUZPYUNiTjdDMjFHZG5ZVkl5bDBabTlIUzlZQ3Y5NjFFQm96WmJmX2NXMXllN2JFLVQ1TEk?oc=5",
+     "headline": "King Charles’s Christmas speech calls for compassion in an age of rapid tech advances",
+     "headlineEn": "Le discours de Noël du roi Charles appelle à la compassion à l'ère des progrès technologiques rapides",
+     "summary": "King Charles III delivered his annual Christmas address, focusing heavily on the rapid pace of technological innovation and artificial intelligence. The monarch emphasized that technological developments must not overshadow human compassion or eclipse the fundamental values of humanity. While acknowledging the potential benefits of modern advances, Charles urged society to maintain ethical boundaries and safeguard human connection. His speech reflects growing international concerns among leaders regarding the societal impact of unbridled artificial intelligence deployment and automated decision-making systems.",
+     "why": "Le message royal souligne les préoccupations éthiques grandissantes autour du développement incontrôlé de l'intelligence artificielle.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AFP",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mZlBCQ0ctUkgtZHg5NlYzODBRd3hUYXZzbFg3T3ZWMEZzY2NMMzFRX0wwbGFEZGpnWlY1UlFqSmRMUmlYejQwU1VCWQ?oc=5",
+     "headline": "Le European Journalism Center accorde 50 000 euros à l'AFP pour une enquête sur les PFAS",
+     "headlineEn": "European Journalism Center grants 50,000 euros to AFP for an investigation into PFAS",
+     "summary": "Le European Journalism Center a attribué une subvention de 50 000 euros à l'Agence France-Presse pour soutenir une vaste enquête journalistique sur les polluants éternels dits PFAS. Ces substances perfluoroalkylées et polyfluoroalkylées, largement utilisées dans l'industrie, posent de graves risques pour l'environnement et la santé publique en raison de leur persistance dans les écosystèmes. Grâce à ce financement, l'équipe d'investigation de l'AFP analysera la contamination de l'eau et des sols à travers le continent européen. Ce projet vise à sensibiliser le grand public et les décideurs politiques.",
+     "why": "Cette enquête permettra d'évaluer la portée réelle de la contamination environnementale aux polluants chimiques en Europe.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "NPR",
+     "lang": "en",
+     "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+     "headline": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+     "headlineEn": "La gravité ne suffit pas : le système d'élimination des déchets de la fulgore tachetée utilise une catapulte",
+     "summary": "New biophysical research has uncovered a unique mechanical adaptation in the spotted lanternfly, an invasive insect species causing widespread damage to agricultural crops. Scientists discovered that gravity alone is insufficient for the insect to expel its sticky liquid waste droplets away from its body. To prevent fouling itself, the insect uses a specialized anatomical mechanism that acts like a microscopic catapult to propel waste droplets distant from its resting location. Researchers believe studying this biomechanical propulsion mechanism could inspire innovative fluid-handling systems in microfluidics.",
+     "why": "La compréhension de ces mécanismes naturels pourrait déboucher sur des avancées dans la manipulation microfluidique industrielle.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261226-nba-revanche-victor-wembanyama-spurs-knicks-lebron-james-tennis-cedric-doumbe",
+     "headline": "NBA : la revanche de Victor Wembanyama",
+     "headlineEn": "NBA: Victor Wembanyama's revenge",
+     "summary": "Victor Wembanyama a livré une prestation magistrale lors du jour de Noël en NBA, menant les San Antonio Spurs à la victoire 93 à 91 contre les New York Knicks au Madison Square Garden. Six mois après la finale perdue face à cette même équipe, le géant français a inscrit 41 points et capté 13 rebonds. Les Spurs décrochent ainsi un quatrième succès consécutif marquant les esprits.",
+     "why": "Cette victoire confirme l'impact prépondérant du prodige français sur le championnat nord-américain de basket-ball.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdnpEdkRETlFLMEpCcGZ6aDFoZk9sbjVTNXB5dUx5cXFZdmdJNUJsYTJqalJxX29XOWFMRWZ4Q2pNNnJKQWJlcTB4Y1V1N0pUblpmbS15NXlieWlCdlFUZkdqSGNUVnZfbzkyWVJiMjBTRTZDZ1hOY21ZQkpOM0VDZ25CcXlWVlY4em5KYndPUFBuUGV1bFlTcWtPeWNhTmdZYUE?oc=5",
+     "headline": "Cyclocross: Marie Schreiber manque de peu le podium à Heusden-Zolder",
+     "headlineEn": "Cyclo-cross: Marie Schreiber narrowly misses the podium in Heusden-Zolder",
+     "summary": "La coureuse luxembourgeoise Marie Schreiber a signé une très belle performance lors de l'épreuve de cyclocross disputée à Heusden-Zolder, en Belgique. Malgré une course offensive et rythmée, elle a manqué de peu une place sur le podium en finissant au quatrième rang. Schreiber confirme néanmoins sa constante progression parmi l'élite internationale de la discipline cette saison.",
+     "why": "Ce résultat confirme la capacité de la jeune athlète luxembourgeoise à rivaliser régulièrement avec le sommet mondial.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 26,
+  "of": 29,
+  "items": 220,
+  "skipped": [
+   "Euronews (EN): HTTP 406",
+   "Euronews (FR): HTTP 406",
+   "Wort (DE): HTTP 429"
+  ]
+ },
+ "words": 4120,
+ "readMin": 21,
+ "storyCount": 25
+}
