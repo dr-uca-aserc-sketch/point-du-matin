@@ -1,0 +1,405 @@
+{
+ "date": "2026-12-28",
+ "kind": "daily",
+ "heat": 0.85,
+ "oneThing": "The United States launched military airstrikes on Havana, dramatically escalating tensions with Cuba while sparking international condemnation and global market reactions.",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Escalade des tensions entre les États-Unis et Cuba",
+   "change": "L'armée américaine a mené des frappes aériennes ciblées sur le port de La Havane, provoquant de vives réactions internationales."
+  },
+  {
+   "n": "02",
+   "thread": "Élection présidentielle en Serbie",
+   "change": "Radomir Saičić, candidat du mouvement étudiant, remporte l'élection présidentielle dès le premier tour avec plus de 80 % des suffrages."
+  },
+  {
+   "n": "03",
+   "thread": "Régulation des puces IA et tensions technologiques",
+   "change": "Singapour a engagé des poursuites contre Megaspeed pour le trafic de puces Nvidia, tandis que Donald Trump laisse passer la loi d'exportation sans la signer."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "Géopolitique",
+   "source": "France 24",
+   "lang": "FR",
+   "paywalled": false,
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-cuba-les-%C3%A9tats-unis-frappent-des-cibles-militaires-%C3%A0-la-havane-2",
+   "headline": "Cuba : les États-Unis frappent des cibles militaires à La Havane",
+   "headlineEn": "Cuba: US strikes military targets in Havana",
+   "contested": "Les États-Unis affirment avoir mené une frappe de précision pour détruire un programme offensif de drones et de missiles cubain. À l'inverse, le président cubain Miguel Díaz-Canel dément l'existence de telles armes dirigées contre le territoire américain et dénonce une agression militaire injustifiée.",
+   "why": "Cette escalade militaire directe entre Washington et La Havane marque un virage géopolitique majeur dans les Caraïbes.",
+   "stat": "1",
+   "statLabel": "personne blessée selon le président cubain Miguel Díaz-Canel après les frappes américaines",
+   "chart": null,
+   "paras": [
+    "Les États-Unis ont franchi un seuil critique dans leurs relations conflictuelles avec Cuba en menant des frappes aériennes sur des installations militaires situées dans le port de La Havane. Le président américain Donald Trump a annoncé cette opération en affirmant qu'elle visait à neutraliser un programme de drones et de missiles agressif développé par le régime communiste. Cette action militaire survient après plusieurs mois de fortes pressions économiques et de blocus maritime imposé par Washington. Les images vérifiées sur place montrent des dégâts importants dans les zones portuaires frappées tard dans la nuit.",
+    "Face à cette attaque directe, la réaction du gouvernement cubain ne s'est pas faite attendre. Le président Miguel Díaz-Canel a catégoriquement rejeté la justification avancée par la Maison Blanche, qualifiant l'intervention américaine d'agression militaire illégale et totalement injustifiée. Selon le chef d'État cubain, l'île ne possède ni ne développe d'armements offensifs destinés à frapper le territoire des États-Unis. Tout en plaçant les forces armées cubaines en état d'alerte maximale, Díaz-Canel a affirmé que son pays ferait tout son possible pour éviter une escalade militaire incontrôlable avec son voisin du Nord.",
+    "Sur la scène internationale, la condamnation de l'opération militaire américaine a été immédiate et virulente de la part de plusieurs chancelleries. La Chine et la Russie ont fermement dénoncé les frappes sur La Havane, les qualifiant de violation flagrante du droit international et de la souveraineté cubaine. De son côté, le président français Emmanuel Macron a appelé les États-Unis à la retenue et a souligné l'importance de respecter les règles internationales. Par ailleurs, la communauté des nations de la Caraïbe a proposé sa médiation afin de faciliter un dialogue diplomatique entre les deux pays.",
+    "Cette intervention militaire intervient dans un contexte de crise économique dramatique pour la population cubaine. Depuis la capture du président vénézuélien Nicolás Maduro et le durcissement du blocus énergétique américain, la population fait face à des pénuries alimentaires sévères et à des coupures d'électricité incessantes. La saisie récente par la République dominicaine de milliers de gallons de carburant destinés à l'île a encore aggravé la vulnérabilité énergétique du pays. Les analystes politiques s'interrogent désormais sur la stratégie à long terme de l'administration américaine et sa volonté d'obtenir un changement de régime.",
+    "Aux États-Unis, l'annonce de l'attaque contre La Havane a provoqué d'importantes réactions politiques et une vive inquiétude parmi les parlementaires. Plusieurs élus du Congrès ont mis en garde contre les risques d'un engagement militaire non autorisé par le pouvoir législatif. En revanche, dans les quartiers de la diaspora cubaine à Miami, des manifestations de joie ont éclaté à l'annonce des frappes, traduisant le rejet profond du régime castriste par une partie des exilés. Cette division de l'opinion publique américaine reflète la complexité historique des relations bilatérales entre les deux nations.",
+    "Les répercussions de ce raid militaire se sont immédiatement faites ressentir sur les marchés financiers internationaux et le secteur aérien. Les cours du pétrole ont grimpé en raison des craintes d'instabilité régionale, tandis que les bourses mondiales ont enregistré des baisses notables. Les autorités aériennes ont rapidement fermé ou restreint les espaces aériens au-dessus de la région, laissant les cieux cubains quasiment vides d'avions commerciaux. Les investisseurs et les observateurs internationaux restent suspendus aux prochaines décisions de Washington et de La Havane, redoutant un nouvel embrasement au cœur des Caraïbes."
+   ]
+  },
+  {
+   "desk": "International",
+   "source": "BBC News",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "headline": "Serbia's student-led movement declares victory in presidential election",
+   "headlineEn": "Le mouvement étudiant de Serbie proclame sa victoire à l'élection présidentielle",
+   "contested": "",
+   "why": "La victoire écrasante d'un candidat universitaire porté par les étudiants transforme le paysage politique des Balkans.",
+   "stat": "83.7%",
+   "statLabel": "des suffrages remportés par Radomir Saičić selon les données préliminaires",
+   "chart": null,
+   "paras": [
+    "In a historic political transformation, Serbia's student-led protest movement has declared a decisive victory in the country's presidential election. Preliminary data provided by election monitoring organizations indicates that candidate Radomir Saičić secured an overwhelming majority of more than eighty percent of the vote. The candidate, a respected chemistry professor, stood on behalf of the Student List, defeating prominent political figures including former Prime Minister Ivica Dacić and businessman Bogoljub Karić in a three-way contest. This victory marks a monumental shift in the Balkan nation's governance after months of widespread civic demonstrations across major cities.",
+    "The presidential campaign unfolded against a backdrop of deep societal frustration and persistent public demonstrations led primarily by university students. For months, young activists organized peaceful marches across Belgrade and other major towns, demanding systemic anti-corruption reforms and greater transparency within state institutions. The candidate's background as an academic outside traditional party structures resonated strongly with citizens who felt alienated by the established political leadership. His landslide victory in the first round reflects a profound desire among the electorate to dismantle existing power networks and rebuild democratic standards throughout the entire country.",
+    "Despite the triumphant atmosphere surrounding the election results, international political analysts emphasize that the real challenge for the student movement is just beginning. Transitioning from a street protest initiative into an effective governing force requires establishing stable administrative practices and maintaining political unity. Saičić and his leadership team will need to address complex domestic economic issues while navigating intricate diplomatic relationships across Europe. Scholars point out that public expectations are exceptionally high, meaning the new administration must quickly demonstrate tangible results to satisfy an eager and vigilant electorate.",
+    "The election outcome is expected to reshape Serbia's international standing and its delicate balancing act between Western nations and traditional allies. Foreign diplomats in European capitals have watched the political developments in Belgrade with keen interest, noting the strong democratic momentum generated by the student activists. The incoming leadership has expressed a clear commitment to strengthening institutional integrity and accelerating necessary reforms. However, managing foreign relations will require careful diplomatic skill, especially regarding regional security considerations in the Western Balkans and ongoing dialogues with neighboring countries in the Mediterranean region.",
+    "Reactions from political opponents and legacy institutions have been cautious as official results continue to be finalized by the central electoral commission. The defeated candidates acknowledged the unprecedented surge of popular support for the student backed candidate during early polling announcements. Observers reported that voting proceeded without major disruptions, allowing citizens to express their democratic choice freely at polling stations nationwide. The peaceful execution of the electoral process has been praised by domestic observers as a critical step toward reinforcing civic engagement and restoring public trust in national democratic mechanisms.",
+    "As celebrations continue in the streets of Belgrade, the newly elected president prepared to address the nation regarding his administration's immediate priorities. In initial statements, Saičić pledged to prioritize institutional accountability, educational reform, and economic opportunities for young professionals who have previously considered emigrating. The victory of a chemistry professor supported by student organizations demonstrates the power of grassroots mobilization in modern European politics. Citizens across Serbia now await the official inauguration and the formation of a government dedicated to implementing the ambitious platform promised during the campaign."
+   ]
+  },
+  {
+   "desk": "Tech & Commerce",
+   "source": "Financial Times",
+   "lang": "EN",
+   "paywalled": true,
+   "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+   "headline": "Singapore charges Megaspeed over Nvidia chip transfers",
+   "headlineEn": "Singapour inculpe Megaspeed pour le transfert illégal de puces Nvidia",
+   "contested": "",
+   "why": "Les poursuites contre Megaspeed illustrent le durcissement des contrôles mondiaux sur l'exportation des semi-conducteurs vers la Chine.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "Authorities in Singapore have officially filed criminal charges against cloud computing firm Megaspeed International over allegations of illegal semiconductor transfers. The court indictment represents the first major law enforcement action against the company, which is suspected of facilitating the illicit smuggling of advanced Nvidia artificial intelligence chips to China. Singaporean prosecutors allege that Megaspeed engaged in fraudulent purchasing schemes and unauthorized server shipments to bypass international trade restrictions. This legal move comes amid heightened global scrutiny over how cutting-edge technology moves through intermediary hubs in Southeast Asia toward restricted foreign markets.",
+    "The criminal proceedings in Singapore coincide with major policy developments surrounding semiconductor exports in Washington. US President Donald Trump recently announced that he would not sign a Congressional bill establishing stricter export controls on artificial intelligence chips, though he will allow the measure to become law without his official signature. Trump expressed concern that signing the legislation could severely damage diplomatic and trade relations with Beijing. Meanwhile, Chinese officials have threatened resolute countermeasures against any additional US export restrictions, highlighting the growing friction between the world's two largest economic powers.",
+    "The controversy surrounding Megaspeed has drawn intense interest from international technology analysts and corporate investigators worldwide. The firm has faced mounting scrutiny not only for its alleged role in chip smuggling networks but also due to executive misconduct investigations. The illegal diversion of high-performance Nvidia hardware demonstrates the persistent challenges western governments face when trying to enforce technological blockades across global supply chains. As demand for artificial intelligence infrastructure continues to surge globally, illicit procurement networks have become increasingly sophisticated in concealing the ultimate destination of specialized computing hardware.",
+    "In response to the developments in Washington and Singapore, Asian financial markets experienced noticeable volatility, particularly across semiconductor and technology stocks. Investors expressed concern over looming regulatory hurdles and potential supply chain disruptions affecting major chipmakers like Nvidia. Furthermore, Taiwan's leadership publicly rejected recent statements from Washington suggesting that a Chinese military action against the island was inevitable due to trade legislation. Taiwanese officials reaffirmed their commitment to regional stability and national defense, urging international partners to maintain clear distinctions regarding sovereignty and global semiconductor manufacturing security.",
+    "Law enforcement authorities in Singapore emphasized their commitment to maintaining the integrity of the island nation's financial and trade systems. Officials stated that strict oversight will be applied to all technology transfers passing through local infrastructure to prevent sanctions evasion. The prosecution of Megaspeed is expected to serve as a strong deterrent to other logistics and cloud computing companies operating in the region. Legal experts note that this case could establish important precedents for international cooperation between Asian regulators and US federal agencies investigating global export compliance violations.",
+    "As legal proceedings against Megaspeed move forward, global technology companies are reassessing their compliance protocols and distribution networks across Asia. Semiconductor manufacturers face increasing pressure to verify end-user certifications for their most powerful artificial intelligence chips. The convergence of corporate prosecutions in Singapore and shifting legislative dynamics in Washington underscores the complex geopolitical environment surrounding advanced technology. Moving forward, governments and multinational corporations will need to navigate tighter regulatory frameworks as competition for supremacy in artificial intelligence hardware continues to intensify across international borders."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdElzX09zanE2UmdubjNUdUU0aXRTN1ltZ1kza3dCR2xHNjNNcUh2TDNwYjlaWUFFYXFKb0VMTmEwd3Y2R3RJTXZqN3lDM2dhTVhTY3paR0ZBMU5oM3pGSkdzZzV4azhZZkNsUDgyRmdfWGhwUUJaQzdyNkRQNzVJbG1CT29wLW96MkFMT21vYUFLenBueTR0emp3eEo1MmxuSWs3Rkoyb09LR3hiWTdIUHcxNWZwajR6X0E?oc=5",
+     "headline": "Raison inconnue: MyGuichet difficile d'accès ce lundi, des problèmes techniques confirmés",
+     "headlineEn": "Unknown reason: MyGuichet difficult to access this Monday, technical problems confirmed",
+     "summary": "L'accès à la plateforme étatique en ligne MyGuichet a rencontré de très importantes perturbations techniques ce lundi au Luxembourg. De nombreux citoyens ainsi que des entreprises ont rapidement signalé de grandes difficultés pour se connecter et effectuer leurs démarches administratives quotidiennes indispensables. Les autorités gouvernementales compétentes ont officiellement confirmé l'existence de ces dysfonctionnements informatiques majeurs sans toutefois pouvoir en préciser la cause exacte à ce stade. Des équipes techniques spécialisées ont été immédiatement mobilisées sur le terrain afin d'identifier rapidement l'origine de la panne et de rétablir l'accès complet au service étatique dans les plus brefs délais.",
+     "why": "Des dysfonctionnements sur MyGuichet bloquent directement les démarches administratives urgentes des citoyens et des entreprises résidant au Luxembourg.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMkRNNDA3Wi12cFBESFozVC1fSnd3YjkteTQ3a21BVy0zaWVPMGlGTzhWT0oxNGluZXpqSE1yVk1wJi1oeU05aHNCdlprX3lua3VHRFNMb2JEeXNpNXF2anhQUXJBU1RKbTdjRlgzTm9pbmNMa3UzdDRRcG5xS3hIWElMcTdCS0YwaUwxZkxtbnBGZlU2eDdOS2VVRktYeUhkYkhNVk1sUHVjcFRUSXZxaUx3?oc=5",
+     "headline": "\"Hëtztwell\": Le mot de l'année en dit long sur les préoccupations du Luxembourg",
+     "headlineEn": "\"Heatwave\": The word of the year speaks volumes about Luxembourg's concerns",
+     "summary": "Le terme « Hëtztwell » (vague de chaleur) a été officiellement désigné comme le mot de l'année au Luxembourg, reflétant l'impact grandissant du dérèglement climatique dans le débat public national. Ce choix particulièrement symbolique illustre comment les épisodes météorologiques extrêmes subis au cours de l'année écoulée ont marqué les esprits de l'ensemble des résidents. Les analystes linguistiques et sociologiques soulignent que cette distinction met en lumière la sensibilité croissante de la population face aux urgences environnementales actuelles. Ce mot résume à lui seul une préoccupation désormais devenue centrale pour l'avenir socio-économique, sanitaire et territorial du Grand-Duché.",
+     "why": "La sélection du mot de l'année montre l'importance prioritaire accordée par les résidents luxembourgeois aux enjeux du changement climatique.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUE9mWHBSYWVZazIwZmdxMEhHWWQwRnh5NmRROUxVZWdtNXJ1X25sTDVzUk45NlZKSVdqVkxlV3dxNFpCNDBkd2VGbmJQQWwxdzRseG9EWlM4SHdzWGtwY1ZhUGkxbGhVaFNleDhMMWUyVW1zZV9Fa0owM3lOa2NSQ2lMYVpNaWpOd0gxOGFwM1hJTW5sUmhxRTFtTUNSY1NoMjd4R2tNbXJQNDg?oc=5",
+     "headline": "Neugeborenen-Screening: Der Krankheit stets einen Schritt voraus",
+     "headlineEn": "Newborn screening: Always one step ahead of the disease",
+     "summary": "Das nationale Neugeborenen-Screening im Großherzogtum Luxemburg spielt eine essenzielle Rolle bei der rechtzeitigen Früherkennung von seltenen genetischen sowie stoffwechselbedingten Erkrankungen. Durch hochspezialisierte Blutuntersuchungen unmittelbar nach der Geburt können schwerwiegende gesundheitliche Folgeschäden bei Säuglingen wirksam verhindert werden. Lokale medizinische Experten betonen in diesem Zusammenhang, dass der kontinuierliche Ausbau dieses diagnostischen Testprogramms lebensrettende Therapien einleitet, noch bevor erste klinische Symptome sichtbar werden. Das luxemburgische Gesundheitssystem investiert deshalb gezielt in modernste Technologien, um allen Neugeborenen einen optimalen Start ins Leben zu ermöglichen und gleichzeitig die langfristigen Pflege- sowie Behandlungskosten im Gesundheitswesen nachhaltig zu senken.",
+     "why": "Le dépistage néonatal étendu au Luxembourg garantit une prise en charge médicale précoce des maladies rares dès la naissance.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
+     "headline": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests",
+     "headlineEn": "Eisenkot promet une « main ferme » en Israël après de violentes manifestations antigouvernementales",
+     "summary": "Israeli Prime Minister Gadi Eisenkot promised a firm response following violent anti-government demonstrations in Tel Aviv led by supporters of former leader Benjamin Netanyahu. The heavy clashes resulted in injuries to numerous police officers as protesters vandalized public property and blocked key arterial roads across the city. Netanyahu, who steadfastly refuses to accept his recent election defeat, has repeatedly called on his political followers to continue rallying against the new coalition administration. The rapidly escalating unrest presents an immediate domestic challenge for Eisenkot's government, which assumed power just two weeks ago with promises of restoring national stability and political reform.",
+     "why": "La contestation violente menée par Benyamin Nétanyahou fragilise le nouveau gouvernement de Gadi Eisenkot dès ses premières semaines au pouvoir.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC News",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+     "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "headlineEn": "Zelensky salue une frappe en Russie utilisant uniquement des missiles balistiques et de croisière ukrainiens",
+     "summary": "Ukrainian President Volodymyr Zelensky commended a military attack on a Russian industrial plant, highlighting that it was conducted exclusively with domestically manufactured ballistic and cruise missiles. Kyiv met its key strategic goal of deploying home-grown long-range ballistic weaponry before the end of the year to lessen its strategic dependence on Western armaments. Meanwhile, heavy Russian bombardments targeted Ukraine's power grid, causing widespread electrical outages across Kherson and six other regions. Ukrainian government authorities reported that energy facilities suffered over a hundred direct strikes during the past week alone, triggering emergency blackouts and urgent repair operations nationwide.",
+     "why": "L'Ukraine démontre son autonomie balistique accrue alors que ses infrastructures énergétiques subissent des frappes russes massives.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Washington Post",
+     "lang": "en",
+     "url": "https://www.washingtonpost.com/world/2026/12/26/apparent-russian-missile-was-flying-toward-arms-depot-finland-military-says/",
+     "headline": "Apparent Russian missile was flying toward arms depot in Finland, military says",
+     "headlineEn": "Un missile apparemment russe se dirigeait vers un dépôt d'armes en Finlande, selon l'armée",
+     "summary": "The Finnish Air Force scrambled F/A-18 Hornet fighter jets to intercept an apparent Russian cruise missile heading directly toward a strategic military weapons depot inside Finland. President Alexander Stubb discussed the critical incident directly with Ukrainian President Volodymyr Zelensky as regional security concerns escalated along NATO's eastern flank. Finnish defense officials warned that Moscow continues to actively test the alliance's operational response readiness through repeated aerial provocations and deliberate airspace incursions. The situation has highlighted rapidly growing geopolitical tensions across Northern Europe, prompting Nordic nations to further bolster their joint air surveillance and defensive deterrence capabilities.",
+     "why": "L'incursion d'un missile russe vers un dépôt militaire finlandais souligne les risques d'escalade directe le long de la frontière de l'OTAN.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
+     "headline": "Israeli attacks on Gaza kill one person as hospital generators fail",
+     "headlineEn": "Les attaques israéliennes sur Gaza font un mort alors que les générateurs des hôpitaux tombent en panne",
+     "summary": "Israeli military strikes in the Gaza Strip resulted in the death of at least one person while critical medical infrastructure faced catastrophic collapse. Two major hospitals in the enclave were forced to shut off their electrical generators due to a complete depletion of fuel reserves, placing dozens of intensive care patients at immediate risk. Medical workers warned that the ongoing blockade and severe shortages of essential humanitarian supplies are rendering emergency services completely non-functional. International aid organizations continue to call for an immediate ceasefire and the unhindered delivery of fuel to prevent further civilian casualties.",
+     "why": "La pénurie totale de carburant provoquée par le blocus menace d'arrêt complet les derniers hôpitaux fonctionnels de Gaza.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5",
+     "headline": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
+     "headlineEn": "Le Bangladesh interdit le retour de l'ancienne Première ministre Sheikh Hasina alors que de violentes émeutes éclatent",
+     "summary": "The interim government of Bangladesh prevented ousted Prime Minister Sheikh Hasina from returning to the country after she attempted to cross the border from India. Violent clashes broke out between her supporters and security forces near border towns, leaving several people dead and dozens injured. Hasina, who fled the country in 2024 following a student-led uprising, faces a death sentence in Bangladesh over her role in the crackdowns against demonstrators. Despite the government's ban and ongoing legal proceedings, the 79-year-old former leader vowed to attempt a return to her homeland again next month.",
+     "why": "Le blocage du retour de Sheikh Hasina attise des violences meurtrières et accentue la crise politique au Bangladesh.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cameroun-21-morts-et-plusieurs-bless%C3%A9s-dans-une-bousculade-lors-d-un-concert",
+     "headline": "Cameroun : 21 morts et plusieurs blessés dans une bousculade lors d'un concert",
+     "headlineEn": "Cameroon: 21 dead and several injured in a crowd crush at a concert",
+     "summary": "Au moins 21 personnes ont perdu la vie et des dizaines d'autres ont été grièvement blessées lors d'une tragique bousculade survenue à Yaoundé avant un concert du rappeur français Tiakola. Le drame s'est produit aux abords du stade militaire de Ngoa-Ekelle, où l'affluence massive a rapidement dépassé la capacité maximale d'accueil de la structure. Les autorités camerounaises ont rapidement ouvert une enquête officielle et procédé à l'arrestation de plusieurs organisateurs de l'événement pour de graves défaillances de sécurité. Profondément affecté par ce bilan humain catastrophique, l'artiste a immédiatement annoncé l'annulation définitive de l'ensemble de sa tournée continentale.",
+     "why": "La tragédie de Yaoundé met en lumière les faiblesses dramatiques de la gestion de la sécurité lors des grands événements publics en Afrique.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
+     "headline": "Trump says he won’t sign chips export control bill but it will become law without him",
+     "headlineEn": "Trump déclare qu'il ne signera pas la loi sur le contrôle des puces IA mais la laissera entrer en vigueur",
+     "summary": "U.S. President Donald Trump announced he will not sign a bipartisan congressional bill imposing strict export restrictions on advanced artificial intelligence microchips. However, Trump confirmed he will allow the legislation to automatically become law without his official signature to avoid a potential congressional veto override. Trump argued that the tight export limits could harm economic diplomatic relations with China, which strongly condemned the proposed measures and warned of firm retaliatory countermeasures. Meanwhile, Taiwan officially rejected statements by Trump linking the chip bill to potential Chinese military actions against the island, firmly asserting its territorial sovereignty.",
+     "why": "La promulgation sans signature présidentielle de la loi sur les puces IA illustre les vifs désaccords à Washington sur la stratégie d'embargo technologique face à la Chine.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Foreign Affairs",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA9QzVmVk9KRTVzalNaa2xpMmpkNjBubjJfLTdwS2VEOVFyLWNkQ1p1ZjllRU1qZ0hYeklhNlR5bzk5Ynh5ZDVmVzJkYU5WVjRqbXVlYm41VkduTmUxc1pRUkZidjk5NnFjX3BUd00wVUw3ODNhNklveXExbw?oc=5",
+     "headline": "America’s Untapped Advantage in Africa",
+     "headlineEn": "L'avantage inexploité de l'Amérique en Afrique",
+     "summary": "An analytical report in Foreign Affairs highlights that the United States is failing to leverage its key economic and strategic advantages across the African continent. While rival global powers like China and Russia expand their infrastructure investments and diplomatic footprint, Washington's policy remains largely reactive and security-focused. The article argues that American private sector innovation, educational partnerships, and democratic values represent unmatched soft power resources if supported by coherent statecraft. Realigning U.S. foreign policy toward commercial engagement and equal diplomatic partnerships could secure critical mineral supply chains while fostering long-term economic stability across African partner nations.",
+     "why": "Une réorientation stratégique des États-Unis vers l'Afrique est jugée indispensable pour contrer l'influence croissante des puissances concurrentes.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
+     "headline": "Presidents of Finland, Ukraine discuss Russian cruise missile incident",
+     "headlineEn": "Les présidents de la Finlande et de l'Ukraine discutent de l'incident lié à un missile de croisière russe",
+     "summary": "Finnish and Ukrainian leaders have held talks following a serious aerial incident involving a Russian cruise missile. According to military reports, the missile was detected flying toward a weapons depot inside Finland, prompting Finnish F/A-18 Hornet fighter jets to scramble and intercept the threat. The incident underscores escalating security concerns along NATO's northern flank as Russian aerial operations expand beyond the primary Ukrainian theater. Both presidents reviewed intelligence assessments and discussed joint coordination regarding Russian long-range missile trajectories and air defense posture across Northern and Eastern Europe.",
+     "why": "Cet incident montre le risque d'extension géographique du conflit ukrainien aux pays membres de l'OTAN.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "FR",
+     "url": "https://www.lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html",
+     "headline": "A Leverkusen, en Allemagne, un mort et des dizaines de personnes portées disparues après l’effondrement d’un immeuble",
+     "headlineEn": "In Leverkusen, Germany, one dead and dozens missing after building collapse",
+     "summary": "Un immeuble résidentiel de quatre étages s'est soudainement effondré tôt lundi matin à Leverkusen, en Allemagne, détruisant intégralement la structure dont il ne reste que des décombres. Les équipes de secours ont réussi à sortir trois personnes vivantes du site, mais au moins une personne a perdu la vie et une dizaine d'habitants sont toujours portés disparus. Le maire de la ville a indiqué qu'aucune explication officielle n'avait pu être établie dans l'immédiat concernant les origines de l'explosion. Les opérations de recherche et de déblaiement se poursuivent dans des conditions extrêmement complexes.",
+     "why": "Cette catastrophe humaine survenue dans l'ouest de l'Allemagne suscite une forte émotion et mobilise les services de secours régionaux.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC",
+     "lang": "EN",
+     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+     "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "headlineEn": "Zelensky salue une frappe en Russie effectuée uniquement avec des missiles balistiques et de croisière ukrainiens",
+     "summary": "Ukrainian President Volodymyr Zelensky announced that Ukraine has successfully carried out a major strike against a target inside Russia using exclusively domestically produced ballistic and cruise missiles. Kyiv achieved its strategic milestone of placing home-made ballistic capabilities into operational deployment prior to the end of the year. The operation targets Russian military-industrial facilities to reduce Ukraine's reliance on Western weaponry amid ongoing aerial bombardment of its own energy infrastructure. Ukrainian defense officials emphasized that expanding domestic missile production remains vital for sustaining long-term defense capabilities against persistent Russian missile and drone attacks.",
+     "why": "L'autonomie militaire accrue de l'Ukraine via ses propres missiles modifie la dynamique stratégique des frappes en profondeur.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "Le Monde",
+     "lang": "FR",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/28/en-bade-wurtemberg-les-robots-chinois-a-l-assaut-de-la-construction-mecanique-allemande_6826056_3234.html",
+     "headline": "En Bade-Wurtemberg, les robots chinois à l’assaut de la construction mécanique allemande",
+     "headlineEn": "In Baden-Württemberg, Chinese robots challenge German mechanical engineering",
+     "summary": "L'entreprise chinoise de robotique Estun s'est installée dans d'anciens locaux de Bosch à Schwäbisch Gmünd, symbolisant les mutations profondes du secteur industriel allemand. En 2026, l'Allemagne s'apprête à franchir un cap historique en important davantage de machines industrielles en provenance de Chine qu'elle n'en exporte vers le marché chinois. Cette inversion de la balance commerciale dans la construction mécanique fragilise les bastions traditionnels de l'industrie outre-Rhin. Les constructeurs allemands font face à une concurrence asiatique de plus en plus sophistiquée, capable d'offrir des équipements automatisés performants à des tarifs particulièrement compétitifs.",
+     "why": "Ce basculement commercial inédit reflète le déclin de la dominance industrielle allemande face aux technologies chinoises.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "DE",
+     "url": "https://www.dw.com/de/deutschlands-stromnetz-bremst-wirtschaft-und-energiewende/a-80270286?maca=de-rss-de-all-1119-rdf",
+     "headline": "Deutschlands Stromnetz bremst Wirtschaft und Energiewende",
+     "headlineEn": "Germany's power grid slows down the economy and energy transition",
+     "summary": "Das deutsche Stromnetz leidet vielerorts unter erheblichen Überlastungen, was zu gravierenden Engpässen für die heimische Wirtschaft führt. Zahlreiche Industrieunternehmen müssen inzwischen jahrelang auf neue Netzanschlüsse warten. Diese Verzögerungen blockieren dringend benötigte Investitionen und bremsen den Fortschritt der Energiewende spürbar aus. Branchenvertreter warnen eindringlich davor, dass der schleppende Ausbau der Energieinfrastruktur die Wettbewerbsfähigkeit des Industriestandorts nachhaltig gefährdet. Um die bestehenden Übertragungsnetze umfassend zu modernisieren und ausreichend für die Einspeisung erneuerbarer Energien vorzubereiten, werden für den Ausbau in den kommenden Jahren zusätzliche hunderte Milliarden Euro an Investitionsmitteln benötigt.",
+     "why": "Les retards du réseau électrique allemand menacent directement la compétitivité et la décarbonation de la première économie européenne.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "FR",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/28/batteries-electriques-au-quebec-le-reve-industriel-tourne-au-fiasco_6826046_3234.html",
+     "headline": "Batteries électriques : au Québec, le rêve industriel tourne au fiasco",
+     "headlineEn": "Electric batteries: in Quebec, the industrial dream turns into a fiasco",
+     "summary": "La province canadienne du Québec voit s'effondrer ses grandes ambitions de devenir un pôle majeur dans la fabrication de batteries pour véhicules électriques en Amérique du Nord. La combinaison de choix d'investissements infructueux et d'un ralentissement marqué de la demande mondiale pour les voitures électriques a mis fin à ces projets d'envergure. Plusieurs chantiers industriels subissent de lourds revers financiers, compromettant les retombées économiques escomptées par les autorités locales. Ce coup d'arrêt illustre les difficultés des acteurs nord-américains à établir une chaîne de valeur rentable face au passage à l'électrique.",
+     "why": "Le ralentissement des véhicules électriques remet en cause les stratégies industrielles de conversion écologique en Amérique du Nord.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "BBC",
+     "lang": "EN",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "headlineEn": "Trump déclare qu'il ne signera pas le projet de loi restreignant les exportations de puces d'IA",
+     "summary": "US President Donald Trump announced he will not sign pending legislation designed to impose strict new export controls on advanced artificial intelligence chips. Trump stated that the restrictions could harm diplomatic and trade relations with China. However, rather than vetoing the measure passed by Congress, the president indicated he will allow the bill to automatically become law without his signature. The move highlights deep tensions in Washington over balancing national security concerns regarding semiconductor technology with global trade considerations and corporate tech competitiveness.",
+     "why": "L'entrée en vigueur de ces restrictions sur les puces d'IA encadre le commerce technologique mondial malgré les réticences présidentielles.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "FR",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/28/en-cote-d-ivoire-premier-pays-producteur-au-monde-l-avenir-du-cacao-menace-par-le-rechauffement-climatique_6826053_3212.html",
+     "headline": "En Côte d’Ivoire, premier pays producteur au monde, l’avenir du cacao menacé par le réchauffement climatique",
+     "headlineEn": "In Ivory Coast, the world's top producer, the future of cocoa is threatened by climate change",
+     "summary": "Premier producteur mondial de cacao, la Côte d'Ivoire fait face à des dérèglements climatiques majeurs qui mettent en péril ses récoltes. Les planteurs sont confrontés à des épisodes météorologiques de plus en plus imprévisibles et à la propagation de virus dévastateurs qui déciment les exploitations. Malgré leurs efforts d'adaptation sur le terrain, de nombreux agriculteurs déplorent l'absence de soutien étatique concret pour faire face à cette crise sanitaire et environnementale. Sans accompagnement structurel, les professionnels de la filière redoutent une chute drastique de la production cacaoyère dans les prochaines années.",
+     "why": "La baisse annoncée des récoltes ivoiriennes menace l'approvisionnement mondial de la filière du chocolat et l'économie agricole locale.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjR4RTlSQ2N5SDlwcjc3dHMtQkd6QTBudG1pQ2FRWWVDcV8zaVJDNUwwdndQRDVyQ2Z3bXVZaXBFTm1NeHk4TXNOaWlMS0VPeG5aQ3lkNW1sU0M1Vl9ZNlBjVENMcUxVajI5QnpDTXVmUXU1Z0h0d0lCSUN1bW5wcjNuU3QzM3FkcTBLYWMtUlpHdw?oc=5",
+     "headline": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+     "headlineEn": "L'entreprise britannique de télécommunications Vodafone annonce que ses activités numériques ont été touchées par une cyberattaque",
+     "summary": "Major British telecommunications operator Vodafone reported that its digital services unit has experienced a significant cyberattack. The security incident disrupted online systems, prompting the company to activate its emergency defense protocols and launch an extensive internal investigation alongside cybersecurity experts. Vodafone has not yet specified the full extent of compromised customer data or identified the malicious actors behind the intrusion. Telecommunication networks across Europe remain under heightened operational alert following a series of infrastructure-focused cyber incidents targeting critical corporate and consumer communication channels.",
+     "why": "Cet incident rappelle la vulnérabilité des infrastructures clés de télécommunications face à des cyberattaques sophistiquées.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "RTL Lëtzebuerg",
+     "lang": "FR",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa0JuT3pnQmdWcEVVM1dERnRHZ0N3cnRGTmgxb0dIYVdYN1h1akZqWGgybERwVDRkSDZnckc5SDFMNEFfcnlvaU03NEtIRmN1V180ZmEwNHRWSFdvNjRPeGRpNm9pRnlFOU9xVnNCNHBzRTlmWXMzQU1DTm1DY2xkRVVObmtRclROYkI0bXk0ZHVseHlnVnc?oc=5",
+     "headline": "Ski alpin: Odermatt remporte la descente de Bormio",
+     "headlineEn": "Alpine skiing: Odermatt wins the Bormio downhill",
+     "summary": "Le skieur suisse Marco Odermatt a décroché une nouvelle victoire éclatante en remportant la descente de Bormio sur la célèbre piste Stelvio. Maîtrisant parfaitement ce tracé particulièrement exigeant et glacé, le champion a devancé ses principaux concurrents avec une trajectoire impeccable. Ce succès confirme sa domination impressionnante au classement général de la Coupe du monde de ski alpin cette saison.",
+     "why": "Marco Odermatt consolide son statut de chef de file incontesté du ski alpin mondial.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "EN",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaHcwYU5WajVnaGJPbjAtVThoQ1lUQUVzUTBtQW5yMzNBdmRJZVZDcGF5WDduRzFsT24tRDN3WlhWWEtkQzBmVE1iRWZ5eWlCOUk4Nkw5WkVfc0VEV052NkYyWWZENm5NMEhIcVlRUXFQWWt4b3JKWGRkOUIyRUNHQXliMFduQXlLNTBrSXRvN1k?oc=5",
+     "headline": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee",
+     "headlineEn": "Les Jets écrasent les Patriots 34-0 alors que Cade Klubnik remplace Geno Smith, blessé au genou",
+     "summary": "The New York Jets achieved a dominant 34-0 victory over the New England Patriots despite losing starting quarterback Geno Smith to a knee injury during the game. Backup quarterback Cade Klubnik stepped onto the field seamlessly, leading the offense to multiple scoring drives. The shutout victory significantly boosts the Jets' postseason aspirations while raising questions regarding Smith's availability for upcoming matchups.",
+     "why": "Cette victoire nette redistribue les cartes dans la course aux playoffs de la NFL.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 27,
+  "of": 29,
+  "items": 236,
+  "skipped": [
+   "Euronews (EN): HTTP 406",
+   "Euronews (FR): HTTP 406"
+  ]
+ },
+ "words": 4315,
+ "readMin": 22,
+ "storyCount": 25
+}
