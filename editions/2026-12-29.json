@@ -1,0 +1,404 @@
+{
+ "date": "2026-12-29",
+ "kind": "daily",
+ "heat": 0.85,
+ "oneThing": "The US launched military strikes on Havana while Serbia's student movement candidate won the presidential election in a landslide victory.",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Frappes américaines sur Cuba",
+   "change": "Le gouvernement cubain a rompu ses relations diplomatiques avec Washington après des bombardements sur le port de La Havane, provoquant des manifestations à travers le monde et une réunion d'urgence de l'ONU."
+  },
+  {
+   "n": "02",
+   "thread": "Incursion d'un missile russe en Finlande",
+   "change": "Vladimir Poutine a reconnu qu'un missile de croisière russe avait pénétré l'espace aérien finlandais en évoquant une panne technique, pendant qu'Helsinki a commandé un radar anti-drones de 85 millions de dollars."
+  },
+  {
+   "n": "03",
+   "thread": "Élection présidentielle en Serbie",
+   "change": "Le décompte officiel a confirmé la victoire nette de Radomir Saïčić, candidat du mouvement étudiant, consacrant la défaite de l'ancien pouvoir après des mois de manifestations."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "Reuters / AP",
+   "source": "AP News",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+   "headline": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+   "headlineEn": "Les États-Unis frappent Cuba lors d'une escalade majeure entraînant une rupture diplomatique",
+   "contested": "L'administration américaine affirme avoir détruit un arsenal de drones sophistiqués menaçant directement son territoire, tandis que plusieurs experts militaires et observateurs internationaux qualifient ces engins de petits et rudimentaires, remettant en cause la justification officielle de l'attaque.",
+   "why": "Cette intervention militaire directe dans les Caraïbes aggrave la crise économique cubaine et suscite de vives tensions géopolitiques mondiales.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "The United States launched targeted military airstrikes against naval facilities and port infrastructure near Havana, marking a dramatic escalation in regional tensions. American administration officials claimed the operation destroyed offensive drone capabilities and military stockpiles that posed a direct security threat to the American homeland. However, defense analysts and international experts quickly questioned those assertions, describing the targeted equipment as small and unsophisticated. The strikes have shattered fragile diplomatic channels, prompting the Cuban government to formally sever bilateral relations with Washington while calling for emergency international intervention and immediate domestic mobilisation.",
+    "The military action strikes an island already reeling from severe economic hardship, prolonged power blackouts, and critical shortages of basic goods. Cuban President Miguel Díaz-Canel addressed thousands of demonstrators in Havana, fiercely condemning the bombardment as an unprovoked violation of national sovereignty and international law. Protests erupted outside the closed American embassy in the capital, with citizens expressing defiance alongside deep anxiety over potential further military actions. Meanwhile, street demonstrations against the American strikes took place in several major European and Latin American cities, reflecting widespread international concern over the sudden unilateral escalation.",
+    "Reactions inside the United States highlighted sharp political divisions following the announcement of the strikes. While some members of Congress cheered the aggressive stance against Havana, key opposition leaders strongly criticized the administration for acting without congressional authorization or compelling intelligence. Legal scholars pointed out that unprovoked attacks on foreign territory violate the United Nations Charter unless conducted in clear self-defense against an imminent threat. Additionally, financial markets reacted nervously to the military action, with major stock indices slipping as investors assessed broader geopolitical stability and potential disruptions to regional commercial shipping lanes.",
+    "The diplomatic fallout quickly spread to international institutions, where emergency meetings were scheduled at the United Nations Security Council. Global powers including China and Russia strongly condemned the strikes, calling for immediate de-escalation and respect for Cuban sovereignty. European leaders expressed deep concern over the unilateral action, urging all involved parties to exercise maximum restraint to prevent further regional instability. Diplomatic observers note that the intervention complicates broader geopolitical balances, particularly as rival global powers examine how the precedent set by Washington might influence security dynamics in other strategic regions across the globe.",
+    "Logistical and commercial transportation across the Caribbean experienced immediate disruption as airlines cancelled or rerouted flights serving the region. Florida transit hubs like Miami International Airport reported widespread delays as travelers faced sudden airspace restrictions and security precautions. On the island itself, residents reported shrapnel falling onto residential areas near the targeted port facilities, amplifying widespread panic among the population. Despite the destruction, Cuban officials insisted that national defense structures remained intact and warned that any subsequent aggressive military actions by American forces would encounter firm and unified domestic resistance.",
+    "As uncertainty lingers over the long-term consequences of the military action, analysts warn that the attack could worsen the humanitarian situation in Cuba. The island's fragile infrastructure was already struggling under years of economic sanctions and energy crises before the recent bombardment. While some Cuban exile communities in Miami celebrated the strikes as a potential catalyst for political change, many citizens in Havana fear prolonged instability and harsher economic conditions. Washington now faces intense international pressure to clarify its strategic objectives and explain how it intends to manage the escalating crisis."
+   ]
+  },
+  {
+   "desk": "BBC / Reuters",
+   "source": "BBC",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+   "headline": "Putin admits Russian cruise missile entered Finnish airspace",
+   "headlineEn": "Poutine admet qu'un missile de croisière russe est entré dans l'espace aérien finlandais",
+   "contested": "",
+   "why": "Cet incident frontalier avec un pays membre de l'OTAN souligne les risques d'escalade et d'erreurs de calcul dans le Nord de l'Europe.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "Russian President Vladimir Putin admitted responsibility after a Russian cruise missile crossed into Finnish airspace, claiming during a telephone conversation with Finnish President Alexander Stubb that a technical malfunction caused the unauthorized entry. The incident triggered immediate concern across Northern Europe, as Finnish defense forces successfully intercepted the weapon over national territory. Finnish officials demanded a complete explanation of the circumstances surrounding the flight path of the missile. While Moscow characterized the event as entirely unintentional, military analysts and political figures in Helsinki remain skeptical about the official explanation provided by the Kremlin.",
+    "Former Finnish military intelligence officials publicly challenged Putin's account, suggesting that the missile entry might represent a deliberate test of regional air defense readiness rather than a simple mechanical failure. Former intelligence chief Pekka Toveri argued that the flight profile indicated more than an accidental drift, viewing the incident as a subtle security warning toward Helsinki. The breach has heightened vigilance along NATO’s eastern flank, where border surveillance and radar monitoring have been maintained at elevated readiness levels since Finland joined the alliance. Security experts warn that such airspace incursions create dangerous precedents.",
+    "In direct response to the escalating security challenges along its border, Finland announced an eighty-five million dollar purchase of a state-of-the-art anti-drone radar system. Defense officials emphasized that the investment aims to strengthen early-warning capabilities and protect national airspace against sophisticated aerial threats. The acquisition reflects broader efforts by Nordic nations to upgrade military infrastructure and counter potential hybrid threats. Government leaders in Helsinki reiterated their commitment to maintaining robust defense capabilities, ensuring that any future unauthorized entries or potential airspace violations can be detected and intercepted immediately by armed forces.",
+    "The airspace violation comes against the backdrop of ongoing military strikes in Eastern Europe, where missile and drone attacks continue to impact regional infrastructure. Ukrainian authorities reported fresh strikes on energy installations and civilian areas, highlighting the pervasive danger of long-range aerial weapons operating near international borders. Neighboring NATO members, including Poland, have also investigated fallen drones and stray projectiles entering their territory in recent days. European defense ministers have expressed growing concern over the potential for miscalculation, calling for reinforced coordination among alliance members to secure shared European airspace.",
+    "Diplomatic communications between Helsinki and Moscow remain strained following the incident, despite the direct telephone exchange between the two head of states. President Stubb reaffirmed that Finland would not tolerate any security compromises or unannounced military hardware entering its sovereign airspace. International allies, including key NATO partners, promptly offered support and validated Finland's quick defensive actions. Political commentators noted that the incident underscores the fragile security environment in the Baltic region, where military movements are scrutinized closely to prevent minor technical failures from escalating into broader geopolitical confrontations.",
+    "As Finland integrates its new radar systems into existing defense networks, public support for strong military preparedness remains extremely high across the country. Citizens and lawmakers alike have backed increased defense spending to safeguard national sovereignty against unpredictable external threats. Kremlin officials maintained that no hostile intent guided the missile's trajectory, hoping to settle the dispute through diplomatic channels. Nevertheless, Northern European nations continue to fortify their border monitoring capabilities, recognizing that maintaining rigorous air defense systems is essential for preserving regional stability during turbulent geopolitical times."
+   ]
+  },
+  {
+   "desk": "AP / BBC",
+   "source": "AP News",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS0pkT2E2UENpRzBnelVqUTgxYVFtLXRQMWs4WDFTVXZIekc4RTNiNWwxT1NQTVJ6WlFuX1dEbTBZam9ELVhGdWRadDlaS1dYbXZuZkZMcHdCOVNzQjJtTGVyNmFrdzdFdTJsRkJPQnF2VGloRXZWOXRBQVRuZXdMMm9Dc1o2UzdCN1lDLWhjM1AxSjFSWVJyeEllYVpzLUlKLUE?oc=5",
+   "headline": "Early official tally confirms Students List candidate Saicic won Serbia presidency",
+   "headlineEn": "Le premier décompte officiel confirme la victoire du candidat de la Liste Étudiante Saïčić à la présidence serbe",
+   "contested": "",
+   "why": "La victoire nette du mouvement étudiant remodèle le paysage politique serbe après le renversement du gouvernement précédent.",
+   "stat": "83,7%",
+   "statLabel": "des voix remportées par le candidat étudiant Radomir Saïčić à la présidentielle serbe",
+   "chart": null,
+   "paras": [
+    "Official preliminary vote tallies confirmed a historic victory for chemistry professor Radomir Saičić in Serbia's presidential election, cementing a sweeping political transformation led by a youth movement. Running as the candidate for the Student List, Saičić secured an overwhelming eighty-three percent of the vote according to election monitoring groups. The decisive outcome follows months of intense nationwide demonstrations that successfully ousted the previous government of former strongman Aleksandar Vučić. Supporters gathered in central Belgrade to celebrate the electoral result, viewing the landslide victory as a fundamental turning point for democratic institutions and governance.",
+    "The student-led movement emerged as a powerful political force earlier in the year, organizing massive protests against institutional corruption and economic stagnation. What began as university campus rallies quickly gained broad support from working-class citizens, academics, and civic organizations seeking structural reform. Saičić, a respected academic who previously avoided party politics, became the unifying figure for a coalition demanding transparent governance, judicial independence, and press freedom. His campaign focused heavily on restoring public trust in state institutions, eliminating systemic corruption, and creating sustainable economic opportunities for young professionals seeking employment across the country.",
+    "Political analysts describe the election outcome as a complete realignment of Serbia's political landscape, breaking the dominance of established political parties. Traditional political leaders, including former prime minister Ivica Dačić and prominent businessman Bogoljub Karić, trailed far behind in the official vote count. International observers commended the peaceful conduct of the election process, noting high voter turnout across urban and rural constituencies alike. The decisive mandate gives the incoming administration strong political leverage to pursue comprehensive reforms, though experts emphasize that restructuring state bureaucracies will present formidable governance challenges in the months ahead.",
+    "Addressing enthusiastic crowds following the publication of the official results, Saičić promised to prioritize democratic accountability and economic revitalization. He emphasized that the presidential office would serve all citizens regardless of political affiliation, working to heal societal divisions caused by prolonged political polarization. Foreign policy experts expect the new leadership to navigate complex diplomatic relationships carefully, balancing European integration ambitions with existing regional partnerships. The victory has drawn significant interest across Western Balkan nations, where civil society groups are closely observing whether the student-driven political model can inspire similar reform movements elsewhere.",
+    "Economic challenges will dominate the immediate agenda for the new presidency, as inflation and youth unemployment remain key concerns for the electorate. The Student List platform advocated for increased investment in public education, scientific research, and green technology infrastructure to stimulate sustainable economic growth. Business leaders have expressed cautious optimism, hoping the new administration will foster a predictable regulatory environment and attract foreign direct investment. However, policy experts note that fulfilling ambitious campaign promises will require constructive engagement with parliamentary factions and careful management of public expenditure amid tight fiscal constraints.",
+    "As Serbia prepares for the official presidential transition, international leaders have begun sending congratulations to the president-elect, recognizing the democratic significance of the vote. Civil society activists view the election as proof that peaceful civic mobilization can achieve substantial political change without resorting to violence. The incoming administration faces high expectations from a public eager for tangible governance improvements and anti-corruption measures. For the student movement that initiated the protests, Saičić's assumption of the presidency marks the culmination of an extraordinary journey from university lecture halls to the highest office of state."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWlQwU25udEJzZXdYMHFjM3BLcU1HM2NFdXY4eUNjdWJmTGR4bVRnTzQxdlVTakRIR0h0OGdNbXp3a2VidVdmOGptczVESmZiLU9JejNJWllXSEdTUnBkMmZManZWeUYwRkliY0tKNWw5TzVwVlgtQVQzZ2NmZThibXJIeVZGM3VER1JtSGt5MzAzQ29EU0JRcV9OMGg4WU1jOFp5R0pYdzdiUQ?oc=5",
+     "headline": "So kann man sich gegen extremistische Mieter schützen",
+     "headlineEn": "How to protect yourself against extremist tenants",
+     "summary": "In Luxemburg rückt die Frage nach den rechtlichen Handhabungsmöglichkeiten von Vermietern gegenüber extremistischen Mietern verstärkt in den Fokus. Experten und Rechtsberater erläutern ausführlich, welche spezifischen Vertragsklauseln gesetzlich zulässig sind und wie Eigentümer ihre Immobilien wirksam vor extremistischen Umtrieben schützen können. Während eine fristlose Kündigung eines bestehenden Mietvertrags an sehr strenge juristische Auflagen gebunden ist, bieten präventive Prüfungen sowie präzise Vereinbarungen wichtige Sicherheit im Alltag. Der Beitrag beleuchtet zudem die rechtlichen Grenzen für Eigentümer und zeigt konkrete praktische Handlungsmöglichkeiten im luxemburgischen Mietrecht auf.",
+     "why": "Cela concerne directement les propriétaires luxembourgeois face aux évolutions du droit du bail et de la sécurité des logements.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQUgyWk9ZX1RDVUZmRDVTRDBrd2p6bDdmOTB3VHRlVnl6bUx5Q1o4WUhFVklfSEd3b0gyMFJhQmk0VUFyRTlOZkxkelB2OWRnYUZ2YlRhQTRMbUZGYXltVTVIMTcxcUhXdTRiT0Fyckg4eEJGcXJUam9NVGZZUThGZXl1RFZOcERhM0pYOEllR2RTSWdYTDJmTklkNm53SDd6RHFveU5MOA?oc=5",
+     "headline": "Frappes sur Cuba: Manifestation devant l'ambassade américaine à Luxembourg",
+     "headlineEn": "Strikes on Cuba: Demonstration outside the American embassy in Luxembourg",
+     "summary": "Plusieurs dizaines de personnes se sont rassemblées devant l'ambassade des États-Unis à Luxembourg pour protester contre les attaques militaires américaines menées à La Havane. Les manifestants ont exprimé leur solidarité avec le peuple cubain et dénoncé une intervention armée jugée contraire au droit international. Ce rassemblement s'inscrit dans un mouvement de protestation international qui s'est propagé dans plusieurs capitales européennes et mondiales au cours des dernières heures. Les organisateurs ont appelé le gouvernement luxembourgeois et les institutions européennes à condamner fermement ces frappes aériennes.",
+     "why": "Ce rassemblement montre l'écho local des tensions géopolitiques mondiales au cœur de la capitale luxembourgeoise.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbThBWXBsREVSRURhUkVtakcxNkkzdTlFazU2UXJoTDk5OG9iMFlRemJZWjJMd01oM05zYlNYLUZkLVBNN1pOQy1TcXhISGZlQ0FyY24yS1cwMWxLb3hFa09Kb053YkVvMjJiN2VXU3hWQXdES3hiQ1lYMkp2UnVtb1E5QTRwaXV1VXZmVldTdVpKSC16aFJ6Z2FRZG1HREN5QmwxQnF0aFhtZw?oc=5",
+     "headline": "Sandweiler: Tsume en faillite, la fin d'une 'success story' luxembourgeoise",
+     "headlineEn": "Sandweiler: Tsume in bankruptcy, the end of a Luxembourg 'success story'",
+     "summary": "L'entreprise Tsume, basée à Sandweiler et spécialisée dans la création et la fabrication de figurines de collection haut de gamme, a été déclarée en faillite. Reconnue internationalement pour ses produits sous licence officielle inspirés des mangas et de la pop culture, la société faisait face à d'importantes difficultés financières ces derniers mois. Cette faillite marque le dénouement tragique d'une entreprise qui incarnait une véritable réussite commerciale et créative au sein du paysage économique luxembourgeois. Les créanciers et les salariés attendent désormais la liquidation des actifs de la société.",
+     "why": "La disparition de ce fleuron créatif local illustre les fragilités économiques du secteur des produits dérivés et du commerce spécialisé.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-russe-a-zaporijia-s-alourdit-des-coupures-d-electricite-dans-plusieurs-regions-d-ukraine_6825724_3210.html",
+     "headline": "Guerre en Ukraine : le bilan de l’attaque russe à Zaporijia s’alourdit, des coupures d’électricité dans plusieurs régions",
+     "headlineEn": "War in Ukraine: Death toll from Russian attack in Zaporizhzhia rises, blackouts in several regions",
+     "summary": "Les forces russes ont mené de nouvelles frappes massives de missiles balistiques contre plusieurs régions d'Ukraine, ciblant notamment la ville de Zaporijia et la capitale Kiev. Le bilan humain à Zaporijia s'est alourdi à trois morts et cinq blessés, tandis que les dégâts causés aux infrastructures énergétiques ont provoqué d'importantes coupures d'électricité. Ces bombardements surviennent alors qu'une trêve des confiseurs venait de prendre fin et que des répercussions s'étendent en Europe de l'Est, la Pologne ayant identifié un drone écrasé sur son territoire comme étant d'origine russe.",
+     "why": "La reprise des frappes russes sur le réseau électrique ukrainien aggrave la crise humanitaire en plein hiver et accroît les tensions sécuritaires aux frontières de l'OTAN.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Euronews",
+     "lang": "en",
+     "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
+     "headline": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
+     "headlineEn": "Le bilan humain atteint 75 000 morts à Gaza, selon le ministère de la Santé du Hamas",
+     "summary": "The death toll in Gaza has reached 75,000 people since the outbreak of the conflict, according to health authorities in the enclave. Officials emphasized that this casualty count excludes deaths resulting from severe weather, malnutrition, infectious diseases, or the collapse of destroyed infrastructure. At the same time, emergency services warn that a severe winter storm is creating extreme danger, with heavy rainfall flooding temporary tent encampments where over 230,000 displaced families are living. The combination of ongoing military actions and harsh environmental conditions has pushed the humanitarian situation to an unprecedented breaking point.",
+     "why": "Le franchissement de ce cap dramatique et l'aggravation climatique renforcent l'urgence d'une aide humanitaire massive pour les civils de l'enclave.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "en",
+     "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
+     "headline": "Israel hits east Lebanon after strike kills Hezbollah leader",
+     "headlineEn": "Israël frappe l'est du Liban après une attaque ayant tué un dirigeant du Hezbollah",
+     "summary": "The Israeli military launched fresh airstrikes in Lebanon's eastern Bekaa Valley after ordering local residents to evacuate immediately. The operation followed an earlier high-profile Israeli strike near Beirut that killed a senior Hezbollah military commander, marking a sharp escalation in cross-border hostilities. Reports indicate that Hezbollah has been attempting to rebuild its arsenal by accessing military equipment and weapons stockpiles left behind in Syria following the fall of the Assad regime. These developments highlight the ongoing regional instability and the fragility of security arrangements along the Israeli-Lebanese border.",
+     "why": "L'escalade militaire au Liban et la recomposition des réseaux d'armement au Moyen-Orient menacent d'enclencher un nouveau cycle de conflagration régionale.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
+     "headline": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+     "headlineEn": "Qu'a obtenu Cheikh Hasina avec sa tentative ratée de retour au Bangladesh ?",
+     "summary": "Former Bangladeshi Prime Minister Sheikh Hasina’s aborted attempt to return home from exile in India has sparked intense debate over her political strategy. Analysts question whether her failed homecoming was a calculated political gamble designed to test the interim administration or a miscalculation that has further strained bilateral relations between New Delhi and Dhaka. The incident leaves India facing a complex diplomatic dilemma, having backed Hasina’s Awami League while attempting to reset ties with Bangladesh’s new leadership. The crisis underscores the persistent political volatility and diplomatic fragility governing South Asian cross-border relations.",
+     "why": "L'échec du retour de Cheikh Hasina complique la diplomatie indienne et entretient l'instabilité politique au Bangladesh.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+     "headline": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+     "headlineEn": "Pourquoi l'armée soudanaise accuse-t-elle l'Éthiopie de soutenir les rebelles des FSR ?",
+     "summary": "The Sudanese armed forces have formally accused neighbouring Ethiopia of providing material and logistical support to the rebel Rapid Support Forces (RSF). Military authorities in Khartoum claim to possess concrete evidence that RSF fighters and heavy weaponry have been concentrated along the border shared with Ethiopia. The United Nations has expressed deep concern over reports of intense fighting near the frontier, which has driven thousands of civilians to flee their homes. This diplomatic clash raises fears that the internal civil war in Sudan could escalate into a broader regional conflict involving Horn of Africa powers.",
+     "why": "L'extension régionale du conflit soudanais menace de déstabiliser l'ensemble de la Corne de l'Afrique et d'aggraver la crise des réfugiés.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX1dKNEJtSjAzNDQ5SDAyUkotZEMwdWlYeV9DdGdnRlJYTUFQYi1hMTlyV280dVQ5Qm5rNFBSY1F4RmZYTkx3dUtlUVVKTkdyaFdwbmFvdkxlT0MwcjB0VDVkZWhqSDFuRHdHZWJDR1gxRjYxSVEzQlZxSF8tMDctNFhnN3FraWxWcVA4b2hKOUUxcEJyTHBZYVh5SDFMb09IN1NoaEREYVVPbTg0eWpoNUl5cFZ3NGhybEhVQjBCeWs?oc=5",
+     "headline": "Gunmen kill at least 34 people in Mozambique church attack, Catholic charity says",
+     "headlineEn": "Des hommes armés tuent au moins 34 personnes lors de l'attaque d'une église au Mozambique, selon une organisation catholique",
+     "summary": "Armed militants launched a deadly attack on a Catholic church in Mozambique's northern Niassa province, killing at least 34 worshipers. According to a Catholic humanitarian charity, victims were abducted during a religious service before being executed by the assailants. The massacre highlights the ongoing threat posed by violent extremist groups operating in northern Mozambique, where an insurgent campaign has raged since 2017. The continued violence has claimed thousands of lives, displaced over one million people, and severely disrupted security and stability across the region.",
+     "why": "La résurgence des attaques ciblées au Mozambique montre l'enracinement de l'insurrection djihadiste en Afrique australe.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Euronews",
+     "lang": "en",
+     "url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader",
+     "headline": "An 11-year-old boy is Mongolia's new spiritual leader",
+     "headlineEn": "Un garçon de 11 ans devient le nouveau chef spirituel de la Mongolie",
+     "summary": "Mongolia has officially enthroned an 11-year-old boy as the Bogd, the supreme spiritual leader of Tibetan Buddhism in the country. The selection was originally recognized by the Dalai Lama during a visit in 2016, a decision that subsequently sparked strong diplomatic disapproval from Beijing. China has long asserted control over the selection of reincarnated Buddhist lamas and views the process as a matter of state sovereignty. The formal installation of the young leader highlights delicate geopolitical tensions as Ulaanbaatar attempts to balance domestic religious traditions against political pressure from its powerful neighbour.",
+     "why": "L'intronisation de ce dirigeant religieux reflète les tensions géopolitiques constantes entre les traditions bouddhistes locales et la pression chinoise.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Foreign Affairs",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5QzVmVk9KRTVzalNaa2xpMmpkNjBubjJfLTdwS2VEOVFyLWNkQ1p1ZjllRU1qZ0hYeklhNlR5bzk5Ynh5ZDVmVzJkYU5WVjRqbXVlYm41VkduTmUxc1pRUkZidjk5NnFjX3BUd00wVUw3ODNhNklveXExbw?oc=5",
+     "headline": "America’s Untapped Advantage in Africa",
+     "headlineEn": "L'avantage inexploité de l'Amérique en Afrique",
+     "summary": "An analytical feature in Foreign Affairs examines how the United States can leverage its strategic advantages across the African continent amidst growing global competition. The essay argues that Washington has consistently underutilized its economic partnerships, educational exchanges, and soft power instruments in comparison to Chinese infrastructure investments and Russian security pacts. To build durable influence, American foreign policy must move beyond traditional aid paradigms toward long-term private sector investment, technological collaboration, and institutional capacity building. The analysis emphasizes that a recalibrated strategy could reshape US-Africa engagement for decades to come.",
+     "why": "Cette analyse met en lumière la nécessité d'une révision stratégique de la politique étrangère américaine face à l'influence croissante de la Chine et de la Russie en Afrique.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbFJVTmJzMFhvc0N5WktfN0U2dWZSdnNQRFdVM0ItbVFka180bGs5NlZqcERmZ1hxcUFHT1cxUFRwUEZmbkJqM0lwMndWa3V3UzdHZ0JDN0ZrYjFGMUhyTXl6MlpXaTVyZ1pxaGtoeGc1MHBUUUVHZU1ILTQ4Qnh1TFJ3RjJDRE5SUVlzUFh4ekZOQmFNY3JOY2JBUmMzV01mR1VUczBEMmY2U1dWQThweEtWXzhTVlljWndYNlJzcllSNXkxV1BmSXJLTFhUa0ZaLUE?oc=5",
+     "headline": "Finland buys $85 million anti-drone radar system after airspace incursions",
+     "headlineEn": "La Finlande achète un système radar antidrone de 85 millions de dollars après des incursions aériennes",
+     "summary": "Finland has signed an 85 million dollar contract to acquire a modern anti-drone radar system to bolster its defense capabilities following recent airspace incursions. The decision comes after Finnish defense authorities emphasized the urgent necessity to monitor low-altitude aerial threats along the nation's eastern border. The procurement reflects a broader military modernization push among Baltic and Nordic states to secure critical infrastructure against unauthorized aerial incursions. Defense officials highlighted that the new radar network will be fully integrated into existing NATO systems to enhance regional air domain awareness across Northern Europe.",
+     "why": "Ce renforcement renforce la défense de la frontière orientale de l'OTAN face aux incursions de drones.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Süddeutsche Zeitung",
+     "lang": "de",
+     "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-polen-drohne-russland-putin-tusk-li.3597521",
+     "headline": "Polen: Ermittler identifizieren abgestürzte Drohne als russisch",
+     "headlineEn": "Poland: Investigators identify fallen drone as Russian",
+     "summary": "Polnische Ermittler haben eine auf polnischem Staatsgebiet abgestürzte Drohne officially als russischen Ursprungs identifiziert. Ministerpräsident Donald Tusk kündigte an, dem Kreml die entsprechenden Ermittlungsergebnisse und Beweise direkt zu übermitteln. Russlands Präsident Wladimir Putin hatte zuvor ausdrücklich bestritten, dass eine russische Drohne in den polnischen Luftraum eingedrungen sei. Dieser Vorfall verschärft die diplomatischen Spannungen an der östlichen NATO-Außengrenze weiter. Warschau fordert eine lückenlose Aufklärung und verstärkt seine Luftraumüberwachung in enger Abstimmung mit den europäischen Partnern. Gleichzeitig wächst in den Nachbarstaaten die Sorge vor unbeabsichtigten Vorfällen im Grenzgebiet.",
+     "why": "La confirmation du survol polonais accentue la tension diplomatique entre Varsovie et Moscou.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "La Repubblica",
+     "lang": "it",
+     "url": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2026/12/29/news/voto_legge_bilancio_manovra_2027_senato-425832978/",
+     "headline": "Il Senato vota sì, la manovra è legge",
+     "headlineEn": "The Senate votes yes, the budget bill becomes law",
+     "summary": "Il Senato italiano ha approvato in via definitiva la legge di Bilancio 2027, accordando la fiducia al governo con 112 voti favorevoli a Palazzo Madama. Le opposizioni hanno criticato duramente il provvedimento, evidenziando la totale mancanza di interventi strutturali a sostegno della crescita economica e degli investimenti produttivi. Matteo Renzi, leader di Italia Viva, ha attaccato la maggioranza sostenendo che le scelte economiche siano guidate dai sondaggi anziché dallo sviluppo del Paese. L'approvazione del testo garantisce la stabilità finanziaria dell'esecutivo per il prossimo esercizio fiscale.",
+     "why": "L'adoption definitiva du budget garantit la stabilità finanziaria dell'Italia per il 2027.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1U2UEJFbWU1aE84WHdrLU92S0lhZGloenZiZkE0ZzV1TnJFTl9nUnpMbFJwbXFrN19VVEJQemlOTEJoVDg5V3otX09DYUVIVXJiYnNsQmkxR2VLcTNCYW5INV9zWHVrRXZ0NlRoUjA3Ny1UV1VLN0tkUVE4dTFkbE5jMUdQN3pWa3N6Y2ExRnY?oc=5",
+     "headline": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks",
+     "headlineEn": "Les actions américaines fléchissent après les frappes sur Cuba et le repli de la Big Tech",
+     "summary": "Wall Street closed lower on Monday as geopolitical tensions following U.S. military action against Cuba combined with a sharp pullback in Big Tech shares to weigh on investor sentiment. Investors showed increased caution across major indexes, driven by uncertainty over potential trade disruptions and new technology export restrictions targeting microchip shipments. Energy and defense sectors experienced minor gains, but broader equity markets faced selling pressure as Treasury yields hit four-week highs. Market analysts noted that investors are recalibrating portfolio risks amidst heightened geopolitical fragility and regulatory uncertainties.",
+     "why": "Le regain de tension géopolitique et les restrictions technologiques pèsent sur la confiance des investisseurs.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Financial Times",
+     "lang": "en",
+     "url": "https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588?syn-25a6b1a6=1",
+     "headline": "Brazil’s corporate defaults reach highest level in a decade",
+     "headlineEn": "Les défaillances d'entreprises au Brésil atteignent leur plus haut niveau en dix ans",
+     "summary": "Corporate defaults in Brazil have surged to their highest level in ten years, driven primarily by prolonged elevated interest rates and tight credit conditions across Latin America's largest economy. Companies in consumer retail, heavy industry, and agriculture have struggled under the weight of high debt servicing costs and sluggish domestic demand. Financial analysts warn that refinancing risks will remain acute through 2027 unless central bank monetary easing accelerates significantly. The rising default rate has prompted local commercial banks to tighten underwriting standards further, threatening to constrain broader national economic recovery.",
+     "why": "La hausse des défaillances d'entreprises illustre l'impact prolongé des taux d'intérêt élevés sur les marchés émergents.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Wall Street Journal",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWk0TGFpT3VzeFVrTGZKQk5mb0puZGxhdDRkUGNjdXBDb0MwZHE2b21GbHhMOHNQazlaY0xJSzJ5LXpNcnVfQzlSaXZKa3k2aUdiOHBFUFh1VDNzVU1qSGRMVkVweVVMMWFkSFNjbEZXSHhZVWk1ZkJSN2xLOE84alVFUFhxcHd6dTVrR1ZYS0RVTVkxZ25rOElsU21sUm1KNmxzVHRHQTBUQ0xXRnZMbkdJcnc0OUU?oc=5",
+     "headline": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
+     "headlineEn": "Comment les constructeurs chinois évitent les tarifs européens : fabriquer des VE en Espagne",
+     "summary": "Chinese electric vehicle manufacturers are increasingly shifting assembly operations to Spain to circumvent import tariffs imposed by the European Union. By establishing local joint ventures and manufacturing facilities in Southern Europe, Chinese automakers aim to secure direct access to the European Single Market while reducing exposure to trade barriers. Spanish industrial hubs have welcomed the foreign direct investment, which brings technology transfer and employment opportunities to local supply chains. However, industry observers note that European regulators are closely scrutinizing local content levels to ensure these facilities meet EU origin requirements.",
+     "why": "Les investissements chinois en Espagne permettent de contourner les droits de douane de l'UE sur les véhicules électriques.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/%C3%A9co-tech/20261229-les-astronautes-de-l-iss-%C3%A0-nouveau-dans-l-espace-pour-r%C3%A9parer-le-syst%C3%A8me-de-refroidissement",
+     "headline": "Les astronautes de l'ISS à nouveau dans l'espace pour réparer le système de refroidissement",
+     "headlineEn": "ISS astronauts back in space to repair cooling system",
+     "summary": "Deux astronautes de la Station spatiale internationale ont effectué une nouvelle sortie dans l'espace mardi afin de tenter de réparer un système de refroidissement défaillant. Il s'agit de leur troisième intervention du genre depuis le 24 décembre, après deux premières opérations destinées à dégager la pompe défectueuse. Les équipes de la NASA et de ses partenaires internationaux s'efforcent de rétablir une régulation thermique optimale du complexe orbital avant l'arrivée des prochaines missions de ravitaillement. La réussite des réparations demeure essentielle pour garantir le fonctionnement continu des laboratoires scientifiques à bord.",
+     "why": "Le maintien du système de refroidissement est critique pour la sécurité de l'équipage et le fonctionnement de l'ISS.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTzNHaTA0Z3l5bzByN0hiUFdJQThVQU56c1BCeS01MFZHQWhFY2lJYUlJVjBnX3o4SWptYkNwc3JCMm5Zc3ZaVjA3WUpoOHpFekp1RGxpQUlFWHUzaUZqTEc3NzdpV1FUSV8yNnZ2ako0NGhMYV9naU1VTVpzMjZ5X0J3bklmcFJVa3dQTmJObFFaNk9hRmQ3cGF5OHVIUjRiYW5oTFFlNTNlNnc?oc=5",
+     "headline": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
+     "headlineEn": "Le régulateur américain étend l'enquête sur les poignées de porte de Tesla à 3,7 millions de véhicules",
+     "summary": "U.S. auto safety regulators have expanded an ongoing investigation into Tesla electronic door handle failures, growing the inquiry to encompass roughly 3.7 million vehicles. The National Highway Traffic Safety Administration opened the probe following reports that passengers were trapped during emergency power losses when door handles failed to unlatch electronically. Investigators are analyzing component design and emergency manual release accessibility across several Model S, Model X, and Model 3 production years. The agency could order safety recalls if electrical systems are deemed to pose unreasonable safety risks to vehicle occupants.",
+     "why": "Cette enquête massive souligne les risques de sécurité liés à la numérisation complète des commandes automobiles.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Euronews",
+     "lang": "en",
+     "url": "https://www.euronews.com/video/2026/12/29/paraguay-river-hits-record-levels-forcing-evacuations",
+     "headline": "Paraguay River hits record levels, forcing evacuations",
+     "headlineEn": "Le fleuve Paraguay atteint des niveaux records, provoquant des évacuations",
+     "summary": "Authorities in Paraguay have declared a national climate disaster following unprecedented flooding along the Paraguay River, which has inundated major urban centers including Asunción and Alberdi. Torrential seasonal rainfall driven by extreme weather patterns has pushed river levels past historical maximums, displacing thousands of residents and damaging critical local infrastructure. The government has deployed military units to assist with emergency evacuations, temporary shelter distribution, and humanitarian relief supplies. Environmental scientists warn that extreme hydrological events in South America are becoming more frequent and severe due to shifting regional climate dynamics.",
+     "why": "Ces inondations records mettent en évidence la vulnérabilité croissante des infrastructures face au changement climatique.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "AFP",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0RHNuZDE0SFdkcVZ5VEJXSDhlczM2dHZTT0pidi1sdnA5MmtmeTAwOVlReVB1Q1M5YWhpRkppd0c4N25yclRQN2NXMA?oc=5",
+     "headline": "Odermatt takes his first Bormio downhill victory",
+     "headlineEn": "Odermatt remporte sa première victoire en descente à Bormio",
+     "summary": "Swiss alpine skiing star Marco Odermatt captured his career-first downhill victory on the challenging Stelvio course in Bormio. Odermatt delivered a flawless run down the icy Italian slope, edging out his rivals to reinforce his dominance in the World Cup overall standings. The triumph marks a major milestone for the Olympic champion on one of skiing's most demanding speed tracks.",
+     "why": "Marco Odermatt conforte sa domination au classement général de la Coupe du monde de ski alpin.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Süddeutsche Zeitung",
+     "lang": "de",
+     "url": "https://www.sueddeutsche.de/sport/vierschanzentournee-frauen-deutsche-freitag-reisch-li.3602254",
+     "headline": "Vierschanzentournee der Frauen: Die nächsten Pionierinnen",
+     "headlineEn": "Women's Four Hills Tournament: The next pioneers",
+     "summary": "Selina Freitag und Agnes Reisch sind unterschiedlich erfolgreich in die erste Vierschanzentournee der Frauen gestartet. Die beiden deutschen Skispringerinnen stehen dabei als Pionierinnen im Rampenlicht dieses neuen historischen Wettbewerbsformats. Trotz starker Konkurrenz nehmen sie die Herausforderung an, um den Frauen-Skisprung auf internationaler Ebene dauerhaft zu etablieren und für die Zukunft neue sportliche Maßstäbe zu setzen.",
+     "why": "Cette première édition féminine marque une étape clé pour l'égalité dans le saut à ski international.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 28,
+  "of": 29,
+  "items": 251,
+  "skipped": [
+   "Euronews (FR): HTTP 406"
+  ]
+ },
+ "words": 4230,
+ "readMin": 21,
+ "storyCount": 25
+}
