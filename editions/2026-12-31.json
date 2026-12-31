@@ -1,0 +1,406 @@
+{
+ "date": "2026-12-31",
+ "kind": "daily",
+ "heat": 0.85,
+ "oneThing": "Iran declared readiness for war as Washington considers fresh strikes following reports of oil tankers hitting naval mines in the Strait of Hormuz.",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Tensions et frappes américaines à Cuba",
+   "change": "Le pape Léon appelle au dialogue et au respect de la souveraineté cubaine alors que la diplomatie américaine maintient la pression sur La Havane."
+  },
+  {
+   "n": "02",
+   "thread": "Cybersécurité et piratage dans l'IA",
+   "change": "Après le vol du code source de Gemini 4 chez Google à Noël, la firme Anthropic signale à son tour avoir fait l'objet d'une tentative de piratage."
+  },
+  {
+   "n": "03",
+   "thread": "Guerre commerciale et automobile",
+   "change": "Donald Trump a promulgué la loi interdisant l'importation de véhicules chinois aux États-Unis, déclenchant une vive protestation diplomatique de Pékin."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "Reuters",
+   "source": "Reuters",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+   "headline": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+   "headlineEn": "L'Iran se dit prêt à la guerre alors que Donald Trump envisagerait de reprendre les frappes militaires",
+   "contested": "",
+   "why": "Une reprise des frappes américaines contre l'Iran menace de déstabiliser à nouveau les marchés énergétiques mondiaux et la navigation dans le détroit d'Ormuz.",
+   "stat": "7",
+   "statLabel": "petroliers touchés par des mines navales dans le détroit d'Ormuz",
+   "chart": null,
+   "paras": [
+    "Iranian Foreign Minister Abbas Araghchi declared that Tehran is fully prepared for a potential return to open warfare following news reports suggesting United States President Donald Trump is considering a new wave of military strikes against targets across the country. Tensions between Washington and Tehran have escalated sharply after a period of intense confrontation that saw oil markets react nervously to renewed military rhetoric in the Persian Gulf region. The official stance from Iran stresses readiness to counter any aggression while international observers monitor diplomatic channels closely for signs of further military escalation.",
+    "The warning from Iranian diplomats follows reports that Washington is assessing options to resume military action aimed at countering strategic threats and regional militia networks affiliated with Tehran. The geopolitical crisis expanded further after Iranian authorities reported that seven commercial oil tankers caught fire after hitting naval mines within the vital Strait of Hormuz maritime corridor. This dangerous incident highlights the severe risks confronting global commercial shipping routes. Global energy markets responded immediately to these developments, with crude oil prices experiencing a sudden rebound as traders factored in the risk of supply disruptions.",
+    "Diplomatic efforts to de-escalate the confrontation face severe hurdles as military forces in the Middle East region remain on high alert following the recent exchange of warnings. The Israeli security cabinet convened an emergency meeting to discuss the heightened risk of renewed military action between the United States and Iran, emphasizing the regional scope of the crisis. Meanwhile, military analysts point out that any additional strikes could target strategic infrastructure, raising fears of retaliatory actions that could engulf neighbor states and impact international maritime commerce for months to come.",
+    "In addition to direct confrontation risks, maritime security in the Strait of Hormuz has become a major flashpoint for global trade after the recent mine explosions involving commercial vessels. The strategic waterway serves as a critical choke point through which a substantial portion of the world's petroleum supplies passes daily. The presence of naval mines poses an immediate threat to international shipping lines, forcing logistics companies and commercial tanker operators to re-evaluate transit routes and seek higher insurance coverage for vessels operating within the Persian Gulf maritime zone.",
+    "The ongoing geopolitical friction has prompted various international leaders and organizations to urge maximum restraint from all involved parties to prevent a catastrophic regional conflict. European governments and international observers are monitoring energy supply security, as disruptions in the Middle East directly impact global energy prices and economic stability. While Washington deliberates on its strategic objectives, Iranian officials reiterate that national defense capabilities have been mobilized to withstand potential air strikes, maintaining a defiant stance in public communications while regional security conditions remain exceptionally volatile.",
+    "As the situation unfolds, market analysts expect continued volatility across commodity exchanges, particularly in crude oil and financial markets tied to global energy infrastructure. The combination of potential military strikes and active naval hazards in critical shipping lanes creates a highly unpredictable environment for international commerce. Decision-makers in major capitals continue to evaluate security reports and diplomatic options, recognizing that any further military miscalculation could trigger a widespread escalation with severe economic and geopolitical consequences across the international community in the coming year."
+   ]
+  },
+  {
+   "desk": "DW DE",
+   "source": "DW",
+   "lang": "DE",
+   "paywalled": false,
+   "url": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-rdf",
+   "headline": "Lawine in Indien verschüttet Dorf - mindestens 28 Tote",
+   "headlineEn": "Avalanche in India buries village, leaving at least 28 dead",
+   "contested": "Les bilans humains diffèrent : la DW et plusieurs agences font état d'au moins 28 morts et 60 disparus, tandis que Le Monde et NPR citent un ministre indien rapportant au moins 65 victimes.",
+   "why": "Les catastrophes naturelles extrêmes dans l'Himalaya frappent des communautés isolées dont les réseaux de communication sont coupés.",
+   "stat": "28",
+   "statLabel": "morts au moins après le glissement d'une avalanche majeure au Cachemire",
+   "chart": null,
+   "paras": [
+    "Eine verheerende Lawine hat im indischen Teil der Himalaya-Region Kaschmir ein abgelegenes Dorf vollständig unter riesigen Schneemassen begraben und eine schwere Katastrophe ausgelöst. Nach den bisher vorliegenden Berichten lokaler Behörden kamen mindestens achtundzwanzig Menschen ums Leben, während Dutzende weitere Einwohner unter den Schneemassen vermisst werden. Die Rettungsarbeiten gestalten sich aufgrund des anhaltend extremen Winterwetters und der schwierigen geografischen Lage der betroffenen Bergregion als außergewöhnlich kompliziert. Einsatzkräfte versuchen verzweifelt, zu den Verschütteten vorzudringen, doch das schwere Gelände behindert die Bergungsmaßnahmen massiv.",
+    "Seit mehreren Tagen leidet die gesamte Himalaya-Region unter außergewöhnlich heftigen Schnee- und Regenfällen, die bereits in zahlreichen Gebieten zu gefährlichen Erdrutschen und Unfällen führten. Die extremen Wetterbedingungen haben nicht nur erhebliche Sachschäden verursacht, sondern auch die örtliche Infrastruktur weitgehend gelähmt. Wichtige Verkehrsverbindungen in die entlegenen Täler sind durch Schneeverwehungen und umgestürzte Bäume komplett blockiert. Die Katastrophenschutzbehörden warnen vor weiteren Lawinenabgängen, da die Schneedecke in den höheren Lagen extrem instabil bleibt und das anhaltend schlechte Wetter die Gefahr von weiteren Erdrutschen in der Bergregion ständig vergrößert.",
+    "Zusätzlich zu den physischen Hindernissen erschweren massive Unterbrechungen der Kommunikationsnetze die Koordination der Hilfeleistungen und die genaue Erfassung der Opferzahlen. Wegen ausgefallener Telefonleitungen und blockierter Funkverbindungen konnten die ersten Informationen über das Ausmaß der Lawinenkatastrophe erst mit erheblicher Verzögerung an die zuständigen Regierungsstellen übermittelt werden. Die Behörden versuchen nun mit Hochdruck, provisorische Notfallverbindungen einzurichten, um den Informationsfluss zwischen den Rettungsteams vor Ort und den zentralen Krisenstäben aufrechtzuerhalten. Die Ungewissheit über das Schicksal vieler Bewohner hält die Angehörigen in der Region in großer Sorge.",
+    "Internationale Medien und Regierungsstellen berichten unterschiedlich über die exakte Anzahl der Opfer dieser Naturkatastrophe im Himalaya. Während örtliche Behörden und Rettungsdienste vorerst mindestens achtundzwanzig Todesopfer bestätigen, befürchten Ministerien eine deutlich höhere Zahl von bis zu fünfundsechzig Toten. Rettungsmannschaften suchen unermüdlich nach Überlebenden, doch die Überlebenschancen sinken mit jeder verstrichenen Stunde bei den herrschenden eisigen Temperaturen dramatisch. Die Katastrophe unterstreicht die extreme Verwundbarkeit der abgelegenen Bergdörfer gegenüber plötzlichen Wetterumschwüngen und den damit verbundenen Naturgefahren in den unzugänglichen Höhenlagen des Himalayas.",
+    "Die indische Regierung hat zusätzliche Einheiten des Militärs und spezialisierte Suchtrupps in die betroffene Region entsandt, um die zivilen Rettungskräfte bei der aufwendigen Bergung zu unterstützen. Spezialausrüstung und Notfallversorgungsgüter wie Decken, Lebensmittel und medizinische Ausrüstung werden vorbereitet, um die Überlebenden in den isolierten Gebieten zu versorgen. Allerdings erschweren die dichten Wolkenfelder und die schlechte Sicht den Einsatz von Rettungshubschraubern erheblich. Die Einsatzleitung hofft auf eine baldige Besserung des Wetters, damit Rettungsflüge durchgeführt und schwer verletzte Personen schnellstmöglich in umliegende Krankenhäuser transportiert werden können.",
+    "Diese Tragödie reiht sich ein in eine Serie schwerer Unwetterkatastrophen, die die Region in den vergangenen Wochen heimgesucht haben. Experten weisen darauf hin, dass die Häufigkeit und Intensität extremer Wetterereignisse im Himalaya-Gebirge in den letzten Jahren spürbar zugenommen haben. Die örtliche Bevölkerung fordert nun einen besseren Schutz durch erweiterte Frühwarnsysteme und eine gestärkte Infrastruktur, um künftig schneller auf derartige Naturgefahren reagieren zu können. Vorerst konzentrieren sich alle verfügbaren Kräfte darauf, die vermissten Dorfbewohner zu finden und den betroffenen Familien in dieser schweren Stunde die notwendige Unterstützung zu bieten."
+   ]
+  },
+  {
+   "desk": "France 24",
+   "source": "France 24",
+   "lang": "FR",
+   "paywalled": false,
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-guerre-en-ukraine-d%C3%A9but-de-la-tr%C3%AAve-sous-m%C3%A9diation-am%C3%A9ricaine",
+   "headline": "Guerre en Ukraine : début de la trêve sous médiation américaine",
+   "headlineEn": "War in Ukraine: start of ceasefire under US mediation",
+   "contested": "Tandis que France 24 rapporte l'entrée en vigueur d'une trêve de 48 heures négociée sous médiation américaine, la Russie accuse déjà Kiev de violations massives par attaques de drones et d'artillerie d'après Le Monde.",
+   "why": "Les trêves temporaires autour des fêtes permettent des échanges de prisonniers malgré des contestations immédiates sur le terrain.",
+   "stat": "350",
+   "statLabel": "prisonniers de guerre échangés par chaque camp en Biélorussie avant la trêve",
+   "chart": null,
+   "paras": [
+    "Une trêve temporaire de quarante-huit heures négociée sous la médiation des États-Unis est entrée en vigueur entre l'Ukraine et la Russie à l'occasion du Nouvel An. Ce cessez-le-feu survient immédiatement après une journée marquée par des frappes meurtrières intensives menées par les deux belligérants sur plusieurs fronts. Il s'agit du deuxième arrêt des combats conclu pour les fêtes de fin d'année, offrant un répit extrêmement précaire aux populations civiles des zones touchées par les affrontements. Les observateurs internationaux suivent avec une attention soutenue l'évolution de la situation sur le terrain.",
+    "En préalable à cette trêve de deux jours, les forces russes et ukrainiennes ont procédé à un important échange de prisonniers de guerre sur le territoire biélorusse. Chaque camp a libéré trois cent cinquante captifs, concrétisant ainsi un accord humanitaire négocié en parallèle des discussions diplomatiques. Cet échange réussi constitue un signal positif au milieu d'un conflit dévastateur, permettant à des centaines de familles de retrouver leurs proches. Les autorités des deux pays ont confirmé le déroulement sans incident majeur de cette opération logistique complexe supervisée par des intermédiaires internationaux.",
+    "Malgré l'annonce officielle du cessez-le-feu, la viabilité de cette trêve reste très incertaine sur le théâtre des opérations militaires. Des accusations mutuelles de violations n'ont pas tardé à faire surface peu après l'heure fixée pour l'arrêt des hostilités. Moscou a rapidement accusé l'armée ukrainienne d'avoir mené plusieurs centaines d'attaques au moyen de drones et de tirs d'artillerie contre des positions russes. De leur côté, les autorités ukrainiennes restent vigilantes et dénoncent les frappes préalables ayant visé les infrastructures énergétiques de plusieurs régions avant l'entrée en vigueur.",
+    "La diplomatie américaine a joué un rôle déterminant dans l'obtention de cet accord temporaire, s'inscrivant dans une série d'initiatives visant à établir des fenêtres de négociation pendant la période festive. Une troisième trêve est d'ores et déjà envisagée pour la période du Noël orthodoxe au début du mois de janvier. Ces arrêts ponctuels des combats sont perçus par certains diplomates comme des tests majeurs pour évaluer la capacité des deux parties à respecter des engagements écrits dans la perspective de futures négociations de paix plus globales.",
+    "Sur le plan intérieur, les populations ukrainiennes affrontent des conditions hivernales très rigoureuses, aggravées par les récents bombardements russes sur les réseaux électriques et de chauffage urbain. Les coupures de courant massives perturbent le quotidien des habitants dans de nombreuses villes du pays alors qu'ils tentent de célébrer le passage à la nouvelle année. La trêve temporaire doit théoriquement permettre aux équipes techniques d'intervenir en urgence pour réparer une partie des infrastructures stratégiques endommagées par les récentes attaques de missiles et de drones kamikazes.",
+    "À l'échelle internationale, cette initiative américaine suscite des réactions nuancées parmi les alliés occidentaux et les analystes militaires. Si le répit humanitaire et la libération des prisonniers de guerre sont unanimement salués, beaucoup doutent qu'une trêve de si courte durée puisse déboucher sur un apaisement durable des tensions géopolitiques. Alors que l'année 2026 s'achève sur un bilan lourd en pertes humaines et matérielles, la communauté internationale s'interroge sur les perspectives de résolution du conflit et sur la solidité des futurs arrangements diplomatiques."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlJhZ2luNDE5QWFiSzlKcVh3SnRnS0dBRWZxeWU3QjFxLXJybldjeUp2ZUdKWUZTZ0FrT2xYeE5PVGNSUHhyWC1KMDdNRE5xVEZfOHo2RjFLeXJVLV9CYzkySXppRGM2WW1GRW9KeGxfVU4tZmNOZUd0bXpvUVF6UkoxTldtazFVTUgtazlIT2R6b2ZaTGNvQTFqVkL...",
+     "headline": "2026 gab es haufenweise Rücktritte in den Gemeinden",
+     "headlineEn": "In 2026, there were numerous resignations in the communes",
+     "summary": "Das Jahr 2026 war für viele luxemburgische Kommunen von einer außergewöhnlich hohen Zahl politischer Rücktritte geprägt. In zahlreichen Schöffen- und Gemeinderäten traten Mandatsträger vorzeitig von ihren Ämtern zurück, was oft zeitaufwendige Nachwahlen oder Umbesetzungen nach sich zog. Als Hauptgründe für diesen personellen Aderlass gelten der stark gestiegene Arbeitsdruck, komplexe administrative Vorgaben sowie persönliche Neuausrichtungen der Betroffenen. Die Welle der Demissionen stellt viele Gemeinden vor personelle Herausforderungen bei der Bewältigung lokaler Aufgaben. Dies zeigt deutlich, wie anspruchsvoll das kommunalpolitische Ehrenamt in den vergangenen Jahren geworden ist.",
+     "why": "Ces démissions massives révèlent une pression accrue sur les élus locaux et risquent de compliquer la gestion municipale au quotidien.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdWpjTEZFcm01R1JoZkM1bEM2Nm1LMUJUM3dPVEp1SEsxWGNnMTNwcUhDNGJ3RmFOS2k5ZlpsVFdnZ1hWbFJ3Vlp5U2FaZkp5bjE1eVVtbHc0OUZyWmc4MFN0R0VrdHNwWmo5bnV5UXdUeUdaRmhWWVk4dlpNbHFnWjQ5TlR3YXNmc3E2YWhKUGdCY2UzdmQ4Nkh2X2JrenVXVGp0UE9kU055VkN2?oc=5",
+     "headline": "Luxembourg: Les plaintes pour harcèlement au travail sont en forte hausse",
+     "headlineEn": "Luxembourg: Workplace harassment complaints rise sharply",
+     "summary": "Au Luxembourg, le nombre de signalements et de plaintes concernant le harcèlement sur le lieu de travail enregistre une hausse particulièrement marquée. Les autorités compétentes et les syndicats constatent une meilleure sensibilisation des salariés, qui hésitent désormais moins à dénoncer des agissements inacceptables au sein de leurs entreprises. Cette augmentation met en lumière une dégradation sensible du climat professionnel dans plusieurs secteurs économiques clés du Grand-Duché. Face à cette situation préoccupante, les employeurs sont appelés à renforcer d'urgence leurs dispositifs internes de prévention ainsi que la formation de leurs cadres.",
+     "why": "La dénonciation accrue du harcèlement pousse le marché du travail luxembourgeois à adapter ses règles de prévention et de protection des salariés.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSER4dlRfRWRDZjNGazRUV1ZrVzJMSURVRm1YOUJyMkZzaFNwTG5ncmlFcU95NlpmS09taXc3SDJSQmRBUE5nQUttQkwySkZDc0hvdGthNnpOUm5LUjhveW9ISlkxamhnQXdJb3NXQWRzNUQzbTliVlRRQk1nRHhaR2YxNm11X1p3YUMzN1Z4U1NsYjZPU0gzeTQtZDI0cmVISGVMWWVpMnJRQUp4NGhFdEZB?oc=5",
+     "headline": "Diesel und Heizöl werden vor Silvester ein gutes Stück günstiger",
+     "headlineEn": "Diesel and heating oil prices fall sharply before New Year's Eve",
+     "summary": "Verbraucher im Großherzogtum Luxemburg können sich kurz vor dem bevorstehenden Jahreswechsel über eine spürbare Entlastung an den Zapfsäulen und beim Einkauf von Heizöl freuen. Die offiziellen Maximalpreise für Dieselkraftstoff sowie für Heizöl sinken pünktlich vor Silvester ein gutes Stück, wie aus den aktuellen Marktmitteilungen hervorgeht. Dieser deutliche Preisrückgang folgt im Wesentlichen den jüngsten Entwicklungen an den internationalen Rohölmärkten. Für zahlreiche private Haushalte sowie für die vielen täglichen Pendler im Land bedeutet diese Preissenkung eine sehr willkommene Ersparnis bei den laufenden Energiekosten zum Jahresende.",
+     "why": "La baisse des prix des carburants soulage le pouvoir d'achat des ménages et des nombreux frontaliers luxembourgeois avant la nouvelle année.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "headline": "Trump signs legislation to ban Chinese cars from US market",
+     "headlineEn": "Trump signe une loi interdisant les voitures chinoises du marché américain",
+     "summary": "US President Donald Trump has signed major legislation prohibiting Chinese-made vehicles from entering the American automobile market. The far-reaching measure represents one of the most aggressive trade and industrial policy actions enacted by Washington in recent decades. Administration officials cited critical national security risks regarding connected vehicle technology, as well as the need to safeguard domestic automotive manufacturing jobs. In response, China’s foreign ministry expressed firm opposition, accusing the United States of overextending national security concepts to enforce protectionist barriers. The move escalates economic friction between the world's two largest economies.",
+     "why": "Cette mesure protectionniste majeure risque d'aggraver les tensions commerciales globales et d'impacter les chaînes d'approvisionnement automobiles.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3pzcnhVYWh0QWFrMkd1eURKUk9qdFNiSVBCekpCN3FrRURQZWVuZXZadHJYbFpZWllBamNYWTl1eFFCWk5vWWkweDBjMXkwSjJPeGRnZzBYTENleDJkNXFkLURjVGNKTW5BLVZMTUh4cy0xRjRvMlBaLUtkbEFGcEx5eWtRZUlSMDNTdGJkVWpLTDZ0VmhNTkxsY0FlYnJVdm1JNk9JYThIUlFraEpHLVo3bUVfV01SbkpuNVZRNjNzUzNwUDJWQ0l6dDE5anJtRnJ0aA?oc=5",
+     "headline": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed",
+     "headlineEn": "La Turquie s'attend à ce que les États-Unis lèvent les sanctions après le retrait des S-400 russes",
+     "summary": "Turkey announced that it expects the United States to begin lifting defense sanctions and restrictions following the removal of Russian-made S-400 missile systems from its territory. Ankara expressed confidence that this move will clear the path for its return to the advanced F-35 fighter jet program. Relations between the NATO partners were heavily strained after Turkey acquired the Russian equipment, triggering punitive measures from Washington. The strategic resolution of the dispute represents a potential turning point for security cooperation and defense procurement across NATO’s southern vector.",
+     "why": "Le règlement de ce différend armement-défense renforce la cohésion de l'OTAN et débloque les partenariats d'armement bilatéraux.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/31/fin-du-mandat-d-antonio-guterres-a-l-onu-certains-pays-ne-veulent-plus-d-un-secretaire-general-aussi-offensif-sur-la-question-du-climat_6826973_3244.html",
+     "headline": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat »",
+     "headlineEn": "End of Antonio Guterres' UN mandate: \"Some countries no longer want a Secretary-General so aggressive on climate\"",
+     "summary": "Le secrétaire général des Nations unies, António Guterres, achève officiellement son second mandat ce jeudi 31 décembre dans un contexte de vive polarisation internationale. Tout au long de sa décennie à la tête de l'organisation, le dirigeant portugais a fait de l'urgence climatique et de la défense du multilatéralisme ses plus grands combats. Cependant, cet engagement très offensif a suscité des réticences grandissantes chez plusieurs grandes puissances, compliquant le choix de son successeur. L'ONU aborde ainsi l'année 2027 sous une direction intérimaire, illustrant les divisions profondes qui paralysent actuellement le Conseil de sécurité.",
+     "why": "Le départ d'António Guterres laisse l'ONU dans une impasse institutionnelle alors que les défis climatiques et géopolitiques s'accumulent.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
+     "headline": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+     "headlineEn": "Un journaliste d'Al Jazeera tué au Soudan : hommage aux 25 collègues tombés",
+     "summary": "Al Jazeera cameraman Al-Tayeb Hassan was killed in a drone strike targeting a hotel in Gedaref, Sudan, amidst expanding regional violence. His tragic death brings to 25 the total number of Al Jazeera journalists killed in the line of duty since the media network began broadcasting in 1996. Multiple explosions shook the city of Gedaref as clashes continue to imperil civilian lives and press operations throughout the region. Press freedom organizations have vigorously condemned the strike and reiterated calls for urgent international protection for war correspondents reporting from conflict zones.",
+     "why": "Ce décès tragique rappelle les risques extrêmes encourus par les journalistes sur le terrain et la dégradation sécuritaire continue au Soudan.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3BSOWFJVkM2TkhNeTROSy1hYnBQcXFpaEtERko0X3RWMG96VXhxczlPZDNLQ1hTOWwtVVgxcTJYY1p2V0lhNnRHU0hNRVQ3WDd5czdGMXN5RGNrQVRYWklGR1BHWEl3ODVleVo0UVJFRU90X3UyTl_6aGh2UC1Wd3FsMHZ1QXNKeHk5SURDbHp6c3RYQ2g3M3F1TDFNczhNQjJhM244eG5iV1Nyd1lOM3JR?oc=5",
+     "headline": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
+     "headlineEn": "Snap conclut un accord avec des dizaines d'États américains face à la pression sur les réseaux sociaux",
+     "summary": "Snapchat parent company Snap has reached comprehensive settlements with dozens of US states facing legal claims over youth safety and platform design. The agreements reflect growing legislative and parental pushback against major social media networks regarding youth mental health risks. Under the settlement terms, Snap will introduce tighter default privacy controls and expanded parental supervision features for underage users. This resolution comes as regulators worldwide intensify scrutiny of digital platforms, marking a pivotal moment in tech accountability and child protection policies.",
+     "why": "Cet accord aux États-Unis s'inscrit dans un mouvement mondial de durcissement des règles s'appliquant aux réseaux sociaux pour les mineurs.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0VxTnd1cHlqLTRJdWpmLVBqVVJJWUF0cXJxeXhJMlFORWVNaE5Kc0hHaXI3SDBXRlpaa3huNS0zSHh6TW9yTzJFR0FlUnVJMVQ0dzZLWGJGTDZWQy1lamlnUXU1XzlNSzM2bjFzeEZoTHV2RlNKTHVMUGVzbE9IOGtHNXZVUHlYenNYSg?oc=5",
+     "headline": "Bus crash on highway in eastern Turkey kills 23 people and injures 26, state media reports",
+     "headlineEn": "Un accident d'autocar dans l'est de la Turquie fait 23 morts et 26 blessés",
+     "summary": "At least 23 people were killed and 26 others injured when a passenger tour bus skidded off a highway in icy conditions in eastern Turkey. State media reported that the vehicle broke through road barriers and plunged roughly 50 meters down a snowy slope. The bus was carrying travelers heading to Georgia for New Year's celebrations when the fatal accident occurred. Rescue operations were promptly deployed to assist survivors and recover victims from the remote location, while local authorities launched an official investigation into the crash.",
+     "why": "Ce drame routier meurtrier endeuille les départs en vacances du Nouvel An dans la région frontalière du Caucase.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "NYT",
+     "lang": "en",
+     "url": "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html",
+     "headline": "Cuban Officials Say They Are Digging In for a Fight",
+     "headlineEn": "Les dirigeants cubains affirment qu'ils se préparent à résister",
+     "summary": "Cuban government officials have declared they will firmly resist Washington's demands following recent American airstrikes on Havana infrastructure. President Miguel Díaz-Canel and senior leaders rejected calls to cede power or overhaul the island's political framework, promising continued resistance. While residents across the capital report deep uncertainty and anxiety over potential future strikes, human rights groups note an increase in state security crackdowns on local dissidents. The rigid stance on both sides exacerbates a volatile diplomatic crisis with high risks of wider regional escalation.",
+     "why": "Le refus du gouvernement cubain de céder accentue l'impasse politique et fait craindre une crise diplomatique et humanitaire prolongée.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "CFR",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTTZONTlzbUQ1NXdLb0M4OHAzUUxKV2pheFBhakg2X18xRk16MWRHakJUVEJONUtDNHlWenhCQTNEZnBvM25YaF95V1MwS2N3UUdtUGpEZlVMbjBKQ25Fa2x1c2xfTUZEQlh2ZEFsek1QelA2elBZVVcyckRPeklJSWU2YmwwaUE2QU9NYThvSFUwZThRN3hTV1Q1ODc?oc=5",
+     "headline": "How Renewed Civil War in Yemen Is Deepening the Humanitarian Crisis",
+     "headlineEn": "Comment la reprise de la guerre civile au Yémen aggrave la crise humanitaire",
+     "summary": "A new analytical report by the Council on Foreign Relations examines how the resurgence of civil conflict in Yemen is severely exacerbating the country's humanitarian disaster. The renewed fighting between Houthi forces and government coalition troops has fractured fragile local truces and disrupted essential food and medical distribution networks. Fragile tribal alliances, long critical to maintaining local stability, are coming under intense pressure from competing factions seeking strategic dominance. Experts warn that without renewed international mediation and economic assistance, millions of civilians face catastrophic food insecurity. The conflict continues to destabilize vital shipping routes and broader Middle Eastern security.",
+     "why": "L'escalade du conflit au Yémen menace la stabilité régionale et aggrave une crise humanitaire déjà critique pour les populations civiles.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "DW",
+     "lang": "en",
+     "url": "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-world-4025-rdf",
+     "headline": "How has 20 years in the EU changed Bulgaria and Romania?",
+     "headlineEn": "Comment 20 ans au sein de l'UE ont-ils changé la Bulgarie et la Roumanie ?",
+     "summary": "January 1 marks twenty years since Bulgaria and Romania officially joined the European Union in 2007, less than two decades after ending communist rule. Over the past twenty years, both Southeastern European neighbors have experienced significant economic modernization, infrastructural integration, and access to the bloc's single market. However, political instability, persistent corruption challenges, and judicial reforms have continued to shape their journey within the Union. As both nations look back on two decades of membership, European leaders assess how deep integration has reshaped governance, border policies, and economic convergence across the region.",
+     "why": "L'anniversaire des deux décennies d'adhésion illustre les défis et progrès de l'intégration européenne à l'Est.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "en",
+     "url": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-world-4025-rdf",
+     "headline": "Ban on Czech beer? Government looks to restrict alcohol sales",
+     "headlineEn": "Interdire la bière tchèque ? Le gouvernement envisage de restreindre les ventes d'alcool",
+     "summary": "Drinking alcohol forms a deeply ingrained part of daily life and cultural tradition in the Czech Republic, which boasts the world's highest per capita beer consumption. Facing thousands of alcohol-related deaths every year, the Czech government is now considering new legislation to restrict nighttime alcohol sales across the country. The proposal has sparked intense political debates within the governing coalition, where opinions remain sharply divided over public health priorities versus cultural heritage and business freedom. Opponents argue that commercial restrictions will harm local hospitality businesses and fail to curb heavy drinking habits effectively.",
+     "why": "La République tchèque tente de réduire une mortalité liée à l'alcool parmi les plus élevées d'Europe.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTVVwTXRMNGxTV0U5dGVxbHpaN1lRNEcxTkUxWF9yeEdQdUI5MkR3WG9ub1g0S0lwOUZXYjlrUmhLQXJVdkw1d2pwM3VBSWdRa2NWM1ZTMG1lMUdZbGhzVnlRcmk3cE40eElvMDRkemtacTE1UnFZS2FORnVEZmtIN3RKZk5nUXpWNkxtUTNmY0ZEMDBPNXBIWDhvaDI?oc=5",
+     "headline": "Man shoots dead a 9-year-old Roma girl in Hungary, shocking nation",
+     "headlineEn": "Un homme tue par balle une fillette rom de 9 ans en Hongrie, créant l'émoi national",
+     "summary": "A man in Hungary shot and killed a nine-year-old Roma girl in a tragic attack that has caused widespread shock and outrage across the nation. According to statements by Prime Minister Peter Magyar, the suspect had posted racist threats online targeting the minority community prior to the fatal shooting. Law enforcement authorities immediately launched a full murder investigation to determine the exact circumstances and motivation behind the violence. Human rights advocates and local community leaders are calling for urgent state action against online hate speech and racial violence affecting minority groups.",
+     "why": "Ce crime à caractère raciste ravive les tensions ethniques et le débat sur la haine en ligne en Hongrie.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUlhLQUVoWV9fa0RkREZMUjg4OXNVNnVUNjdVMWdfZzJtUVJJX2thRXJ2enZ1dGtUbmUwZEtfX1lNZXFjX0lVWlNNN0tBUDhNaEVQOG5Rd1c3b3EwSGNSUzF1LTViUjBZcWpvNngxekp1Tk1zcGdBREZiazhRZkdlaEM1NW9uWnBqY2psc0RTcDVNbTNhRVprQl96MlpudEZ6akE?oc=5",
+     "headline": "What do Trump's new copper tariffs cover and who supplies the US?",
+     "headlineEn": "Que couvrent les nouveaux tarifs de Trump sur le cuivre et qui approvisionne les États-Unis ?",
+     "summary": "U.S. President Donald Trump has officially enacted a fifteen percent import tariff on refined copper metal scheduled to take effect in January. The move is designed to protect domestic metal producers, but it immediately triggered sharp price increases on global commodities markets. Major foreign suppliers exporting refined copper to the United States include trade partners in South America and Asia, who now face increased commercial barriers. Industry analysts warn that higher raw material costs could ripple through the manufacturing, construction, and green technology sectors, driving up production costs for American companies reliant on imported copper.",
+     "why": "La nouvelle taxe de 15 % sur le cuivre raffiné bouleverse les marchés mondiaux des métaux stratégiques.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "headline": "Trump signs legislation to ban Chinese cars from US market",
+     "headlineEn": "Trump signe une loi pour bannir les voitures chinoises du marché américain",
+     "summary": "U.S. President Donald Trump has signed major federal legislation banning Chinese-made automobiles from entering the United States domestic market. Washington officials framed the decisive policy measure around national security risks and the protection of domestic automotive manufacturing jobs. The government of China reacted swiftly with strong diplomatic protests, accusing the United States of overextending national security concepts to enforce economic protectionism. This landmark prohibition represents one of the most substantial trade interventions in the motor industry in decades, raising fears of retaliatory trade measures and further destabilizing bilateral commercial relations between Washington and Beijing.",
+     "why": "Washington durcit son protectionnisme automobile face à la concurrence industrielle chinoise.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+     "headline": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+     "headlineEn": "Woolworths affirme que la cyberattaque a coûté 647 millions de dollars au géant australien des supermarchés",
+     "summary": "Australian retail giant Woolworths announced that a massive cyberattack suffered earlier this month resulted in an estimated financial loss of six hundred forty-seven million dollars. The severe digital breach forced the company to completely shut down its online shopping platforms and left numerous fresh produce shelves empty across Australia during peak holiday trading. Supermarket operators struggled to restore critical supply chain networks and inventory management systems following the system shutdown. Industry experts highlight this incident as one of the costliest corporate cyber intrusions affecting consumer infrastructure, underscoring rising operational vulnerabilities within major supply networks worldwide.",
+     "why": "Les récentes cyberattaques coûtent cher à la grande distribution et perturbent les approvisionnements de Noël.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5",
+     "headline": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+     "headlineEn": "Un pirate a volé le code de l'IA Gemini 4 lors d'une intrusion à Noël, selon Google",
+     "summary": "Google revealed that an unauthorized cyber intruder successfully compromised company systems over the Christmas holiday to steal proprietary source code for its upcoming Gemini 4 artificial intelligence model. The breach reportedly occurred after an attacker compromised employee credentials, granting access to core internal development repositories. Federal law enforcement agencies and Google's internal security teams have launched an extensive investigation to identify the perpetrator and contain potential leaks. The high-profile incident underscores intensifying security challenges for leading technology firms as competition over advanced AI intellectual property escalates, raising concerns over corporate data exposure.",
+     "why": "Le vol de code source chez un géant de l'IA soulève des inquiétudes majeures sur la cybersécurité du secteur.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3BSOWFJVkM2TkhNeTROSy1hYnBQcXFpaEtERko0X3RWMG96VXhxczlPZDNLQ1hTOWwtVVgxcTJYY1p2V0lhNnRHU0hNRVQ3WDd5czdGMXN5RGNrQVRYWklGR1BHWEl3ODVleVo0UVJFRU90X3UyTl96aGh2UC1Wd3FsMHZ1QXNKeHk5SURDbHp6c3RYQ2g3M3F1TDFNczhNQjJhM244eG5iV1Nyd1lOM3JR?oc=5",
+     "headline": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
+     "headlineEn": "Snap conclut un accord avec des dizaines d'États face à la pression grandissante sur les réseaux sociaux",
+     "summary": "Snap Incorporated has reached a comprehensive legal settlement with dozens of U.S. states following bipartisan lawsuits over youth safety and platform design. State attorneys general alleged that social media platforms implemented addictive features harmful to teenagers' mental health without adequate parental controls. Under the settlement agreement, Snap has agreed to restrict specific platform features for adolescent users and enhance safety mechanisms across its application. This legal resolution comes amidst broader international efforts by parents and lawmakers to regulate youth access to digital platforms, reflecting mounting legislative pressure on social media companies.",
+     "why": "La régulation des plateformes pour protéger les mineurs franchit une nouvelle étape juridique aux États-Unis.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AP News",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0JvaE44UWlwVl8wLTNNVlphbXRMdVVlRDUwak01UmdHX2VFZHdlSDI1OERNNFBDbjRKYW9HRTZiWDhCdnNVdUFqdWF5QzFKazFGNk1uZDRFWG9mQmpYOWRIQy1DM0liUzZpaDVPdmFQc2FsNzliUjZpMV9TSTU0OVF2OXBWdFpXZ055S0V6LVRfcld5VWRZ?oc=5",
+     "headline": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
+     "headlineEn": "Une violente tempête force le report inédit de la Rose Parade en Californie",
+     "summary": "A powerful winter storm bringing torrential rain, damaging winds, and extreme coastal surf has forced an unprecedented postponement of California's famous Rose Parade. Event organizers announced the delay after severe weather conditions threatened public safety and rendered outdoor parade routes hazardous. Meteorologists reported that the atmospheric river storm system continues to unleash widespread flooding and heavy mountain snowfall across the state. Emergency management services remain on high alert as infrastructure and travel networks across Southern California face ongoing disruption, marking one of the most severe New Year weather events in recent history.",
+     "why": "Des événements météo extrêmes perturbent des traditions historiques sur la côte Ouest des États-Unis.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "AFP.com",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vT1V3eUZMY01aNk15QzVrS3ZkT29aTDZibWdFUFhiQTZCZDRwc09pWVJBVjlzUlhZZGZPXzgtMXYxSDVlVTFmaXNwbw?oc=5",
+     "headline": "Real Madrid held at Athletic Bilbao after Tchouameni red card",
+     "headlineEn": "Le Real Madrid tenu en échec à Bilbao après l'expulsion de Tchouaméni",
+     "summary": "Real Madrid was held to a draw by Athletic Bilbao following a hard-fought La Liga match marked by Aurélien Tchouaméni's red card. The French midfielder was sent off in the second half, forcing the visitors to play defensively. Athletic Bilbao capitalized on the numerical advantage to press for victory, but Real Madrid managed to secure a point despite intense late pressure.",
+     "why": "Le manque de discipline freine le Real Madrid dans sa course au titre en Liga.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AFP.com",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1EaTh3WUktOXlwdW9yZ1VHM3RvY0x1QzlSeFZ6ZXRMTW1xcm14VFFWYmNyY3JOeC1UbnJHOFp0N2NfanBkN1J6bFpiVQ?oc=5",
+     "headline": "Tatum roars to 35 points as Celtics outbattle Pistons",
+     "headlineEn": "Tatum rugit avec 35 points et les Celtics dominent les Pistons",
+     "summary": "Jayson Tatum delivered an outstanding performance, scoring 35 points to lead the Boston Celtics to victory over the Detroit Pistons in a thrilling NBA matchup. Tatum dominated the offensive end throughout the game, hitting crucial baskets during the fourth quarter. The Pistons rallied strongly in the closing minutes, but Boston held firm to seal an important win on their home court.",
+     "why": "Jayson Tatum confirme son statut de leader de Boston avec une nouvelle prestation impressionnante en NBA.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 26,
+  "of": 29,
+  "items": 243,
+  "skipped": [
+   "Reuters (FR)",
+   "Euronews (EN): HTTP 406",
+   "Euronews (FR): HTTP 406"
+  ]
+ },
+ "words": 4206,
+ "readMin": 21,
+ "storyCount": 25
+}
