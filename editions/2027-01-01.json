@@ -1,0 +1,405 @@
+{
+ "date": "2027-01-01",
+ "kind": "daily",
+ "heat": 0.75,
+ "oneThing": "Russia and Ukraine completed a US-brokered swap of 700 prisoners as both sides accused each other of breaching a 48-hour New Year ceasefire.",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Trêve du Nouvel An en Ukraine",
+   "change": "L'échange de 700 prisonniers s'est concrétisé sous médiation américaine, mais Kyiv et Moscou se rejettent la responsabilité de milliers de violations du cessez-le-feu."
+  },
+  {
+   "n": "02",
+   "thread": "Crise militaire américano-cubaine",
+   "change": "Raúl Castro est sorti du silence pour affirmer que Cuba surmontera les obstacles, répondant aux propos de Donald Trump qui prédit la fin du régime."
+  },
+  {
+   "n": "03",
+   "thread": "Avalanche dans le Cachemire indien",
+   "change": "Les opérations de secours se poursuivent difficilement dans le village enseveli de GG Sheikh, sur fond de bilans humains divergents selon les sources."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "Europe",
+   "source": "Euronews [FR]",
+   "lang": "FR",
+   "paywalled": false,
+   "url": "https://fr.euronews.com/video/2027/01/01/la-russie-et-lukraine-echangent-700-prisonniers-de-guerre-pour-le-nouvel-an",
+   "headline": "La Russie et l'Ukraine échangent 700 prisonniers de guerre pour le Nouvel An",
+   "headlineEn": "Russia and Ukraine exchange 700 prisoners of war for the New Year",
+   "contested": "Tandis que la Russie et l'Ukraine accusent toutes deux la partie adverse de violer le cessez-le-feu de 48 heures, les bilans précis des attaques et des victimes civiles divergent selon les communiqués officiels.",
+   "why": "Cet échange massif illustre une diplomatie ponctuelle malgré les accusations répétées de violations de la trêve du Nouvel An.",
+   "stat": "700",
+   "statLabel": "prisonniers de guerre échangés entre la Russie et l'Ukraine",
+   "chart": null,
+   "paras": [
+    "La Russie et l'Ukraine ont procédé à un échange historique de sept cents prisonniers de guerre à l'occasion du Nouvel An. Cette opération diplomatique d'envergure a été directement négociée sous les auspices des États-Unis. Les scènes de retrouvailles familiales ont suscité une vive émotion à travers les deux nations frappées par les combats prolongés. Les autorités ukrainiennes et russes ont confirmé la libération simultanée de leurs combattants capturés sur le front. Cet accord constitue l'un des plus importants transferts de détenus militaires enregistrés depuis le début de cet affrontement armé.",
+    "Cependant, la trêve bilatérale de quarante-huit heures décidée pour marquer le passage à la nouvelle année s'avère extrêmement fragile sur le terrain militaire. Dès les premières heures du cessez-le-feu, de multiples frappes et bombardements ont été rapportés le long de la ligne de contact. Les deux parties belligérantes s'accusent mutuellement d'avoir commis des milliers de violations délibérées. Kyiv déplore la mort de plusieurs civils touchés par des tirs de drones d'attaque, tandis que Moscou dénonce également des pilonnages d'artillerie hostiles ciblés contre ses positions défensives d'avant-garde.",
+    "Les commandements militaires régionaux observent une intensification continue des attaques de drones tactiques en dépit de la pause théorique convenue. L'état-major ukrainien répertorie plus de trois mille incursions aériennes ennemies ainsi que des centaines de tirs d'artillerie lourde visant les infrastructures locales. De son côté, l'armée russe signale des tentatives d'infiltration par de petits groupes d'infanterie adverse. Ces hostilités répétées démontrent l'extrême difficulté d'instaurer une trêve durable sans mécanisme de vérification indépendant sur le terrain. La méfiance absolue entre les belligérants ruine rapidement toute tentative d'apaisement temporaire.",
+    "L'impact humanitaire de ces violations demeure dévastateur pour les civils résidant à proximité immédiate des zones de combats intenses. Dans plusieurs localités frontalières, les secours peinent à intervenir en raison de la poursuite des bombardements ciblés. Les autorités locales exhortent les habitants à rester abrités dans les bunkers souterrains pour éviter d'autres pertes tragiques pendant ces célébrations perturbées. Les espoirs suscités par l'annonce du cessez-le-feu se sont rapidement dissous face à la réalité brutale des affrontements quotidiens persistants. La population redoute un regain de violence encore plus marqué dès l'expiration de la trêve.",
+    "Sur la scène internationale, cet échange massif de prisonniers reste perçu comme une avancée diplomatique singulière bien que très circonscrite. Les médiateurs américains tentent d'exploiter ce canal de communication bilatéral pour inciter les parties à envisager d'autres compromis humanitaires ciblés. Néanmoins, les observateurs internationaux demeurent prudents quant aux perspectives d'un règlement pacifique global du conflit. La multiplication des attaques de drones et le maintien d'une rhétorique guerrière véhémente de part et d'autre indiquent qu'aucun changement stratégique majeur n'est actuellement envisagé par les états-majors aux commandes.",
+    "À l'approche du cinquième anniversaire du début des hostilités majeures, les perspectives de paix restent très incertaines et complexes. Chaque compromis ponctuel s'accompagne d'un retour immédiat aux attaques meurtrières sur l'ensemble du front spatial. Les soldats libérés retrouvent leurs proches dans un climat lourd de menaces permanentes et d'incertitude quant à l'avenir. Alors que l'année commence à peine, la poursuite des affrontements confirme que la logique militaire prévaut toujours largement sur la voie des négociations diplomatiques. La guerre continue de façonner douloureusement le quotidien des deux nations impliquées."
+   ]
+  },
+  {
+   "desk": "Énergie",
+   "source": "DW [DE]",
+   "lang": "DE",
+   "paywalled": false,
+   "url": "https://www.dw.com/de/eu-importverbot-für-russisches-flüssigerdgas-in-kraft/a-80330504?maca=de-rss-de-all-1119-rdf",
+   "headline": "EU-Importverbot für russisches Flüssigerdgas in Kraft",
+   "headlineEn": "EU import ban on Russian liquefied natural gas takes effect",
+   "contested": "",
+   "why": "Ce bannissement complet du GNL russe marque une étape majeure dans la stratégie d'indépendance énergétique européenne.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "Seit dem Jahreswechsel gilt in der Europäischen Union ein vollständiges Importverbot für russisches Flüssigerdgas. Mit diesem weitreichenden Schritt reagiert die europäische Gemeinschaft auf den andauernden Angriffskrieg Russlands gegen die Ukraine. Künftig darf kein verflüssigtes Erdgas mehr aus russischen Quellen in die Mitgliedstaaten eingeführt werden. Die Maßnahme soll die Einnahmen Moskaus aus dem Verkauf fossiler Brennstoffe weiter beschneiden und den wirtschaftlichen Druck auf den Kreml erhöhen. Europäische Regierungen haben sich über Monate hinweg auf diesen Ausstieg vorbereitet, um die Energieversorgung der Mitgliedsländer nachhaltig abzusichern.",
+    "Die Umsetzung des Embargos stellt den europäischen Energiemarkt vor eine komplexe Neuausrichtung der bisherigen Versorgungswege. Nach dem Stopp der Pipeline-Lieferungen hatte verflüssigtes Gas aus Russland eine bedeutende Rolle bei der Überbrückung von Engpässen gespielt. Nun müssen die Importeure auf alternative Lieferanten wie die Vereinigten Staaten, Katar oder Norwegen ausweichen. Energieexperten erwarten eine Umverteilung der globalen Tankerrouten, da russische Frachten nun verstärkt nach Asien umgeleitet werden dürften. Diese weltweite Verteilung veränderten Handelsströme könnte jedoch kurzfristig zu erhöhten Preisschwankungen an den internationalen Rohstoffbörsen führen.",
+    "In verschiedenen EU-Staaten wird die Wirksamkeit der Sanktionen aufmerksam verfolgt und intensiv von Fachleuten analysiert. Kritiker weisen darauf hin, dass die Entkopplung von russischem Gas in den vergangenen Jahren mit erheblichen Kosten für Verbraucher und Industrie verbunden war. Gleichzeitig betonen Befürworter, dass der vollständige Verzicht auf russische Energieträger alternativlos sei, um die politische Erpressbarkeit Europas endgültig zu beenden. Die Speicherstände in den Mitgliedsländern befinden sich derzeit auf einem soliden Niveau, was das Risiko akuter Versorgungsengpässe zu Beginn des neuen Jahres spürbar minimiert.",
+    "Parallel dazu planen einige europäische Staaten, ihre Investitionen in erneuerbare Energien und die heimische Wasserstoffwirtschaft weiter zu beschleunigen. Der Ausfall fossiler Brennstoffe aus Russland wird von vielen Entscheidungsträgern als Beschleuniger für die grüne Transformation der europäischen Wirtschaft gesehen. Infrastrukturprojekte zur Regasifizierung von Importgas wurden in mehreren Hafenstädten zügig ausgebaut, um die Flexibilität der Importe zu erhöhen. Diese strategischen Maßnahmen sollen sicherstellen, dass die europäische Industrie auch ohne russisches Gas wettbewerbsfähig bleibt und gleichzeitig die gesteckten Klimaziele der Union konsequent weiterverfolgt werden können.",
+    "Auf dem internationalen Markt reagieren andere Förderländer bereits auf die gestiegene Nachfrage aus dem europäischen Raum. Amerikanische und arabische Produzenten haben ihre Kapazitäten zur Verflüssigung von Erdgas deutlich ausgeweitet, um den europäischen Bedarf abzudecken. Dennoch bleiben logistische Herausforderungen bei der langfristigen vertraglichen Absicherung der Liefermengen bestehen. Die Konkurrenz zwischen europäischen und asiatischen Abnehmern um verfügbare Gasfrachten könnte insbesondere in den kalten Wintermonaten zu einem intensiven Bieterwettbewerb führen. Die europäischen Regierungen beobachten die Preisentwicklung an den Spotmärkten daher sehr genau.",
+    "Das Importverbot markiert einen historischen Wendepunkt in den wirtschaftlichen Beziehungen zwischen der Europäischen Union und Russland. Über Jahrzehnte war die Energiepartnerschaft ein zentraler Pfeiler der europäischen Rohstoffversorgung gewesen. Mit dem endgültigen Bann von russischem Flüssigerdgas demonstriert die Europäische Union ihre Geschlossenheit in der Verhängung wirtschaftlicher Sanktionen. Die kommenden Monate werden zeigen, wie stabil sich das neue europäische Energiesystem unter den veränderten geopolitischen Rahmenbedingungen auf Dauer erweist. Die Mitgliedstaaten setzen weiterhin auf Diversifizierung und strategische Reserven zur Vermeidung künftiger Krisen."
+   ]
+  },
+  {
+   "desk": "International",
+   "source": "BBC [EN]",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "headline": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+   "headlineEn": "Raúl Castro affirme que Cuba surmontera les obstacles tandis que Trump évoque le départ de la famille Castro",
+   "contested": "",
+   "why": "Les frappes américaines sur La Havane et la réponse défiante de la direction cubaine ravivent les tensions géopolitiques dans les Caraïbes.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "Former Cuban leader Raúl Castro has declared that the island nation will overcome all obstacles in his first public address following American military strikes on Havana. Speaking on the anniversary of the 1959 revolution, the senior political figure insisted that the communist government would maintain its historical independence despite severe foreign pressure. His comments came directly after US President Donald Trump publicly suggested that the ruling Castro family would soon be leaving the country. Tensions between Washington and Havana have escalated dramatically following the recent airstrikes targeting Cuban military installations across the island territory.",
+    "President Donald Trump stated that all policy options remain open regarding the future of the Cuban government. The White House has defended the precision airstrikes by asserting that Cuba had allowed foreign adversaries to establish strategic military footholds near the American border. However, Iranian officials promptly issued formal statements denying any military presence or defensive assistance on Cuban soil. Despite the destruction of key infrastructure, streets in Havana appeared relatively calm as local residents went about their daily activities amidst widespread uncertainty about potential follow-up military actions by the United States.",
+    "International reactions to the military operation have grown increasingly critical across multiple continents. Several African governments issued formal statements condemning the US strikes and emphasizing their long-standing historical ties with Havana. Within the Caribbean region, political analysts question whether the air raids will force diplomatic concessions or simply solidify nationalist support around the current administration. Cuban President Miguel Díaz-Canel reiterated his government's resolve not to yield to foreign threats. Civil society groups reported that several opposition figures were temporarily detained by security forces immediately following the air raids.",
+    "Diplomats and international observers are monitoring the situation closely to determine if further military escalation is imminent. President Trump informed reporters that no immediate additional attacks were currently scheduled, though he maintained a stern tone regarding foreign influence in the Western Hemisphere. Meanwhile, economic hardship on the island continues to press hard on everyday citizens who face shortages of basic goods and fuel. The combination of internal economic struggles and external military pressure has created one of the most volatile political environments in Havana in decades.",
+    "The Cuban exile community in Florida has expressed renewed hope that the military intervention might trigger systemic political change. For decades, exile organizations have advocated for stronger measures against the communist regime, and the recent strikes have reinvigorated their political activism. However, experts on Cuban affairs caution that the state security apparatus remains deeply entrenched and resilient against external military actions. Previous attempts to force regime change through economic embargoes or military pressure have historically reinforced the government's anti-imperialist political narrative among its core supporters.",
+    "As the new year begins, the diplomatic impasse between Washington and Havana presents significant challenges for regional stability. World leaders have called for restraint and peaceful dialogue to prevent a broader conflict in the Caribbean basin. The Cuban government shows no signs of capitulating to American demands, setting the stage for prolonged geopolitical confrontation. Whether diplomatic channels can be re-established remains uncertain as both nations maintain firm stance on national security and sovereignty. The coming weeks will be decisive for the future of US-Cuba bilateral relations."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONHNTTHpmNVlUTGJJTDlvTXNPTTZTMVA2M1p3ZVdtam1OUjZxOGgyS2s2aGM3aVpuendpM0hYRUhKb2s3dFNkYjVwTC1IMzgzUjJ4cFJ4cGtodzRCRG5WN1JTX0VpRi1TYVAwOTVXNnBRT1pzc09oUnVjalc0Q0pXdDBGY2RUSkE4NkNXR2NITGFhY2ZyeWcwSHlJbXdKVlFhb1ow?oc=5",
+     "headline": "Luxembourg: Tous les prix des carburants changent pour le Nouvel An",
+     "headlineEn": "Luxembourg: All Fuel Prices Change for New Year",
+     "summary": "À l'occasion du passage à la nouvelle année 2027, l'ensemble des prix des carburants distribués sur le territoire luxembourgeois subit une révision tarifaire complète. Les automobilistes et les acteurs économiques du Grand-Duché constatent de nouveaux montants affichés à la pompe dès ce vendredi 1er janvier. Ces ajustements automatiques reflètent les variations récentes des marchés énergétiques mondiaux ainsi que les réglementations fiscales locales en vigueur. L'évolution tarifaire concerne aussi bien le gazole que les différentes catégories d'essence commercialisées dans l'ensemble des stations-services du pays, incitant les usagers de la route à adapter leurs dépenses de mobilité dès le premier jour de l'année.",
+     "why": "Cette révision générale des prix à la pompe affecte directement le pouvoir d'achat des résidents et des frontalier·ères dès le premier jour de l'année.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOGRCX2VYOHA2N1NEZGdrVU9Xdjg0dmVEakk4aUlLdm1ycWFla280Q05RREhCOVctZlhWTUNEUmsxWjRIT0N1N0VzbnpVNFFUQ01HR1Zmc3NHaXJvQmgwUi1NZF9PSjJOck1NRmd0UkFkaDU0RGpZM1AwSElKcE5aTzFwc2wyYTMtcG1uY3BJUDdyQUZVaWZKQS1vT3JHTG5Zb0RvQzI1ZkY4ODgyOVN6ZEs0ZzI2eDJ1V041clBDVDJvUEk2cU1KYg?oc=5",
+     "headline": "Météo au Luxembourg: Neige au nord et rafales jusqu'à 85 km/h ce 1er janvier",
+     "headlineEn": "Weather in Luxembourg: Snow in the North and Gusts Up to 85 km/h This January 1st",
+     "summary": "Des conditions météorologiques particulièrement hivernales et instables marquent le premier jour de l'année 2027 sur l'ensemble du territoire luxembourgeois. Des chutes de neige sont observées dans les régions du nord du pays, accompagnées de rafales de vent violentes pouvant atteindre jusqu'à 85 km/h. Les autorités nationales et les services de secours appellent l'ensemble des usagers de la route à faire preuve d'une grande prudence face au risque de verglas et aux perturbations de circulation. Les prévisions météorologiques indiquent que cette instabilité climatique devrait se maintenir durant la journée du 1er janvier, nécessitant une vigilance accrue dans les déplacements.",
+     "why": "Les conditions hivernales dures et le vent fort perturbent les déplacements du Nouvel An et les transports dans le pays.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "RTL.lu",
+     "lang": "fr",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX3AxakZLaWp2V3Y0aC1FVk15NXluN3phQ3JJT3JRWEZTZzJQWU9BXzBLN0JHNmMwQy1VMVoyVVpXY2xJeEVHQ3JtdzVISkZZN0x1Rjc0RU5mZkxBdFQ4d05pVmFXMlpMS1p1WVVnajlzY1pFS1hwWmZURHlOVEJJbEZsVG5XUkNuZHkydkU4NDJsVm13dGh5Rzk3bVFhaFl6V0xhY21VMDhuZw?oc=5",
+     "headline": "Le premier bébé de la nouvelle année à Ettelbruck (01.01.2027)",
+     "headlineEn": "First New Year Baby Born in Ettelbruck (01.01.2027)",
+     "summary": "Le tout premier nouveau-né de l'année 2027 au Luxembourg a été accueilli au sein du centre hospitalier de la ville d'Ettelbruck aux premières heures de ce vendredi 1er janvier. Cet événement festif et hautement symbolique apporte une note d'espoir et de réjouissance pour les équipes médicales de garde et la communauté locale. L'établissement de santé a confirmé que l'enfant et sa mère se trouvent en parfaite santé à la suite de l'accouchement. Comme le veut la tradition au Grand-Duché, cette première naissance de la nouvelle année suscite une attention chaleureuse et bienveillante dans l'actualité nationale.",
+     "why": "Il s'agit du traditionnel premier événement démographique et médical marquant le début de l'année au Grand-Duché.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Monde / géopolitique",
+   "stories": [
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-royaume-uni-une-loi-pionni%C3%A8re-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+     "headline": "Royaume-Uni : une loi pionnière pour une génération sans tabac",
+     "headlineEn": "United Kingdom: A Pioneering Law for a Tobacco-Free Generation",
+     "summary": "Une législation d'une portée inédite entre officiellement en vigueur ce vendredi 1er janvier au Royaume-Uni afin d'éradiquer progressivement l'usage du tabac. Cette nouvelle loi interdit définitivement la vente de cigarettes et de produits du tabac à toute personne née à partir de l'année 2009. Même lorsqu'ils atteindront l'âge adulte, ces jeunes citoyens ne pourront jamais acheter légalement du tabac sur le territoire britannique. En devenant le premier pays d'Europe à adopter une interdiction générationnelle stricte, le gouvernement ambitionne de créer une génération totalement sans tabac et de soulager durablement le système de santé publique.",
+     "why": "C'est une première européenne en matière de santé publique qui pourrait inspirer d'autres pays membres de l'UE.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Euronews",
+     "lang": "fr",
+     "url": "https://fr.euronews.com/video/2027/01/01/crans-montana-commemore-les-41-victimes-de-lincendie-du-bar-le-constellation",
+     "headline": "Crans-Montana commémore les 41 victimes de l'incendie du bar Le Constellation",
+     "headlineEn": "Crans-Montana Commemorates 41 Victims of Le Constellation Bar Fire",
+     "summary": "Les familles des victimes et les survivants de la tragédie se sont rassemblés en Suisse pour commémorer le premier anniversaire du dramatique incendie du bar Le Constellation à Crans-Montana. Cette catastrophe survenue lors du Nouvel An précédent avait causé la mort de 41 personnes et fait plus de cent blessés. Une cérémonie particulièrement émouvante a été organisée au bord du lac, marquée par une veillée aux chandelles en hommage aux disparus. Alors que l'enquête judiciaire se poursuit pour déterminer les responsabilités exactes, les proches continuent d'exiger toute la lumière sur ce drame qui a profondément marqué le pays.",
+     "why": "Le drame a conduit à un renforcement des normes de sécurité incendie dans les lieux publics à travers l'Europe.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/griechenland-social-media-verbot-für-kinder-startet/a-80330519?maca=de-rss-de-all-1119-rdf",
+     "headline": "Griechenland: Social-Media-Verbot für Kinder startet",
+     "headlineEn": "Greece: Social Media Ban for Children Launches",
+     "summary": "In Griechenland treten zum Jahresbeginn 2027 strenge gesetzliche Bestimmungen zur Regulierung von Online-Plattformen für Kinder und Jugendliche in Kraft. Anbieter wie TikTok, Instagram und Facebook sind ab sofort verpflichtet, wirksame Mechanismen zur Altersverifikation aller Nutzerinnen und Nutzer zu implementieren. Bei Verstößen gegen diese neuen Vorgaben drohen den internationalen Technologiekonzernen erhebliche finanzielle Sanktionen durch die griechischen Aufsichtsbehörden. Diese Maßnahme reiht sich in eine breitere europäische Initiative ein, da auch weitere Mitgliedstaaten der Europäischen Union ihre Regeln zum Schutz Minderjähriger im digitalen Raum in den kommenden Monaten deutlich verschärfen wollen.",
+     "why": "Cette mesure grecque reflète le durcissement européen de la réglementation de la protection des mineurs sur les réseaux sociaux.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "International — hors Europe",
+   "stories": [
+    {
+     "source": "Al Jazeera",
+     "lang": "en",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+     "headline": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+     "headlineEn": "Des attaques du Nouvel An tuent sept proches d'un reporter d'Al Jazeera à Gaza",
+     "summary": "As the year 2027 began, heavy Israeli military strikes across the Gaza Strip resulted in widespread casualties, including the deaths of seven family members of Al Jazeera journalist Ibrahim al-Khalili. Local medical teams and emergency responders reported that several residential buildings were targeted during the night. The Israeli military maintained that its actions were directed against militant infrastructure and combatants active in the area. The continuous bombardment has further aggravated the severe humanitarian crisis, provoking widespread international concern over civilian safety, access to urgent emergency medical care, and the protection of media workers operating under extreme combat conditions.",
+     "why": "Les nouvelles frappes israéliennes du Nouvel An démontrent l'absence de répit sécuritaire et la détérioration continue de la crise humanitaire à Gaza.",
+     "paywalled": false,
+     "contested": "Les bilans humains de ces frappes israéliennes du Nouvel An varient selon les sources : Al Jazeera rapporte au moins 17 morts, Le Monde et France 24 font état de 15 victimes, la BBC en recense 13 et Reuters 12.",
+     "chart": null
+    },
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+     "headline": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+     "headlineEn": "L'avalanche au Cachemire est restée inconnue du monde extérieur pendant plusieurs jours, selon les habitants",
+     "summary": "Residents of a remote Himalayan village in Indian-administered Kashmir reported that news of a devastating avalanche took four days to reach emergency authorities due to completely severed communications and blocked mountain roads. Local villagers were forced to dig through deep snow using primitive hand tools to search for missing neighbors before official rescue teams arrived on site. Severe winter weather and continuous heavy snowstorms have hampered search efforts across the affected valley. The catastrophic snowslide buried numerous homes in the settlement of GG Sheikh, leaving dozens of casualties and widespread destruction in its wake.",
+     "why": "L'isolement extrême des vallées du Cachemire met en lumière la vulnérabilité des infrastructures de secours dans ces zones de haute montagne.",
+     "paywalled": false,
+     "contested": "Le bilan humain fait l'objet de rapports très divergents : PBS évoque au moins 65 morts, France 24 avance au moins 60 victimes, la Süddeutsche Zeitung indique 31 corps récupérés et Deutsche Welle fait état d'au moins 28 morts.",
+     "chart": null
+    },
+    {
+     "source": "Euronews",
+     "lang": "en",
+     "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+     "headline": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
+     "headlineEn": "Des explosions mystérieuses secouent l'Iran la nuit du Nouvel An alors que Trump accuse Téhéran de « mal se comporter »",
+     "summary": "Unexplained explosions shook multiple locations in Iran on New Year's night, sparking renewed anxiety across the Middle East despite official denials of fresh military action. US President Donald Trump stated that no immediate military strikes were planned against Iranian targets, while simultaneously accusing the government in Tehran of continuing to behave aggressively. Both Iranian defense officials and American military authorities denied involvement in any new strikes following the late-night blasts. Nevertheless, intelligence reports suggest Washington continues to evaluate strategic options as regional diplomatic channels remain under severe strain following months of open conflict.",
+     "why": "La recrudescence d'explosions non identifiées en Iran accroît les risques d'escalade directe entre Washington et Téhéran.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-ha%C3%AFti-plus-de-300-militaires-ivoiriens-arriv%C3%A9s-pour-lutter-contre-les-gangs",
+     "headline": "Haïti : plus de 300 militaires ivoiriens arrivés pour lutter contre les gangs",
+     "headlineEn": "Haiti: More Than 300 Ivorian Soldiers Arrive to Fight Gangs",
+     "summary": "Un premier contingent comprenant plus de 300 militaires ivoiriens a débarqué jeudi en Haïti pour intégrer la Force internationale de répression des gangs soutenue par les Nations unies. Cette intervention militaire vise à prêter main-forte aux forces de sécurité locales débordées par la violence incontrôlée des groupes armés à Port-au-Prince. Les bandes criminelles contrôlent actuellement de larges pans de la capitale et paralysent les activités économiques ainsi que le fonctionnement des institutions. L'arrivée de ces troupes africaines aguerries constitue une étape clé dans les efforts multinationaux pour rétablir la stabilité et la sécurité sur l'île.",
+     "why": "Ce renfort militaire africain vise à juguler l'insécurité systémique et à reprendre le contrôle des zones tenues par les gangs en Haïti.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Foreign Affairs",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfemZickNwZ2Z0YjdQYXhGZUpzNGdmT3FqMEJQWHNjdUREU1hQdzNKTE8tcDJrN1dRRlZJSmFDOVZ3NXgwVVJQWWl5dFgzTFQ3Zm5ycGVxdGVadw?oc=5",
+     "headline": "In Brazil, America Faces a New Lula | Brian Winter",
+     "headlineEn": "Au Brésil, l'Amérique fait face à un nouveau Lula",
+     "summary": "An analytical assessment by Brian Winter examines the strategic evolution of Brazilian foreign policy under President Luiz Inácio Lula da Silva and its implications for Washington. The analysis emphasizes that Brazil is pursuing an increasingly autonomous, non-aligned international agenda that challenges traditional American influence across Latin America. Brasilia's active engagement with both Western partners and major emerging economies creates complex diplomatic friction for US policymakers seeking regional consensus. The essay argues that Washington must carefully recalibrate its diplomatic strategy to constructive engagement, recognizing Brazil's determination to project independent leadership on global economic and geopolitical governance issues.",
+     "why": "Cette analyse éclaire le repositionnement stratégique du Brésil sur la scène internationale et les tensions diplomatiques avec Washington.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/litauens-eu-ratsvorsitz-europa-vor-schwierigen-aufgaben/a-80329876?maca=de-rss-de-all-1119-rdf",
+     "headline": "Litauens EU-Ratsvorsitz: Europa vor schwierigen Aufgaben",
+     "headlineEn": "Lithuania's EU Council Presidency: Europe faces difficult challenges",
+     "summary": "Litauen hat zum Jahresbeginn die zweijährliche Ratspräsidentschaft der Europäischen Union übernommen und steht vor einer Reihe komplexer Herausforderungen. Im Zentrum der Prioritäten der litauischen Regierung steht die Stärkung der europäischen Verteidigungsfähigkeit und der Sicherheitspolitik angesichts des andauernden Krieges in der Ukraine. Gleichzeitig muss sich die Führung in Vilnius mit internen Debatten auseinandersetzen, darunter der Streit um das geplante Aus für Verbrennungsmotoren sowie veränderte geopolitische Rahmenbedingungen. Die kommenden sechs Monate gelten als entscheidende Phase, um die militärische Zusammenarbeit in der EU zu vertiefen und die politische Handlungsfähigkeit des Staatenbündnisses zu sichern.",
+     "why": "La présidence lituanienne du Conseil de l'UE place la défense européenne et la sécurité au cœur des priorités communautaires pour le début de l'année 2027.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
+     "headline": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+     "headlineEn": "Le Royaume-Uni devient le premier pays d'Europe à appliquer une interdiction générationnelle de la vente de tabac",
+     "summary": "Britain has officially implemented landmark health legislation that introduces a progressive, lifetime ban on tobacco sales for younger generations across the country. Under the new law, anyone born on or after January 1, 2009, will never be legally permitted to purchase cigarettes or tobacco products, even after reaching adulthood. Public health officials hope the phased policy will effectively create the nation's first tobacco-free generation while reducing long-term strain on healthcare infrastructure. The initiative marks Britain as the first European nation to establish such a strict generational prohibition, setting a potential precedent for future public health regulations across the continent.",
+     "why": "Cette interdiction inédite en Europe vise à éliminer progressivement le tabagisme en empêchant définitivement les jeunes générations d'acheter légalement des cigarettes.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/griechenland-social-media-verbot-für-kinder-startet/a-80330519?maca=de-rss-de-all-1119-rdf",
+     "headline": "Griechenland: Social-Media-Verbot für Kinder startet",
+     "headlineEn": "Greece: Social media ban for children begins",
+     "summary": "In Griechenland ist zum Jahreswechsel ein Gesetz in Kraft getreten, das Kindern und Jugendlichen den Zugang zu Online-Plattformen wie TikTok, Instagram und Facebook erschwert. Die Betreiber der sozialen Netzwerke sind nun gesetzlich verpflichtet, das Alter aller Nutzer durch wirksame Kontrollverfahren zu überprüfen und Minderjährige ohne elterliche Zustimmung auszuschließen. Bei Verstößen gegen die strengen Auflagen drohen den Technologiekonzernen erhebliche Geldstrafen durch die griechischen Regulierungsbehörden. Diese Initiative reiht sich in Bestrebungen mehrerer europäischer Staaten ein, den Jugendschutz im digitalen Raum deutlich zu verschärfen und exzessiver Nutzung sozialer Medien entgegenzuwirken.",
+     "why": "La Grèce impose de nouvelles restrictions strictes sur l'accès des mineurs aux réseaux sociaux, accentuant la tendance européenne vers un contrôle accru des géants du Web.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGVfSzZVNzl6RV9iT0FGVnJpUDkxaWszUmNEY1gwbkEyMGl6MlhsZ1liVmg5VW5NQlFfUTYzY0VlcGU2Ym1SOG9kT21SUlNsNmQ1M2tELThadDdWcGxER1JudXphY0sxRnEtdU5DTm5YcGZjTXk1VV9pJnJ5eVR2OXB4dXRQcDhBamlSRHdxdXprelN5SmZQNml3NW9iRWJZaHYxZm9PSU1yT2NESFdneDRibWlpUEZFNUE?oc=5",
+     "headline": "BYD posts weakest sales growth in six years as competition intensifies",
+     "headlineEn": "BYD enregistre sa plus faible croissance des ventes en six ans en raison de la concurrence accrue",
+     "summary": "Chinese electric vehicle manufacturer BYD reported its slowest annual sales expansion in six years, reflecting heightened domestic market saturation and aggressive price competition. Although overseas deliveries saw significant momentum during the past year, overall domestic volume growth decelerated as local rivals slashed prices to capture market share. Industry analysts point out that discounting strategies across China's automotive sector have squeezed profit margins for major producers. The slowdown highlights the growing challenges facing major EV manufacturers as regulatory shifts, international trade tensions, and tightening consumer spending impact global automotive demand.",
+     "why": "Le ralentissement des ventes du géant BYD illustre la saturation progressive du marché chinois des véhicules électriques et la guerre des prix intense entre constructeurs.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "BBC",
+     "lang": "en",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "headlineEn": "Trump augmente les tarifs douaniers américains sur les automobiles canadiennes dans une escalade de la guerre commerciale",
+     "summary": "US President Donald Trump has announced a sharp increase in import tariffs on Canadian vehicles and automotive components, raising duties to 35 percent. The unilateral measure marks a significant escalation in North American trade tensions and poses direct risks to highly integrated supply chains. Trade experts warn that higher import levies could inflate manufacturing expenses for automakers on both sides of the border while disrupting vehicle production schedules. The Canadian government expressed strong disapproval of the tariff increase, indicating that retaliatory trade steps and economic countermeasures are currently under consideration.",
+     "why": "L'augmentation des droits de douane américains à 35 % frappe de plein fouet l'industrie automobile canadienne et menace l'intégration des chaînes d'approvisionnement nord-américaines.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Financial Times",
+     "lang": "en",
+     "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1",
+     "headline": "Chinese court declares Evergrande onshore unit bankrupt",
+     "headlineEn": "Un tribunal chinois déclare en faillite la principale filiale continentale d'Evergrande",
+     "summary": "A Chinese tribunal has officially declared the primary onshore operating subsidiary of China Evergrande Group bankrupt, marking a critical legal juncture for the embattled property developer. Evergrande, which defaulted on its international debt obligations in 2021, long served as a key driver of domestic economic activity through massive real estate developments. The court ruling initiates formal restructuring procedures and asset liquidation under domestic insolvency laws. Financial analysts expect the bankruptcy proceeding to send ripples through China's broader real estate market, where developers continue to grapple with sluggish property sales and tight liquidity.",
+     "why": "La déclaration de faillite de la principale unité continentale d'Evergrande constitue une étape majeure dans le démantèlement du géant de l'immobilier chinois.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "Reuters",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
+     "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+     "headlineEn": "La loi new-yorkaise sur la sécurité de l'IA entre en vigueur, exigeant le signalement des incidents sous 72 heures",
+     "summary": "A groundbreaking artificial intelligence safety regulation has taken effect in New York State, imposing strict compliance requirements on software developers and AI firms. Under the new statute, technology companies operating within the jurisdiction must report any critical safety incidents or severe system malfunctions to regulatory authorities within 72 hours. The legislation represents one of the most stringent state-level efforts in the United States to oversee advanced machine learning models and mitigate systemic risks. Lawmakers anticipate that the reporting mandates will increase corporate transparency, protect consumer privacy, and set a legal benchmark for future federal AI governance frameworks.",
+     "why": "Cette réglementation pionnière impose des délais stricts de déclaration des incidents majeurs d'IA, renforçant l'encadrement juridique des technologies émergentes aux États-Unis.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "en",
+     "url": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-world-4025-rdf",
+     "headline": "India's space start-ups struggle to lift off commercially",
+     "headlineEn": "Les start-ups spatiales indiennes peinent à s'imposer sur le plan commercial",
+     "summary": "Despite rapid growth in private venture capital and government policy deregulation, India's emerging space technology sector continues to face obstacles in securing commercial market share globally. Numerous domestic aerospace start-ups have developed innovative launch capabilities and satellite infrastructure, yet commercial revenue models remain constrained by intense international competition. Industry experts point to high operational costs, regulatory hurdles, and limited access to testing infrastructure as key bottlenecks hindering commercial scaling. While national initiatives aim to expand private participation, domestic space entrepreneurs are seeking stronger institutional support to transform technological progress into long-term commercial sustainability.",
+     "why": "Malgré l'ouverture du secteur spatial indien au privé, les jeunes entreprises du secteur peinent à rivaliser sur le marché commercial mondial face à une concurrence accrue.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "France 24",
+     "lang": "fr",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-la-temp%C3%AAte-%C3%A9ric-balaye-la-france-les-transports-fortement-affect%C3%A9s",
+     "headline": "La tempête Éric balaye la France, les transports fortement affectés",
+     "headlineEn": "Storm Eric sweeps across France, transport severely affected",
+     "summary": "La tempête hivernale Éric traverse une grande partie de la France, provoquant d'importantes perturbations météorologiques et matérielles à travers le pays. Accompagné de rafales de vent atteignant 130 km/h sur la façade ouest et de fortes précipitations, l'événement climatique a contraint Météo-France à placer 68 départements en vigilance orange. Les réseaux de transport ferroviaire et routier enregistrent de nombreux retards et annulations, tandis que le gestionnaire du réseau électrique Enedis recense 52 000 foyers privés d'électricité. Les autorités régionales appellent les citoyens à la prudence face aux risques d'intempéries, de chute d'arbres et de coupures prolongées.",
+     "why": "Le passage de la tempête Éric illustre la vulnérabilité des infrastructures de transport et d'électricité face aux phénomènes météorologiques extrêmes en France.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "AFP",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ieDQyeHBPdFZMMmoyaUZURnBhaXpZYm1mVUtKenk2Vy1aX3VvUjhvRDdjR3JyaU9FLUlDeEMwS1JyT1l6TDVseUpwVQ?oc=5",
+     "headline": "Woltemade on target but Juventus lose to Monza in Serie A",
+     "headlineEn": "Woltemade marque mais la Juventus s'incline contre Monza en Serie A",
+     "summary": "German striker Nick Woltemade scored for Juventus, but his effort was not enough as the Turin giants suffered a surprising Serie A defeat against Monza. Despite dominating possession during long spells of the match, Juventus struggled to contain Monza's counter-attacks. The unexpected loss halts Juventus's momentum in the Italian league standings, while Monza secured three vital points in their domestic campaign.",
+     "why": "La défaite inattendue de la Juventus contre Monza constitue un revers embarrassant pour les Turinois dans la course au sommet de la Serie A.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AFP",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mYWpsZ0VPNXZmT0xrRHRBa211ZzYwaVcxVjRtQVhzbDg4M1gyNHJKeENJT21XYlA4QkhRc2N6aGFiaWxNdmppa1hFQQ?oc=5",
+     "headline": "Wembanyama rallies Spurs past Clippers after NBA Cup heartbreak",
+     "headlineEn": "Wembanyama relance les Spurs face aux Clippers après l'échec en NBA Cup",
+     "summary": "French prodigy Victor Wembanyama delivered a dominant performance to lead the San Antonio Spurs to a victory over the Los Angeles Clippers. Following a disappointing elimination from the NBA Cup, Wembanyama showcased his defensive dominance and offensive versatility. His decisive late-game points secured the win, helping the Spurs bounce back immediately and regain confidence in their regular season campaign.",
+     "why": "Victor Wembanyama confirme son rôle de leader clé pour les Spurs en réagissant rapidement après la déception en NBA Cup.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 27,
+  "of": 29,
+  "items": 242,
+  "skipped": [
+   "AP (EN): HTTP 429",
+   "Wort (DE): HTTP 429"
+  ]
+ },
+ "words": 4336,
+ "readMin": 22,
+ "storyCount": 25
+}
