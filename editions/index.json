@@ -1,5 +1,12 @@
 [
  {
+  "date": "2027-01-02",
+  "kind": "daily",
+  "heat": 0.9,
+  "readMin": 16,
+  "storyCount": 17
+ },
+ {
   "date": "2027-01-01",
   "kind": "daily",
   "heat": 0.75,

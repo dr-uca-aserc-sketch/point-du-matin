@@ -1,0 +1,300 @@
+{
+ "date": "2027-01-02",
+ "kind": "daily",
+ "heat": 0.9,
+ "oneThing": "The United States and Israel launched joint airstrikes against Iran, triggering retaliatory attacks across the Gulf and severe travel disruptions.",
+ "followUps": [
+  {
+   "n": "01",
+   "thread": "Conflit au Moyen-Orient",
+   "change": "Les États-Unis et Israël ont lancé une vaste offensive militaire contre l'Iran, provoquant des tirs de riposte de Téhéran et la perturbation du trafic aérien dans le Golfe."
+  },
+  {
+   "n": "02",
+   "thread": "Tensions diplomatiques américano-cubaines",
+   "change": "Washington a bombardé des installations de drones à La Havane, Cuba affirmant qu'il s'agissait de matériel défensif tandis que les États-Unis menacent de poursuivre leurs frappes."
+  },
+  {
+   "n": "03",
+   "thread": "Guerre commerciale en Amérique du Nord",
+   "change": "Donald Trump a augmenté de 25 % à 35 % les tarifs douaniers frappant les automobiles canadiennes, déclenchant de vives protestations d'Ottawa."
+  }
+ ],
+ "mustReads": [
+  {
+   "desk": "International",
+   "source": "Le Monde",
+   "lang": "FR",
+   "paywalled": true,
+   "url": "https://www.lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html",
+   "headline": "Les Etats-Unis et Israël lancent une nouvelle série de bombardements contre l’Iran",
+   "headlineEn": "US and Israel launch a new series of bombardments against Iran",
+   "contested": "",
+   "why": "L'escalade des frappes américano-israéliennes et les répercussions sur les infrastructures énergétiques et le trafic aérien dans le Golfe menacent la stabilité économique mondiale.",
+   "stat": "35%",
+   "statLabel": "Nouveau taux de droits de douane américain sur les véhicules canadiens",
+   "chart": null,
+   "paras": [
+    "Les États-Unis et Israël ont relancé une vaste offensive militaire conjointe contre l'Iran, marquant une escalade majeure au Moyen-Orient. Ces opérations aériennes et de missiles de grande ampleur ont visé plusieurs sites stratégiques iraniens, notamment les installations nucléaires de Fordow et de Natanz, ainsi que des centres de commandement des Gardiens de la révolution. Donald Trump a affirmé que ces bombardements d'une intensité inédite visaient à éradiquer la menace iranienne. Cette attaque surprise interrompt plusieurs mois d'accalmie relative et replonge toute la région dans une phase d'extrême instabilité géopolitique globale.",
+    "En réponse immédiate à cette offensive américano-israélienne, Téhéran a déclenché des tirs de riposte massifs à l'aide de missiles balistiques et de drones suicide. Les attaques iraniennes ont visé des cibles en Israël ainsi que des infrastructures militaires et diplomatiques américaines dans le Golfe. L'ambassade des États-Unis à Riyad en Arabie saoudite a été touchée par un tir provoquant un incendie sans faire de victimes directes. De plus, des débris d'interception de la défense anti-aérienne à Dubaï ont causé la mort d'une personne et blessé douze autres civils.",
+    "La réouverture des hostilités militaires a immédiatement paralysé les transports et la navigation commerciale dans tout le Moyen-Orient. L'armée américaine a suspendu son soutien à la traversée du détroit d'Hormuz pour les navires marchands, provoquant une panique sur les marchés de l'énergie. L'entreprise QatarEnergy a interrompu ses opérations portuaires face aux menaces explicites de Téhéran de cibler les terminaux pétroliers de la région. Par ailleurs, les compagnies aériennes internationales ont annulé des dizaines de vols à destination du Golfe, bloquant des milliers de voyageurs en pleines vacances.",
+    "Sur le plan diplomatique, la communauté internationale a rapidement expressed ses plus vives inquiétudes face au risque d'une conflagration régionale incontrôlable. Le Premier ministre indien Narendra Modi a appelé à la retenue immédiate des belligérants en soulignant les menaces pesant sur la sécurité énergétique mondiale. De nombreux gouvernements européens ont convoqué des cellules de crise urgentes pour évaluer la situation et sécuriser la présence de leurs ressortissants expatriés. Au Liban, le président Joseph Aoun a publiquement mis en garde contre toute tentativa d'entraîner son pays dans ce nouveau conflit armé.",
+    "Cette frappe massive intervient à un moment politique critique à Washington, à peine deux jours avant l'insélection de la nouvelle majorité démocrate au Congrès américain. Les élus démocrates ont vivement dénoncé une décision unilatérale de Donald Trump prise sans autorisation préalable du pouvoir législatif et ont promis de tenter de bloquer les financements militaires. L'utilisation de la bombe conventionnelle la plus puissante de l'arsenal américain, la GBU-43 dite mère de toutes les bombes, sur une île iranienne illustre la volonté de la Maison Blanche de frapper les esprits.",
+    "Les perspectives d'un apaisement rapide semblent désormais très sombres au vu de la détermination affichée par les deux parties en présence. L'Agence internationale de l'énergie atomique a confirmé la réalité des dégâts subis par les infrastructures nucléaires sous-terraines de Fordow sans pouvoir immédiatement en mesurer la portée exacte. Alors que l'Iran promet une riposte militaire sans précédent et la prolongation des attaques contre les alliés régionaux des États-Unis, le monde redoute un choc pétrolier mondial combiné à une paralysie prolongée des flux commerciaux."
+   ]
+  },
+  {
+   "desk": "Économie & Commerce",
+   "source": "AP News",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5",
+   "headline": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+   "headlineEn": "Trump porte les droits de douane sur les automobiles canadiennes de 25 % à 35 % dans une nouvelle mesure protectionniste",
+   "contested": "",
+   "why": "L'augmentation unilatérale des droits de douane américains sur l'industrie automobile canadienne menace d'ébranler l'accord de libre-échange nord-américain et d'alourdir les coûts industriels.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "President Donald Trump has decided to significantly escalate the trade conflict with Canada by increasing tariffs on imported vehicles and automotive parts from twenty-five percent to thirty-five percent. This aggressive protectionist measure marks another dramatic turn in North American economic relations after months of heightened commercial tension. The decision affects one of the most integrated supply chains in the global economy, as Canadian auto manufacturing facilities maintain daily cross-border exchanges with assembly plants in the United States. Industry leaders warn of immediate disruption across the sector.",
+    "Canadian Prime Minister Mark Carney sharply criticized the decision from the White House, arguing that the steep tariff increase represents a direct violation of existing continental trade agreements. Government officials in Ottawa emphasized that Canadian workers and companies have consistently fulfilled their legal commitments under established bilateral frameworks. Carney indicated that his administration is evaluating appropriate counter-responses to safeguard national industrial interests while remaining open to constructive dialogue. However, public sentiment across Canada is increasingly supportive of taking a firm stance against executive pressure coming from Washington.",
+    "Economic analysts warn that higher duties on imported vehicles will inevitably drive up production costs for North American automakers and raise final prices for retail consumers. Modern vehicle manufacturing relies heavily on components crossing the U.S.-Canada border multiple times during assembly, making partial supply chains particularly vulnerable to sudden tariff shifts. Financial markets responded with caution to the announcement, as investors expressed concern over potential retaliatory measures from Ottawa. Major automotive corporations are now reviewing their supply logistics to mitigate financial exposure to the new trade barriers.",
+    "The latest protectionist decree follows a series of trade disputes initiated by the White House over critical minerals, agricultural exports, and cross-border energy projects. By targeting the vital automotive sector, the administration seeks to force broad concessions from trade partners before new congressional leadership convenes in Washington. Critics of the policy point out that unilateral trade penalties risk undermining long-term industrial collaboration while offering limited structural protection to domestic manufacturers. Moreover, key trade associations have voiced concern that persistent regulatory uncertainty harms corporate investment planning.",
+    "Business groups in both the United States and Canada have expressed deep alarm regarding the speed and scope of the tariff escalation. Corporate executives stress that domestic vehicle assembly plants rely heavily on specialized Canadian precision parts that cannot easily be substituted overnight without causing severe operational delays. Industry representatives are urging lawmakers in Washington to intervene and seek a negotiated settlement to protect North American competitiveness. Despite these warnings, white house officials maintain that strong economic tariffs remain a essential instrument for defending national economic security.",
+    "As the new tariffs take immediate effect, political leaders in North America face mounting pressure to prevent a broader trade war from crippling regional economic growth. The ongoing dispute highlights growing volatility in international commercial policy as traditional trade alliances face unprecedented unilateral challenges. Canadian lawmakers are preparing comprehensive economic assistance packages for affected manufacturers while coordinating responses with domestic industry groups. The coming weeks will test whether diplomatic channels can successfully resolve the standoff or if additional retaliatory trade measures will further strain continental relations."
+   ]
+  },
+  {
+   "desk": "Géopolitique",
+   "source": "BBC",
+   "lang": "EN",
+   "paywalled": false,
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "headline": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "headlineEn": "La Cuba affirme que les drones visés par les frappes américaines étaient à usage « défensif »",
+   "contested": "Cuba affirme que les installations ciblées abritaient des drones purement défensifs, tandis que les services de renseignement américains estiment que Cuba développe des capacités de drones pouvant représenter une menace en cas d'escalade.",
+   "why": "L'ouverture par Washington d'un front militaire à Cuba ravive les tensions géopolitiques dans la Caraïbe.",
+   "stat": "",
+   "statLabel": "",
+   "chart": null,
+   "paras": [
+    "Cuban military officials have strongly rejected assertions from Washington regarding recent military strikes on an aerial facility near Havana. Officials in Cuba stated that the drones destroyed during the American bombardment were designed strictly for defensive purposes rather than offensive operations. The military complex reportedly housed up to thirty aerial vehicles and fifty naval drones intended for coastal surveillance and territorial defense. Government leaders in Havana accused the White House of fabricating security threats to justify aggressive military action against the Caribbean nation during an already fragile geopolitical moment.",
+    "The American military operation against Cuban infrastructure marks a significant escalation in regional tensions, drawing widespread attention from international observers. Intelligence reports presented to lawmakers in Washington suggest that Cuba has been expanding its uncrewed aerial technology program in recent months. However, independent assessments note limited evidence of any imminent offensive threat directed toward the American mainland. President Donald Trump has warned that the United States may continue military operations in Cuba, hinting at potential efforts aimed at destabilizing or removing the long-standing government leadership in Havana.",
+    "In Havana, the immediate aftermath of the strikes presented a scene of severe destruction within the targeted military shipyard and surrounding industrial facilities. Collapsed roofs, crushed machinery, and scattered debris were visible across the site as local authorities conducted emergency clearing operations. Despite the physical damage and visible military presence, daily commercial life in the Cuban capital resumed an uneasy calm, with open markets and busy public cafes. Nevertheless, local residents expressed widespread anxiety that additional air strikes could occur if diplomatic negotiations fail to restore stability.",
+    "Political responses to the strikes have highlighted deep ideological divisions regarding Western security policies in the Western Hemisphere. Cuban political leaders delivered defiant addresses, declaring that the country would not compromise its sovereignty or abandon its foundational principles under foreign pressure. Meanwhile, international organizations and regional neighbors have called for immediate diplomatic restraint to avoid triggering a wider humanitarian crisis in the Caribbean basin. Former foreign diplomats warned that unilateral military interventions risk setting dangerous precedents for global order at a time when major international conflicts persist.",
+    "The military action against Cuba also coincides with significant political developments inside the United States as a new legislative session begins. Opponents of the administration argue that executing major foreign military operations without explicit congressional approval undermines constitutional checks and balances. Critics within Washington point out that launching simultaneous actions in Cuba and the Middle East creates immense strategic strain on American diplomatic and defense resources. Supporters of the strikes maintain that decisive force is necessary to deter foreign adversaries from developing potential military capabilities near territorial waters.",
+    "As both nations prepare for potential diplomatic maneuvers, the future of U.S.-Cuba relations remains deeply uncertain and volatile. Military analysts suggest that Havana may seek closer intelligence partnerships with foreign allies to bolster its defense posture following the destruction of its drone assets. The White House continues to demand sweeping political concessions from the island's governing authorities while keeping further military options on the table. Whether regional mediation can avert further military confrontation depends on the willingness of both capitals to engage in formal diplomatic discussions."
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "name": "Luxembourg",
+   "stories": [
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1ZRMVJzTTF1MXJabjgtbUhTOXg1V2VJakg2MWtjOGtTTXA5aXNhOWpOMlNLWTllQkV0bWV6NE1lenBDeHJxbmZmQ3YtNWh0T2o1a1_V_PHz4TgTg9-Xg1VDVcVbXw9_42qYJtz8HqxKr-vbQVP8KJEenFgMOb5tBKkASidz9LbHOg532LVdf1OBuI?oc=5",
+     "headline": "Xavier Bettel warnt vor weiterer Gewaltspirale im Nahen Osten",
+     "headlineEn": "Xavier Bettel warns of further spiral of violence in the Middle East",
+     "summary": "Der luxemburgische Außenminister Xavier Bettel hat sich tief besorgt über die erneute militärische Eskalation im Nahen Osten geäußert. Er warnte eindringlich vor einer unkontrollierbaren Gewaltspirale, welche die gesamte Region noch tiefer in den Konflikt ziehen könnte. Bettel betonte dabei nachdrücklich, dass rein militärische Mittel keine dauerhafte Lösung bringen und der umfassende Schutz der Zivilbevölkerung stets oberste Priorität haben müsse. Das Außenministerium in Luxemburg beobachtet die Sicherheitslage aufmerksam, fordert eine dringende diplomatische Rückkehr an den Verhandlungstisch und unterstreicht damit die konsequente und prinzipientreue Haltung des Großherzogtums zur vollständigen Einhaltung des internationalen Völkerrechts.",
+     "why": "Le ministre luxembourgeois des Affaires étrangères exprime l'inquiétude officielle du Grand-Duché face à l'escalade militaire régionale.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdzZ2QjlTQTduUGYzZEtYcFJiaXczVVpON3VfZ3F0MXJLeDUwV05uLUdrbWhESm1Ka2J6MFAzeDlTWEk1b2Y4TEd2NXR4MEhrN3BEM3dxbFFEMElFZ1p4bU0wdWZxNC1Nb1djZnRFODdNZ2pmZnRlNmsxNU4tejBiSmZnTl9fSEZkVlE?oc=5",
+     "headline": "Wie viel Luxemburgisch braucht Luxemburg?",
+     "headlineEn": "How much Luxembourgish does Luxembourg need?",
+     "summary": "Die Debatte über den Stellenwert der luxemburgischen Sprache im Alltag und im Berufsleben gewinnt weiter an gesellschaftlicher Dynamik. Vor dem anhaltenden Hintergrund des sehr starken Bevölkerungswachstums und des hohen Anteils ausländischer Arbeitskräfte wird intensiv diskutiert, wie viel Luxemburgisch für das Zusammenleben erforderlich ist. Während Befürworter eine stärkere Förderung der Nationalsprache in Schulen und Behörden fordern, verweisen andere auf die im Großherzogtum gelebte Mehrsprachigkeit als unverzichtbaren wirtschaftlichen Erfolgsfaktor. Die politische Auseinandersetzung verdeutlicht den schwierigen Spagat zwischen kultureller Identität, sprachlicher Integration und den praktischen Erfordernissen einer multinationalen und internationalen Arbeitswelt im Land.",
+     "why": "Ce débat touche directement à l'intégration, à la politique linguistique et au fonctionnement de la société luxembourgeoise.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Luxemburger Wort",
+     "lang": "de",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc183SzRXLTNwMmtIa0plNnFmSm11dDl3dm5HSlZkd1ZpOTE5ZkR4NlhmY0VQc3RfTzRXQWIxTlRTSGw3MC1RT0x2Z1BjbmN2amkta1FaQjZzektyMkdhTk5val85QzcyM3BndGJ0N05oS2h1dUwtLV9NZ01YTEU3WlkyRQ?oc=5",
+     "headline": "Soziale Selektion bekommt Bestnote",
+     "headlineEn": "Social selection receives top marks",
+     "summary": "Kritische Analysen des luxemburgischen Bildungssystems rücken die Mechanismen der sozialen Selektion in den Schulen erneut in den direkten Mittelpunkt der öffentlichen Aufmerksamkeit. Trotz verschiedener struktureller Reformen der vergangenen Jahre entscheidet die familiäre und soziale Herkunft vieler Schüler weiterhin maßgeblich über deren späteren schulischen Erfolg. Experten beurteilen das aktuelle Selektionssystem dabei sehr kritisch, da es die tatsächliche Chancengleichheit erheblich erschwert und Kinder aus sozial schwächeren Haushalten systematisch benachteiligt. Die laufende Debatte stellt die luxemburgische Bildungspolitik vor die dringende Herausforderung, bestehende akademische Orientierungsstrukturen grundlegend zu überdenken und gezielte individuelle Fördermaßnahmen für benachteiligte Jugendliche konsequent umzusetzen.",
+     "why": "L'équité du système éducatif luxembourgeois reste un sujet politique majeur pour la cohésion sociale.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Europe & politiques de l'UE",
+   "stories": [
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/eu-importverbot-für-russisches-flüssigerdgas-in-kraft/a-80330504?maca=de-rss-de-all-1119-rdf",
+     "headline": "EU-Importverbot für russisches Flüssigerdgas in Kraft",
+     "headlineEn": "Interdiction d'importation de GNL russe dans l'UE entrée en vigueur",
+     "summary": "Seit dem Jahreswechsel gilt in der gesamten Europäischen Union ein vollständiges Importverbot für verflüssigtes Erdgas (LNG) aus Russland. Diese weitreichende Maßnahme stellt einen weiteren zentralen Schritt im Rahmen der europäischen Wirtschaftssanktionen dar, die als direkte Reaktion auf den anhaltenden Aggressionskrieg gegen die Ukraine vereinbart wurden. Die EU-Mitgliedstaaten hatten sich darauf verständigt, die verbliebenen fossilen Energielieferungen aus Moskau konsequent zu unterbinden, um die Einnahmequellen des Kremls nachhaltig zu schwächen. Trotz verbleibender Herausforderungen bei der langfristigen Diversifizierung der Energieversorgung unterstreicht das Verbot das Bestreben der Gemeinschaft, ihre strategische Abhängigkeit von russischen Rohstofflieferungen endgültig zu beenden.",
+     "why": "Cette mesure marque une étape décisive dans le sevrage énergétique de l'UE vis-à-vis de Moscou et renforce les sanctions contre la Russie.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/litauens-eu-ratsvorsitz-europa-vor-schwierigen-aufgaben/a-80329876?maca=de-rss-de-all-1119-rdf",
+     "headline": "Litauens EU-Ratsvorsitz: Europa vor schwierigen Aufgaben",
+     "headlineEn": "Présidence lituanienne du Conseil de l'UE : l'Europe face à de difficiles défis",
+     "summary": "Mit dem Beginn des neuen Jahres hat Litauen den rotierenden Vorsitz im Rat der Europäischen Union übernommen und steht vor gewaltigen politischen Aufgaben. Im Zentrum der litauischen Agenda stehen insbesondere die Stärkung der europäischen Verteidigungsfähigkeit sowie die anhaltende Unterstützung für die Ukraine im Konflikt mit Russland. Darüber hinaus muss sich die Präsidentschaft mit kontroversen Themen wie der Debatte über das verabschiedete Verbrenner-Aus auseinandersetzen. Die Führung in Vilnius betont, dass die Sicherheit des Kontinents in den kommenden sechs Monaten oberste Priorität genießen werde, während gleichzeitig die internen Spannungen innerhalb der EU-Mitgliedstaaten moderiert werden müssen.",
+     "why": "La présidence lituanienne met la sécurité et la défense au cœur de l'agenda européen dans un contexte géopolitique très tendu.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "AFP",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TcmNkbkE0eHRrV2R0M2lTNkJoMVpKd0ctelhxX1FxQXpKZzk3NnVIS1FZR1pMU1ZxRmlsa1FQSWJsVUlvdUFnUWZldw?oc=5",
+     "headline": "ICC urges EU to act 'now' to protect it against US sanctions",
+     "headlineEn": "La CPI exhorte l'UE à agir « maintenant » pour la protéger des sanctions américaines",
+     "summary": "The International Criminal Court has called on the European Union to urgently take measures to protect the tribunal and its officials from potential United States sanctions. ICC officials stressed that immediate European action is essential to safeguard the court's judicial independence and operational capacity amidst growing external political pressures. The appeal comes as transatlantic relations face heightened strain over international jurisdiction and legal accountability. European leaders are now under pressure to implement protective mechanisms or blocking statutes to defend the international tribunal's staff against measures imposed by Washington, reinforcing the bloc's commitment to global justice and the rule of law.",
+     "why": "Les tensions entre la CPI et les États-Unis mettent l'UE au défi de protéger les institutions judiciaires internationales.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Économie & marchés",
+   "stories": [
+    {
+     "source": "Le Monde",
+     "lang": "fr",
+     "url": "https://www.lemonde.fr/economie/article/2027/01/02/les-fabricants-chinois-de-smartphones-voient-leurs-positions-s-eroder-en-europe_6827469_3234.html",
+     "headline": "Les fabricants chinois de smartphones voient leurs positions s’éroder en Europe",
+     "headlineEn": "Chinese smartphone makers see their position erode in Europe",
+     "summary": "Les constructeurs chinois de smartphones, à l'instar de Xiaomi et Oppo, font face à un effritement marqué de leurs parts de marché sur le continent européen. Cette détérioration s'explique principalement par la hausse spectaculaire des prix des puces mémoires, alimentée par une demande exponentielle émanant des centres de données dédiés à l'intelligence artificielle. Subissant de plein fouet l'augmentation de leurs coûts de production, ces entreprises peinent à maintenir leurs tarifs compétitifs auprès des consommateurs européens. Cette situation fragilise la stratégie d'expansion de ces acteurs face à la concurrence mondiale et redistribue les cartes sur le marché des téléphones portables en Europe.",
+     "why": "L'essor de l'IA fait grimper le prix des puces et bouscule le marché des smartphones grand public en Europe.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "en",
+     "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-world-4025-rdf",
+     "headline": "Can Japan break China's grip on rare earths?",
+     "headlineEn": "Le Japon peut-il briser l'emprise de la Chine sur les terres rares ?",
+     "summary": "Japan is accelerating efforts to establish its own independent supply chain for rare earth elements in order to reduce its reliance on Beijing. As diplomatic and territorial tensions between Tokyo and Beijing persist, Chinese dominance over critical minerals poses significant risks to Japanese high-tech and automotive manufacturing sectors. Japanese authorities and domestic industries are investing heavily in alternative sourcing, recycling technologies, and deep-sea mining projects to secure critical resources. The initiative highlights a broader Asian strategy to build resilient supply chains for essential industrial components amidst ongoing geopolitical friction and potential trade restrictions.",
+     "why": "La sécurisation des terres rares est un enjeu industriel majeur pour réduire la dépendance vis-à-vis de Pékin.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "Bloomberg",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYU1vOEpEcDZZMkU3Z2FRUlkyZ2ItR0FyNUwzOHBEaWk5YmNiQjRNZVZnN2V1MW1nejNaRzdIemhWVFo5Y1FsUWRZOVk4ZDAyUHljOWpkS3ZCU1l3SWVHMS1OdkJuSkp2d2N2MEVEc0NIcjNibU9kOGNxQjZlcWNhSkFBLTVsMi1tTTNTdHFENG54Q0s0MVcwR29sVHFuTDFkVXJiWVA2a1otQQ?oc=5",
+     "headline": "China Tightens Oversight of Mini-App Commerce Platforms",
+     "headlineEn": "La Chine renforce la surveillance des plateformes de commerce par mini-applications",
+     "summary": "Chinese regulatory authorities have announced stricter oversight measures targeting mini-app commerce platforms operating within major mobile ecosystems. The new rules aim to enhance consumer protection, prevent fraudulent commercial activities, and ensure stricter compliance regarding data security and user privacy across lightweight applications. Regulators are requiring platform operators to implement rigorous vendor verification processes and improve oversight of transaction monitoring. This regulatory push reflects Beijing's ongoing efforts to police the rapidly growing digital economy and curb market abuses while enforcing order among major technology platforms operating in the country.",
+     "why": "Pékin poursuit le serrage de vis réglementaire sur l'écosystème numérique et le commerce en ligne.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Technologie & sciences",
+   "stories": [
+    {
+     "source": "Repubblica",
+     "lang": "it",
+     "url": "https://www.repubblica.it/cronaca/2027/01/02/news/secolo_esperimento_scientifico_piu_lungo_goccia_di_pece-425841032/",
+     "headline": "Ha 100 anni l’esperimento scientifico più lungo del mondo. Ma nessuno è ancora riuscito a vederlo",
+     "headlineEn": "The world's longest scientific experiment is 100 years old, but no one has seen it fall",
+     "summary": "L'esperimento scientifico continuo più lungo della storia compie un secolo dalla sua impostazione iniziale avvenuta nel 1927. La celebre prova della goccia di pece, ideata per dimostrare l'estrema viscosità di un materiale apparentemente solido, continua ad affascinare la comunità scientifica internazionale. Sotto una campana di vetro monitorata da telecamere e seguita da oltre 25 mila appassionati in tutto il mondo, la decima goccia sta per staccarsi senza che finora nessuno sia mai riuscito a osservare la caduta in tempo reale. Questo esperimento storico rappresenta un simbolo unico di pazienza e rigore scientifico che sfida le leggi fisiche del tempo.",
+     "why": "Cet anniversaire rappelle la persévérance de la recherche scientifique fondamentale sur les propriétés physiques de la matière.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "FAZ",
+     "lang": "de",
+     "url": "https://www.faz.net/aktuell/wissen/physik-mehr/kuenstliche-intelligenz-auf-der-jagd-nach-neuen-supraleitern-accg-201807736.html",
+     "headline": "KI und Materialforschung: Die Jagd nach neuen Supraleitern",
+     "headlineEn": "IA et recherche sur les matériaux : la chasse aux nouveaux supraconducteurs",
+     "summary": "Zahlreiche internationale Forschungsgruppen setzen vermehrt auf fortschrittliche Systeme künstlicher Intelligenz, um die Entdeckung neuer supraleitender Materialien systematisch zu beschleunigen. Bislang hung ein Durchbruch in diesem zentralen Forschungsfeld oft vom reinen Zufall ab. Moderne KI-Algorithmen sind jedoch in der Lage, riesige Datenmengen zu analysieren sowie komplexe Kristallstrukturen und chemische Verbindungen in Rekordzeit zu simulieren. Erste experimentelle Erfolge zeigen bereits, dass maschinelles Lernen vielversprechende Kandidaten für eine verlustfreie Energieübertragung präzise identifizieren kann. Diese technologische Innovation könnte die gesamte Materialwissenschaft grundlegend revolutionieren und neue Perspektiven für die weltweite Energiewende eröffnen.",
+     "why": "L'intelligence artificielle permet de franchir un cap décisif dans la quête de supraconducteurs pour l'énergie du futur.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "DW",
+     "lang": "de",
+     "url": "https://www.dw.com/de/griechenland-social-media-verbot-für-kinder-startet/a-80330519?maca=de-rss-de-all-1119-rdf",
+     "headline": "Griechenland: Social-Media-Verbot für Kinder startet",
+     "headlineEn": "Grèce : lancement de l'interdiction des réseaux sociaux pour les enfants",
+     "summary": "In Griechenland sind zu Jahresbeginn neue gesetzliche Regelungen in Kraft getreten, die eine strikte Altersüberprüfung auf großen Social-Media-Plattformen wie TikTok, Instagram und Facebook zwingend vorschreiben. Die Betreiber der Onlinedienste sind nun rechtlich verpflichtet, das genaue Alter ihrer Nutzer wirksam zu verifizieren, um Kinder und Jugendliche besser vor digitalen Gefahren zu schützen. Bei Nichteinhaltung der Vorgaben drohen den internationalen Technologiekonzernen empfindliche Geldstrafen durch die griechischen Behörden. Auch andere europäische Staaten beobachten die praktische Umsetzung in Athen aufmerksam und prüfen derzeit eigene Gesetzesinitiativen zur Verschärfung des digitalen Jugendschutzes.",
+     "why": "La Grèce devient un laboratoire européen pour la régulation de l'accès des mineurs aux réseaux sociaux.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  },
+  {
+   "name": "Sport",
+   "stories": [
+    {
+     "source": "AFP",
+     "lang": "en",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAweDJxWGh0dkV2NDFQVWdTMGxmU1dKV21IN01LVFFKaDQ4VzVvS3k1VG1LeUhuSGNJVlIzVC1xNVVGdS0yNWp3R2FuQQ?oc=5",
+     "headline": "Pinheiro Braathen wins 'dogfight' to take Alta Badia giant slalom",
+     "headlineEn": "Pinheiro Braathen remporte le slalom géant d'Alta Badia au terme d'une lutte acharnée",
+     "summary": "Lucas Pinheiro Braathen claimed a thrilling victory in the Alta Badia giant slalom after an intense fight on the iconic Gran Risa course. The racer delivered two aggressive runs to edge out his closest rivals in demanding alpine conditions. This prestigious triumph marks a significant milestone in his season, highlighting his return to top form against the world's best technical skiers.",
+     "why": "Cette victoire confirme le retour au premier plan de Pinheiro Braathen sur l'une des pistes de géant les plus exigeantes.",
+     "paywalled": false,
+     "contested": "",
+     "chart": null
+    },
+    {
+     "source": "SZ",
+     "lang": "de",
+     "url": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-anna-fay-scharfenberg-3-platz-li.3603401",
+     "headline": "Anna-Fay Scharfenberg: Sie schenkt den deutschen Skispringern neue Hoffnung",
+     "headlineEn": "Anna-Fay Scharfenberg redonne espoir aux sauteurs à ski allemands",
+     "summary": "Bei der Vierschanzentournee hat die 20-jährige Anna-Fay Scharfenberg überraschend den dritten Platz erreicht und dem deutschen Skiverband einen großen Erfolg beschert. Trotz schwieriger Bedingungen überzeugte die junge Athletin mit einem weiten Sprung auf das Podest. Dieser Erfolg gibt dem deutschen Skispringen mitten in einer sportlichen Krise neue Hoffnung und unterstreicht das große Potenzial des Nachwuchstalents auf internationaler Ebene.",
+     "why": "Le podium de la jeune Allemande redonne de l'élan au saut à ski germanique en pleine Vierschanzentournee.",
+     "paywalled": true,
+     "contested": "",
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "sourced": true,
+ "feeds": {
+  "ok": 26,
+  "of": 29,
+  "items": 240,
+  "skipped": [
+   "Euronews (FR): HTTP 406",
+   "France 24 (FR): HTTP 403",
+   "CFR (EN)"
+  ]
+ },
+ "words": 3260,
+ "readMin": 16,
+ "storyCount": 17
+}
